@@ -124,6 +124,15 @@ export default defineConfig({
               "link": "/World-and-Misc"
             }
           ]
+        },
+        {
+          "text": "其他",
+          "items": [
+            {
+              "text": "Wiki 更新记录",
+              "link": "/ChangeLog"
+            }
+          ]
         }
       ]
 },
