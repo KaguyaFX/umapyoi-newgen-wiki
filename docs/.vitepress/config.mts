@@ -183,6 +183,6 @@ export default defineConfig({
   }
 },
     socialLinks: [{ icon: 'github', link: 'https://github.com/KaguyaFX/umapyoi_kaguyaBuild' }],
-    footer: { message: "Umapyoi: NewGen Wiki（适用版本：0.1.2 beta · Minecraft 1.21.1 / NeoForge） · 仓库：<a href=\"https://github.com/KaguyaFX/umapyoi_kaguyaBuild/tree/Beta-1.21\">umapyoi_kaguyaBuild</a> · 本模组为个人维护的非官方 Umapyoi 分支。" },
+    footer: { message: "Umapyoi: NewGen Wiki（适用版本：0.1.3 beta · Minecraft 1.21.1 / NeoForge） · 仓库：<a href=\"https://github.com/KaguyaFX/umapyoi_kaguyaBuild/tree/Beta-1.21\">umapyoi_kaguyaBuild</a> · 本模组为个人维护的非官方 Umapyoi 分支。" },
   },
 })
