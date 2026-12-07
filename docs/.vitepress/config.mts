@@ -8,7 +8,8 @@ const githubSlug = (s: string) =>
 
 export default defineConfig({
   // breaks: a single line break in the text is a line break on the page, as the pages are written.
-  markdown: { anchor: { slugify: githubSlug }, breaks: true },
+  // emoji shortcuts off: a ':D' in the text stays ':D' instead of turning into an emoji (':smile:' codes still work).
+  markdown: { anchor: { slugify: githubSlug }, breaks: true, emoji: { shortcuts: {} } },
   base: '/umapyoi-newgen-wiki/',
   title: 'Umapyoi: NewGen Wiki',
   cleanUrls: true,
