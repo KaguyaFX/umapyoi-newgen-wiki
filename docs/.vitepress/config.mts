@@ -142,18 +142,109 @@ export default defineConfig({
       label: 'English',
       lang: 'en-US',
       link: '/en/',
-      description: 'The Umapyoi: NewGen wiki',
+      description: 'The Umapyoi: NewGen player wiki',
       themeConfig: {
-  "sidebar": [
-    {
-      "text": "Home",
-      "link": "/en/"
-    }
-  ],
-  "editLink": {
-    "pattern": "https://github.com/KaguyaFX/umapyoi-newgen-wiki/edit/main/docs/:path"
-  }
-},
+        "outline": {
+          "level": [
+            2,
+            3
+          ]
+        },
+        "sidebar": [
+          {
+            "text": "Home",
+            "link": "/en/"
+          },
+          {
+            "text": "Getting Started and Basics",
+            "items": [
+              {
+                "text": "Getting Started and Basic Controls",
+                "link": "/en/Getting-Started"
+              },
+              {
+                "text": "Gacha, Pedestals, and the Three Goddesses Statue",
+                "link": "/en/Summoning-and-Goddesses"
+              },
+              {
+                "text": "Three Goddesses' Blessings",
+                "link": "/en/Blessings"
+              },
+              {
+                "text": "Becoming an Umamusume: Soul, Stats, and Status",
+                "link": "/en/Umamusume-Basics"
+              }
+            ]
+          },
+          {
+            "text": "Training, Skills, and Inheritance",
+            "items": [
+              {
+                "text": "Two Training Routes",
+                "link": "/en/Training-and-Career"
+              },
+              {
+                "text": "Traits, Personalities, and Career Events",
+                "link": "/en/Traits-and-Events"
+              },
+              {
+                "text": "Skills and Evolution",
+                "link": "/en/Skills-and-Evolution"
+              },
+              {
+                "text": "Retirement, Graduation, and Factor Inheritance",
+                "link": "/en/Retirement-and-Inheritance"
+              }
+            ]
+          },
+          {
+            "text": "Racing and Data",
+            "items": [
+              {
+                "text": "Racing System Overview",
+                "link": "/en/Racing-Overview"
+              },
+              {
+                "text": "Live Race Guide",
+                "link": "/en/Race-Guide"
+              },
+              {
+                "text": "Race Meetings, Race Phone, and Betting",
+                "link": "/en/Race-Meeting-and-Betting"
+              },
+              {
+                "text": "Race and Racecourse Data",
+                "link": "/en/Race-List"
+              }
+            ]
+          },
+          {
+            "text": "World and Misc",
+            "items": [
+              {
+                "text": "World Exploration, Decorations, and Misc",
+                "link": "/en/World-and-Misc"
+              }
+            ]
+          },
+          {
+            "text": "Other",
+            "items": [
+              {
+                "text": "Wiki Changelog",
+                "link": "/en/ChangeLog"
+              }
+            ]
+          }
+        ],
+        "editLink": {
+          "pattern": "https://github.com/KaguyaFX/umapyoi-newgen-wiki/edit/main/docs/:path",
+          "text": "Edit this page on GitHub"
+        },
+        "footer": {
+          "message": "Umapyoi: NewGen Wiki (For version: 0.1.3 beta · Minecraft 1.21.1 / NeoForge) · Repository: <a href=\"https://github.com/KaguyaFX/umapyoi_kaguyaBuild/tree/Beta-1.21\">umapyoi_kaguyaBuild</a> · This mod is a personally maintained unofficial fork of Umapyoi."
+        }
+      },
     },
   },
   themeConfig: {

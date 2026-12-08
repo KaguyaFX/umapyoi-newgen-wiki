@@ -1,0 +1,61 @@
+# Racing System Overview
+
+The game includes **311 official races** (covering the Debut race, regular graded races, the URA Finale, and the Twelve Zodiac Cups) as well as **EX Custom Races**. All races are initiated through a **Race Registration Terminal** (4× Iron Ingot + 1× Race Ticket + 1× Crafting Table), supporting two modes: **quick races** and **live race meetings**.
+
+For the full race list and racecourse parameters, see [Race and Racecourse Data](Race-List); for live racing tips, see [Live Race Guide](Race-Guide); for race meetings and betting, see [Race Meetings, Race Phone, and Betting](Race-Meeting-and-Betting).
+
+---
+
+## Quick Races vs. Live Race Meetings
+
+| Comparison | Quick Race (Terminal Auto-Resolved) | Live Race Meeting (Run Yourself at the Racecourse) |
+| :--- | :--- | :--- |
+| **How It Works** | Place an Umamusume Soul and a Race Ticket into the terminal and wait 9–24 seconds for automatic resolution | Race on the same track against players/computers |
+| **Best For** | Quickly clearing Debut and farming basic materials like iron, gold, and Carats | Experiencing live racing, challenging the URA Finale and Twelve Zodiac Cups, unlocking advancements, and spectating or betting |
+| **How Winner Is Decided** | Scored directly from the five stats, strategy, and mood without player controls | Actual finish order across the line (1st place wins) |
+| **Reward Distribution** | Grants rewards win or lose (placed in the terminal's output slot; may round down to 0 at very low scores) | Grants rewards by finishing place (1st 100% / 2nd 40% / 3rd 25% / rest 10%, minimum 1), delivered via mail |
+| **Advanced Restrictions** | **Cannot** be used for the URA Finale, Twelve Zodiac Cups, or Custom Races; **does not trigger** victory advancements and **does not unlock** prerequisite wins | All races available; unlocks prerequisite wins and advancements |
+
+---
+
+## Obtaining Race Tickets and the Race Selection Lectern
+
+1. **Twinkle Series Debut Race Ticket (base ticket)**: Shapelessly crafted from **Blank Ticket + Emerald**. Every Umamusume must finish one Debut race before entering other regular races.
+2. **Exploration Chests and Village Gifts**: Village chests (Pre-OP–OP), Buried Treasure / Ruined Portals (GIII), Pillager Outposts (GIII–GII), Dungeons and the Nether / ruins (GIII–GI and URA Finale), and End Cities (including Twelve Zodiac Cups) can all contain Race Tickets; "Hero of the Village" gifts from Trainer villagers also give Race Tickets.
+3. **Race Selection Lectern (exchange for any specific Race Ticket)**:
+   - Recipe: 1× Race Ticket + 2× Nether Star + 1× Lectern + 3× Gold Ingot.
+   - On the first tab ("Pick a race"), insert **1 Twinkle Series Debut Race Ticket** + **1 matching tier material** to exchange directly for the Race Ticket of your chosen race:
+
+| Race Tier | Required Material | Common Reward Drops |
+| :--- | :--- | :--- |
+| **Pre-OP** | Copper Ingot | Iron Ingot, Copper Ingot |
+| **Open (OP)** | Iron Ingot | Iron Ingot, Copper Ingot |
+| **GIII** | Gold Ingot | Iron Ingot, Gold Ingot, Carat |
+| **GII** | Emerald | Carat, Gold Ingot, Iron Ingot, Diamond |
+| **GI / URA Finale** | Diamond | Carat, Emerald, Diamond |
+| **Twelve Zodiac Cups (EX)** | Eye of Ender | Carat, Emerald, Diamond + chance for rare Skill Books |
+
+---
+
+## Entry Eligibility and Race Calendar
+
+- Except for Custom Races, all official races require the Umamusume to have **trained at least once**, and you must run "Twinkle Series Debut" once (win or lose) before entering regular races of other tiers.
+- While in a [career](Training-and-Career), races follow the 3-year calendar (Junior / Classic / Senior, with 24 half-months per year):
+  - **Exclusive races whose date has already passed** cannot be entered retroactively;
+  - **Future races that have not yet passed** can be entered ahead of time and can also be repeated.
+  - Umamusume in auto-training, after completing a career, or already retired **are not restricted by the calendar**.
+
+---
+
+## Special Race Formats and Endgame Challenges
+
+### URA Finale and Twelve Zodiac Cups (Major Match)
+These two high-difficulty live race types **cannot** be skipped with quick races; computer opponents scale dynamically to the host's own strength and carry extra skills:
+- **URA Finale**: Adaptive (uses your best surface and distance), must be started via "Hold & run", and all opponents are guaranteed at least S rank with Great mood.
+- **Twelve Zodiac Cups (12 races)**: 9-runner races, **restricted to retired Umamusume that have reached graduation (full awakening)**, and you must first win a **URA Finale** in a **live race meeting you held yourself**.
+  - **Exclusive Skill Books**: When the host personally wins a Twelve Zodiac Cup, there is an **8%** chance to receive 1 rare Skill Book by mail (60% chance for one of the 4 Zodiac Cup-exclusive race skills, 40% chance for one of 8 upper skills).
+
+### 3. EX Custom Race Tickets
+Switch to the second tab ("Custom race") on a **Race Selection Lectern** and insert 1 **Twinkle Series Debut Race Ticket** to freely customize 1 EX Custom Race Ticket:
+- **Configurable parameters**: Mode (Race 2–18 runners / Time trial 1–18 runners), racecourse, Turf / Dirt / Synthetic surface, distance (1000–4600 m; labeled "Hyper" from 3700 m onward), weather (random or set to sunny / rain / thunderstorm), AI level (1–39), and AI mood.
+- **No eligibility restrictions** (can be run before debut or before retirement); intended only for practice, speed testing, or multiplayer fun—**grants no rewards, does not count toward records or advancements**, and betting is **for fun** (your full stake is refunded on settlement).
