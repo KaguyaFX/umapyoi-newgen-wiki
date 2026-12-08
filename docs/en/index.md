@@ -48,7 +48,7 @@ I admit contacting me is a bit of a hassle.
 - [Racing System Overview](Racing-Overview) — Quick races vs. live race meetings, Race Tickets, race calendar, Eight Great Races bonuses, Twelve Zodiac Cups, and Custom Races
 - [Live Race Guide](Race-Guide) — Practical guide: how the five stats work, aptitudes and weather, gate starts and avoiding a late start, pacing and stamina management, the 5 strategies, and on-track tactics
 - [Race Meetings, Race Phone, and Betting](Race-Meeting-and-Betting) — Race meeting flow, entering and spectating, Race Phone, racecourse account, and Win/Place betting rules
-- [Race and Racecourse Data](Race-List) — Complete data for all **313 races**, **14 racecourses**, **13 Major Matches**, the **Eight Great Races**, and the **Twelve Zodiac Cups** in the game
+- [Race and Racecourse Data](Race-List) — Complete data for all **323 races**, **23 racecourses** (overseas included), **13 Major Matches**, the **Eight Great Races**, and the **Twelve Zodiac Cups** in the game
 
 ### World Exploration and Misc
 - [World Exploration, Decorations, and Misc](World-and-Misc) — Trainer villager trades, chest loot, and more

@@ -3,11 +3,26 @@
 
 To avoid confusion, future updates will also be archived here.
 
-## 2026-12-08 PST
+## 2026-12-08 PST (0.1.4 beta)
+
+### Mod Updates
+
+- New overseas races: 9 racecourses and 10 races in Australia, the USA and France (Jericho Cup, Melbourne Cup, Cox Plate, Belmont Stakes, Kentucky Derby, Downhill Turf, Prix Jacques Le Marois, Prix du Cadran, Prix de Diane, Prix de l'Arc de Triomphe). For now they use the same course and rules as the Japanese races; only the racecourse, its direction, the surface and the length are their own.
+- The Melbourne Cup has 18 runners: ordinary races can now set their own number of runners.
+- 6 of the overseas races have stat modifiers, including the first races that modify 1 stat (Belmont Stakes, Kentucky Derby: Power) and 3 stats (Prix de l'Arc de Triomphe: Speed, Power, Wisdom).
+- Race Ticket tooltips are now race cards: tier, year and time, flag, surface, distance (its colour is the distance class), direction, racecourse, distance class and race tags; Custom Race Tickets also show their settings. Race Ticket icons in inventories show the flag in their top-left corner.
+- The Trainer's Manual is now available in English.
+- English race names fixed (spelling and capitals, e.g. NHK Mile Cup, Silk Road Stakes, Antares Stakes).
+- The Chinese texts and manual now call the mode 自主育成 throughout (career in English).
+- Umamusume walking in the paddock move smoothly.
+- The manual now covers 0.1.3: the Mountaintop evolution route, no evolved skill books in chests, cameras lent at race meetings, and a new Pony Camera entry.
 
 ### Wiki Updates
 
 - The wiki is now available in English (all 15 pages); switch languages at the top right of the page.
+- [Race and Racecourse Data](Race-List): new sections for the overseas racecourses (9) and overseas races (10); 6 overseas races added to the stat modifier table; new races added to the GI and GIII lists; totals are now 321 official races and 23 racecourses.
+- [Racing System Overview](Racing-Overview): race count is now 321; the race card is explained.
+- Home: 323 races and 23 racecourses; the footer now says 0.1.4 beta.
 
 ## 2026-12-07 PST (0.1.3 beta)
 

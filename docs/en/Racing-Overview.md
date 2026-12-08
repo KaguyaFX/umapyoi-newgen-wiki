@@ -1,6 +1,6 @@
 # Racing System Overview
 
-The game includes **311 official races** (covering the Debut race, regular graded races, the URA Finale, and the Twelve Zodiac Cups) as well as **EX Custom Races**. All races are initiated through a **Race Registration Terminal** (4× Iron Ingot + 1× Race Ticket + 1× Crafting Table), supporting two modes: **quick races** and **live race meetings**.
+The game includes **321 official races** (covering the Debut race, regular graded races, overseas races, the URA Finale, and the Twelve Zodiac Cups) as well as **EX Custom Races**. All races are initiated through a **Race Registration Terminal** (4× Iron Ingot + 1× Race Ticket + 1× Crafting Table), supporting two modes: **quick races** and **live race meetings**.
 
 For the full race list and racecourse parameters, see [Race and Racecourse Data](Race-List); for live racing tips, see [Live Race Guide](Race-Guide); for race meetings and betting, see [Race Meetings, Race Phone, and Betting](Race-Meeting-and-Betting).
 
@@ -19,6 +19,8 @@ For the full race list and racecourse parameters, see [Race and Racecourse Data]
 ---
 
 ## Obtaining Race Tickets and the Race Selection Lectern
+
+Hovering over a Race Ticket shows a **race card**: the first row has the tier, the year and time of the race, and the flag of the racecourse's country; the second has the surface icon, the distance (its colour is the distance class: blue = Sprint, green = Mile, gold = Medium, orange = Long, purple = Adaptive), the direction, the racecourse and the distance class; races with tags list them below, and Custom Race Tickets show race or time trial, runners, AI level, mood and weather. Race Ticket icons in inventories also show the flag in their top-left corner.
 
 1. **Twinkle Series Debut Race Ticket (base ticket)**: Shapelessly crafted from **Blank Ticket + Emerald**. Every Umamusume must finish one Debut race before entering other regular races.
 2. **Exploration Chests and Village Gifts**: Village chests (Pre-OP–OP), Buried Treasure / Ruined Portals (GIII), Pillager Outposts (GIII–GII), Dungeons and the Nether / ruins (GIII–GI and URA Finale), and End Cities (including Twelve Zodiac Cups) can all contain Race Tickets; "Hero of the Village" gifts from Trainer villagers also give Race Tickets.
