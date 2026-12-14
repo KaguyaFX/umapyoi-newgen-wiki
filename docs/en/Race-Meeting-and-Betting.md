@@ -6,12 +6,12 @@
 
 ## Full Flow of a Race Meeting
 
-1. **Starting a race meeting**: At a **Race Registration Terminal**, switch to the "Race Meeting" tab, insert 1 Race Ticket, and click "Hold race" (open the meeting without entering) or "Hold & run" (Adaptive races must be started with "Hold & run").
-2. **Entries and paddock parade (default 5 minutes)**: Once the track is ready, a race announcement is broadcast server-wide. Players in any dimension can press the **`I` key** to open the quick window and choose **Run** or **Watch**. During this time, computer runners walk around and rest in the paddock, where you can walk over and check the gate numbers and mood above their heads.
+1. **Starting a race meeting**: At a **Race Registration Terminal**, switch to the "Race Meeting" tab, insert 1 Race Ticket, and click "Hold race" (open the meeting without entering) or "Hold & run" (Adaptive races must be started with "Hold & run"). Before the race opens, the race world automatically switches to and builds that race's venue (each of the 14 Japanese venues has its own course; overseas races and the URA Finale are held at the default venue Nullum for now). Building a venue for the first time takes a while; after that, only what changes is laid again.
+2. **Entries and paddock parade (default 5 minutes)**: Once the track is ready, a race announcement is broadcast server-wide. Players in any dimension can press the **`I` key** to open the quick window and choose **Run** or **Watch**. Venues have a grandstand, paddock, viewing deck, and big screen, with lamps, distance poles, and trees; during this time, computer runners walk around and rest in the paddock, where you can walk over and check the gate numbers and mood above their heads.
 3. **Entries close (2 minutes before start)**: New entries close; entrants who are not at the racecourse or whose eligibility has become invalid are disqualified and replaced by computer runners.
 4. **Betting closes (1 minute before start)**: Betting stops and final odds are locked in.
 5. **Call to post and loading into the stalls (30 seconds → 15 seconds before start)**: Runners are moved onto the track to get in position, loaded and locked into their stalls 15 seconds before the start (loaned items are taken back at this time), and then wait for a random gate opening with no countdown.
-6. **Race, results, and closing (3 minutes)**: After crossing the finish line, wait 10 seconds for official placements, prizes, and horse tickets to be settled; once the closing countdown ends, everyone is automatically returned to their original world (closing ends early if nobody remains at the racecourse).
+6. **Race, results, and closing (3 minutes)**: After crossing the finish line, wait 10 seconds for official placements, prizes, and horse tickets to be settled; once the closing countdown ends, everyone is automatically returned to their original world (closing ends early if nobody remains at the racecourse). In races that switch courses mid-race (Arima Kinen, Takarazuka Kinen, and 3200 m races at Nakayama and Hanshin), any player still behind the junction when the switch happens is **disqualified**, sent to the stand, and given the spectator kit.
 
 > [!TIP]
 > Singleplayer players or server operators (OPs) receive an extra **Skip to the stalls clock** in hotbar slot 8 upon entering—if you don't want to wait the full 5 minutes, right-click it before runners are called to the track to jump straight to loading into the stalls (this also closes betting immediately).
@@ -28,6 +28,7 @@
   - **Exit Door** Right-click anytime to return to the Overworld. If you are an entrant after entries have closed, you must **sneak + right-click** to confirm withdrawing; **once loaded into the starting gate, it locks and you cannot leave voluntarily**.
   - **Pony Camera / Pony Telephoto Camera** Whichever camera type you have on you when entering, one loaned copy of the same type is provided (only one of each type, regardless of how many you brought), so you can take photos on site.
 - The racecourse can only be entered through a race meeting; you cannot teleport in with commands such as `/tp` or `/teleport`.
+- The first time an older world opens with 0.2.0, its race world regenerates once by itself for the new terrain; stashed belongings, betting accounts, and mail are untouched, and nothing needs to be deleted.
 
 ---
 
@@ -36,7 +37,8 @@
 Right-click the Race Phone at the racecourse to access 3 tabs at the bottom:
 
 1. **Entries / Results**: View every runner's gate number (8-color bracket numbers), player/computer tag, mood, 3-column forecast marks, and popularity rank (click the column headers to toggle sorting by gate number or popularity). **Click any runner's row** to inspect their five stats, aptitudes, full skill list, and current odds. Automatically switches to the final results table after the race.
-2. **Course**: Before the race, view course direction, distance, ground, weather, and where the final leg begins; during the race, watch live runner dots across the entire course and a close-up strip of the front pack.
+   - **Race detail page**: On your own runner card, click the button at the right end of the name bar to see how this race affects you: the race conditions (distance and category, surface, direction, weather, ground and what the ground does to acceleration and stamina use, and the stats this race corrects), your mood and its multiplier, your aptitudes for this surface, distance, and strategy, the passive skills that work in this race and what they give, and the resulting speed bonus, acceleration, stamina, and the share of the bonus kept when stamina runs out.
+2. **Course**: Before the race, view course direction, distance, surface, weather, this race's own final straight length (1000 m on Niigata's straight), and where the final leg begins; direction arrows on the course map follow the course at any angle, with three on every straight and bend kept off the start and finish lines. During the race, watch live runner dots across the entire course and a close-up strip of the front pack.
 3. **Tickets**: View current odds, place bets, and track the horse tickets you have bought.
 
 ---

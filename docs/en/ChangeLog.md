@@ -3,6 +3,31 @@
 
 To avoid confusion, future updates will also be archived here.
 
+## 2026-12-14 PST (0.2.0 beta)
+
+### Mod Updates
+
+- Added all 14 Japanese racecourses (10 JRA, 4 NAR), each with its own course; 310 of the 322 races run at their own venue, while the 10 overseas races and the URA Finale run at the default venue Nullum for now.
+- Added inner and outer courses (Kyoto, Nakayama, Hanshin, Niigata, Oi, Funabashi), mid-race course switches (Arima Kinen, Takarazuka Kinen, and 3200 m races at Nakayama and Hanshin; players still behind the junction at the switch are disqualified and sent to the stand), and Niigata's straight 1000 m.
+- Races automatically build and switch to their own venue; older worlds regenerate the race world once on first open. Network protocol updated to 1.1 (server and all players need 0.2.0).
+- Custom races now support picking any venue, measuring non-official distances back from the finish, temporarily laying missing surfaces (including synthetic) and restoring them afterward, and choosing Auto / Inner / Outer on venues with two courses; Race Tickets show an inner / outer / random icon.
+- Added a top-left skill effect panel during races, a race detail page on your own runner card in the Race Phone, race-specific final straight lengths on the phone, and course-aligned direction arrows on the phone's course map.
+- Sensitive ears: wind charges (players' and breezes') no longer lower mood; explosion mood-drop range reduced from 12 blocks to 8 blocks.
+- Umamusume falls: no longer counted 1 block higher; falls that already hurt deal 1 extra damage (still reduced by armor and Feather Falling). Config `uma_extra_fall_distance` renamed to `uma_extra_fall_damage`.
+- Added 1 new hidden advancement (5 total).
+- This branch's code is now licensed under the GPL-3.0.
+
+### Wiki Updates
+
+- [Getting Started and Basic Controls](Getting-Started): Noted the 0.2.0 multiplayer version requirement and added the top-left skill effect panel to the HUD overview.
+- [Becoming an Umamusume: Soul, Stats, and Status](Umamusume-Basics): Updated Sensitive Ears (8-block explosion range, wind charges excluded) and Fragile Legs fall damage rules and config name, and removed the outdated note.
+- [Racing System Overview](Racing-Overview): Added the inner / outer / random Race Ticket icon, noted that URA Finale runs at Nullum for now, and updated Custom Races with venue selection, inner/outer panel, non-official starts, and temporary surface laying (including synthetic).
+- [Live Race Guide](Race-Guide): Added racecourses, inner/outer courses, mid-race switches, and Niigata straight 1000 m; added the Skill Effect Panel section (icon table, stacking rules, combined speed bonus explanation, and image placeholder).
+- [Race Meetings, Race Phone, and Betting](Race-Meeting-and-Betting): Added automatic venue switching, venue facilities, old-world race dimension regeneration, and mid-race switch disqualification; updated the Race Phone section with the race detail page, final straight length, and course map arrows.
+- [Race and Racecourse Data](Race-List): Replaced the racecourse overview with the 14 Japanese racecourses and Nullum table, added inner/outer, mid-race switch, and Niigata straight 1000 m details, and updated the overseas races and URA Finale venue notes.
+- [World Exploration, Decorations, and Misc](World-and-Misc): Updated the hidden advancement count to 5 and updated the 4 hints to use the advancements' real names (no hint added for the 5th).
+- [Home](/en/) and footer: Updated navigation descriptions and set the footer version to 0.2.0 beta.
+
 ## 2026-12-08 PST (0.1.4 beta)
 
 ### Mod Updates

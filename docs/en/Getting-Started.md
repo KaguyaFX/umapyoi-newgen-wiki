@@ -15,6 +15,7 @@
 | **Create** | Version for 1.21.1 | Optional; enables mixing recipes for the 8 specialty foods and drinks |
 
 - Do not install the original Umapyoi at the same time.
+- On a server, the server and every player must use 0.2.0 (the network protocol is 1.1; mismatched versions are refused).
 - With Patchouli installed, you automatically receive a *Tracen Trainers' Manual* when entering a world for the first time. You can also craft one with **any book + Carat**.
 - If you install third-party Umamusume or Support Card addons on the server and want them included in the random gacha pool, add their mod IDs to `pool_namespaces` in the server config file `umapyoi-common.toml`.
 
@@ -59,6 +60,7 @@ When you open the Curios panel in your inventory, you will see:
 - **Bottom-right vertical bar (Action Points / AP)**: Energy spent to use active skills. Outside races, it hides automatically when full; when an active skill is selected, a tick mark appears (white means enough to use, red means not enough).
 - **Skill box and mood box**: Displays the currently selected skill and the 5 mood levels. During a race, skills that cannot be used are grayed out, and the box shows a flame effect while a skill is active.
 - **Top-left calendar (career only)**: Displays the current period and remaining turns (62 → 1). Shows a red `!` when there are unread career events, and a yellow pause icon when you enter the racecourse dimension (career turn countdown pauses).
+- **Top-left skill effect panel (live races only)**: Shows one row per active skill with its effect icons and remaining time bar, with the combined change to the speed bonus on top. See [Live Race Guide](Race-Guide) for details.
 - **Bottom-left vertical bar (live races only)**: The green/orange/red bar is your race stamina bar, and the white line is the low line marker; the thin gold bar immediately to its left is the strategy saving-up bar; your current ground speed is displayed in real time below.
 
 ---

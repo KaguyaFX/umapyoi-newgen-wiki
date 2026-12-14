@@ -63,7 +63,7 @@ Mood acts as a direct multiplier on survival stats, career training points, and 
 
 **Common ways to raise mood**: eating specialty sweets/Hachimi Drinks, eating a **golden carrot** (always +1), eating a regular carrot (25% +1), eating that soul's **liked foods** (always +1), sleeping through a full night (+1, or +2/+3 with the Slumber blessing), completing career events, or letting the Happiness blessing expire naturally.
 
-**Common ways mood drops**: taking ≥ 2 hearts of damage in a single hit (50% chance), eating raw meat/disliked foods/Royal BitterJuice/rotten flesh/poisonous potatoes/spider eyes, nearby explosions (50% within 12 blocks) or lightning strikes (30% within 32 blocks), wearing a regular helmet for 5 minutes, or negative traits and failed events.
+**Common ways mood drops**: taking ≥ 2 hearts of damage in a single hit (50% chance), eating raw meat/disliked foods/Royal BitterJuice/rotten flesh/poisonous potatoes/spider eyes, nearby explosions (50% within 8 blocks; wind charges do not count) or lightning strikes (30% within 32 blocks), wearing a regular helmet for 5 minutes, or negative traits and failed events.
 
 > [!TIP]
 > Triggering another mood increase while mood is already **Great** grants **Hyper Mood** for 1 minute (levels can stack infinitely): temporarily raises all five stat grades and **halves the AP cost** of active skills.
@@ -115,9 +115,7 @@ Every soul activated at a Three Goddesses Statue is randomly assigned **2 liked 
 Active whenever you wear an Umamusume Soul:
 - **Prefers Carrots and Sweets** Eating carrots, golden carrots, cookies, pumpkin pie, and cupcakes restores an extra 2 hunger and 1 saturation.
 - **Cannot Ride Horses** Unable to ride horses, donkeys, mules, skeleton horses, and zombie horses (llamas and camels can still be ridden).
-- **Fragile Legs** Fall distance is calculated as 1 block further than for regular players (falling from more than 2 blocks can cause fall damage), with no built-in jump height bonus (stepping up 1-block ledges requires learning passive skills such as Highlander).
+- **Fragile Legs** Falls are no longer counted 1 block higher (stepping off a 3-block ledge no longer causes fall damage); a fall that already deals damage deals **1 extra damage**, which armor and Feather Falling still reduce (config `uma_extra_fall_damage`, formerly `uma_extra_fall_distance`). There is no built-in jump height bonus (stepping up 1-block ledges requires learning passive skills such as Highlander).
 - **Hungrier While Sprinting** Hunger drain while sprinting is increased by an extra +20%.
-- **Sensitive Ears and Helmet Discomfort** Nearby explosions/lightning strikes can drop mood (30-second cooldown after triggering); wearing a regular helmet, pumpkin, or head in the helmet slot for a cumulative 5 minutes drops mood by 1 level (resets when sleeping or removing it).
+- **Sensitive Ears and Helmet Discomfort** Nearby explosions (within 8 blocks; wind charges from players and breezes do not count) or lightning strikes (within 32 blocks) can drop mood (30-second cooldown after triggering); wearing a regular helmet, pumpkin, or head in the helmet slot for a cumulative 5 minutes drops mood by 1 level (resets when sleeping or removing it).
 - **Sensitive Stomach** When eating foods with negative effects (such as rotten flesh, poisonous potatoes, or pufferfish), the duration of those negative effects is doubled.
-
-In playtesting, Fragile Legs turned out to be somewhat annoying. It will very likely be fixed in the future.

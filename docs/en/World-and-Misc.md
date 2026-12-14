@@ -78,7 +78,7 @@ A **2-block-tall** functional music cabinet added in `0.1.2b` that can play all 
 The tubes stay unlit when empty or finished playing; while playing, they glow with a flowing rainbow effect and emit light level 9, while the lower half also outputs a **strong redstone signal of level 15**. Connecting a redstone comparator reads the analog signal strength corresponding to the current disc (held after playback finishes until the disc is removed).
 
 > [!NOTE]
-> A survival crafting recipe for the Tracen Jukebox has not been added yet in `0.1.3 beta`; it can currently only be obtained through the Creative inventory or commands.
+> A survival crafting recipe for the Tracen Jukebox has not been added yet; it can currently only be obtained through the Creative inventory or commands.
 
 ---
 
@@ -117,8 +117,8 @@ Both special weapons require **equipping an Umamusume Soul** to use properly—h
 - **Create**: Automatically unlocks Mechanical Mixer basin recipes for all **8 specialty foods and drinks** (none require heat—just mix water/milk/honey fluid with the matching solid ingredients).
 
 ### Hidden Advancement Hints
-Mod hidden advancement tips:
+The mod currently has 5 hidden advancements; below are hints for 4 of them:
 - **So... Tired...**: If this happens, you're pretty much guaranteed to lose, right!?
-- **Effortless Victory**: Win without even bothering to run.
-- **Horse Riding a Horse?**: :) Obtainable with a very simple "bug."
-- **Protection of Sorrow**: Find a way to be protected by the highest level of Sorrow.
+- **Sorry, Wrong Race!**: Win without even bothering to run.
+- **So I Can Get a Ride?**: :) Obtainable with a very simple "bug."
+- **I Am the One Chosen by the Era!**: Find a way to be protected by the highest level of Sorrow.

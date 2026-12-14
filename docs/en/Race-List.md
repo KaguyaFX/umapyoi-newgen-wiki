@@ -36,7 +36,7 @@ In quick races, the corresponding stat score gets **+5%**; in live races, the mo
 These 13 EX races can only be held as **live race meetings**, and the **host must personally win** for the race to count as cleared and unlock advancements.
 
 ### URA Finale
-Senior Late December · Adaptive racecourse, surface, and distance · Open to trained or retired Umamusume (must use "Hold & run").
+Senior Late December · Adaptive racecourse, surface, and distance (held at the default venue Nullum for now) · Open to trained or retired Umamusume (must use "Hold & run").
 - Opponent strength: 12-runner field, all guaranteed at least **S** rank, slightly above the host by 1 level, and all in **Great** mood.
 
 ### Twelve Zodiac Cups (12 Races)
@@ -60,19 +60,34 @@ In addition to GI-tier base rewards, when the host personally wins there is an *
 
 ---
 
-## All 23 Racecourses
+## All 23 Racecourses and the Default Venue
 
-The racecourse determines the track direction in live races (left-handed / right-handed) and the displayed race title; actual turn radius and track width for all racecourses are generated adaptively from race distance. Additional regional racecourse features will be added in future updates.
+Starting in 0.2.0, all **14 Japanese racecourses** (10 JRA, 4 NAR) each have their own course: lap length, home straight, the start of every distance, bends and chutes (pockets) differ from venue to venue. 310 of the 322 races are held at their own venue; races without a venue (the 10 overseas races and the URA Finale) are held at the default venue **Nullum** for now.
 
-| Racecourse | Direction | Official Races | Racecourse | Direction | Official Races |
-| :--- | :---: | :---: | :--- | :---: | :---: |
-| Tokyo | Left-handed | 59 | Ohi | Right-handed | 10 |
-| Kyoto | Right-handed | 59 | Fukushima | Right-handed | 10 |
-| Nakayama | Right-handed | 53 | Kokura | Right-handed | 9 |
-| Hanshin | Right-handed | 47 | Hakodate | Right-handed | 6 |
-| Chukyo | Left-handed | 17 | Kawasaki | Left-handed | 5 |
-| Niigata | Left-handed | 15 | Funabashi | Left-handed | 5 |
-| Sapporo | Right-handed | 11 | Morioka | Left-handed | 3 |
+- **Automatic venue switching**: Before a race opens, its venue is built automatically. The first build takes a while; after that, only what changes is laid again.
+- **Inner / outer courses**: Kyoto, Nakayama, Hanshin, Niigata, Oi, and Funabashi have two courses of one surface. Races use the course they use in reality; where both courses have that distance and the race does not specify one, a course is picked at random.
+- **Courses that switch mid-race**: The Arima Kinen, Takarazuka Kinen, and 3200 m races at Nakayama and Hanshin start on the outer course and finish on the inner one. The race starts laid out as the outer course and switches to the inner one once the last runner passes the junction (or the leader reaches a deadline). A player still behind the junction when the switch happens is disqualified, sent to the stand, and given the spectator kit.
+- **Niigata straight 1000 m**: A course with no turns at all, used by the Ibis Summer Dash, Lumiere Autumn Dash, and Idaten Stakes.
+
+**Japanese Racecourses (14 Venues) and Default Venue**
+
+| Venue | Direction | Courses | Official Races | Notes |
+| :--- | :---: | :--- | :---: | :--- |
+| Tokyo | Left-handed | turf, dirt | 59 | — |
+| Nakayama | Right-handed | turf outer / inner, dirt | 53 | Arima Kinen and 3200 m switch mid-race |
+| Kyoto | Right-handed | turf outer / inner, dirt | 59 | the first venue with inner and outer courses |
+| Hanshin | Right-handed | turf outer / inner, dirt | 47 | Takarazuka Kinen and 3200 m switch mid-race |
+| Chukyo | Left-handed | turf, dirt | 17 | — |
+| Niigata | Left-handed | turf outer / inner, dirt + straight | 15 | straight 1000 m |
+| Sapporo | Right-handed | turf, dirt | 11 | — |
+| Hakodate | Right-handed | turf, dirt | 6 | — |
+| Fukushima | Right-handed | turf, dirt | 10 | — |
+| Kokura | Right-handed | turf, dirt | 9 | — |
+| Oi (Ohi) | Right-handed | dirt outer / inner | 10 | the left-handed course (1650 m) is not included yet |
+| Funabashi | Left-handed | dirt outer / inner | 5 | the inner course is a separate loop inside the outer one |
+| Kawasaki | Left-handed | dirt | 5 | — |
+| Morioka | Left-handed | dirt outside, turf inside | 3 | — |
+| Nullum (default) | Right-handed | turf | — | the old stadium; races without a venue (overseas races, URA Finale) are held here |
 
 **Overseas racecourses (9, since 0.1.4)**
 
@@ -92,7 +107,7 @@ The racecourse determines the track direction in live races (left-handed / right
 
 ## Overseas Races (10, since 0.1.4)
 
-For now the overseas races use **the same course and rules** as the Japanese ones; only the racecourse, its direction, the surface and the length are their own. Their real-world course shapes (turning both ways, downhill, straight) will come once the new track generation system is done.
+For now, the overseas races are held at the default venue **Nullum**, keeping their own racecourse names, surfaces, and distances. Their dedicated venues and special course shapes (turning both ways, downhill, straight) are not implemented yet.
 
 | Race | Tier | Racecourse | Surface | Distance | Schedule | Notes |
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- |

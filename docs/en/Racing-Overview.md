@@ -20,7 +20,7 @@ For the full race list and racecourse parameters, see [Race and Racecourse Data]
 
 ## Obtaining Race Tickets and the Race Selection Lectern
 
-Hovering over a Race Ticket shows a **race card**: the first row has the tier, the year and time of the race, and the flag of the racecourse's country; the second has the surface icon, the distance (its colour is the distance class: blue = Sprint, green = Mile, gold = Medium, orange = Long, purple = Adaptive), the direction, the racecourse and the distance class; races with tags list them below, and Custom Race Tickets show race or time trial, runners, AI level, mood and weather. Race Ticket icons in inventories also show the flag in their top-left corner.
+Hovering over a Race Ticket shows a **race card**: the first row has the tier, the year and time of the race, and the flag of the racecourse's country; the second has the surface icon, the distance (its colour is the distance class: blue = Sprint, green = Mile, gold = Medium, orange = Long, purple = Adaptive), the direction, the racecourse and the distance class; races with tags list them below, and Custom Race Tickets show race or time trial, runners, AI level, mood and weather. Race Ticket icons in inventories also show the flag in their top-left corner. Race Tickets also show a small icon for the inner course, the outer course, or either one picked at random.
 
 1. **Twinkle Series Debut Race Ticket (base ticket)**: Shapelessly crafted from **Blank Ticket + Emerald**. Every Umamusume must finish one Debut race before entering other regular races.
 2. **Exploration Chests and Village Gifts**: Village chests (Pre-OP–OP), Buried Treasure / Ruined Portals (GIII), Pillager Outposts (GIII–GII), Dungeons and the Nether / ruins (GIII–GI and URA Finale), and End Cities (including Twelve Zodiac Cups) can all contain Race Tickets; "Hero of the Village" gifts from Trainer villagers also give Race Tickets.
@@ -53,11 +53,14 @@ Hovering over a Race Ticket shows a **race card**: the first row has the tier, t
 
 ### URA Finale and Twelve Zodiac Cups (Major Match)
 These two high-difficulty live race types **cannot** be skipped with quick races; computer opponents scale dynamically to the host's own strength and carry extra skills:
-- **URA Finale**: Adaptive (uses your best surface and distance), must be started via "Hold & run", and all opponents are guaranteed at least S rank with Great mood.
+- **URA Finale**: Adaptive (uses your best surface and distance), must be started via "Hold & run", and all opponents are guaranteed at least S rank with Great mood. Held at the default venue Nullum for now.
 - **Twelve Zodiac Cups (12 races)**: 9-runner races, **restricted to retired Umamusume that have reached graduation (full awakening)**, and you must first win a **URA Finale** in a **live race meeting you held yourself**.
   - **Exclusive Skill Books**: When the host personally wins a Twelve Zodiac Cup, there is an **8%** chance to receive 1 rare Skill Book by mail (60% chance for one of the 4 Zodiac Cup-exclusive race skills, 40% chance for one of 8 upper skills).
 
 ### 3. EX Custom Race Tickets
 Switch to the second tab ("Custom race") on a **Race Selection Lectern** and insert 1 **Twinkle Series Debut Race Ticket** to freely customize 1 EX Custom Race Ticket:
-- **Configurable parameters**: Mode (Race 2–18 runners / Time trial 1–18 runners), racecourse, Turf / Dirt / Synthetic surface, distance (1000–4600 m; labeled "Hyper" from 3700 m onward), weather (random or set to sunny / rain / thunderstorm), AI level (1–39), and AI mood.
+- **Configurable parameters**: Mode (Race 2–18 runners / Time trial 1–18 runners), any racecourse, Turf / Dirt / Synthetic surface, distance (1000–4600 m; labeled "Hyper" from 3700 m onward), weather (random or set to sunny / rain / thunderstorm), AI level (1–39), and AI mood.
+- **Inner or outer course**: When the chosen venue has two courses of the chosen surface, a small panel slides out on the right of the custom race table to pick **Auto**, **Inner**, or **Outer**. The ticket shows a small icon for inner, outer, or random.
+- **Distances without an official start**: If the chosen distance has no official start at that venue (such as Kyoto 1500 m), the start is measured back from the finish line and may fall on a turn.
+- **Surfaces the venue does not have**: When picking a surface the venue does not natively have (such as turf at Oi, Funabashi, or Kawasaki, or synthetic at any venue), the race uses the main course's lines and starts, lays the course in that surface for the race, and restores it afterward. Synthetic races now run on a synthetic surface (previously they ran on turf).
 - **No eligibility restrictions** (can be run before debut or before retirement); intended only for practice, speed testing, or multiplayer fun—**grants no rewards, does not count toward records or advancements**, and betting is **for fun** (your full stake is refunded on settlement).

@@ -21,7 +21,7 @@ Live races use an independent racing physics and pacing system where every runne
 
 ## Pre-Race Preparation
 
-Before the race starts, check the race conditions in the terminal preview or on the Course tab of the Race Phone:
+Before the race starts, check the race conditions in the terminal preview, on the Course tab of the Race Phone, or on the **race detail page** from your own runner card in the Entries tab:
 
 - **Distance aptitude (Sprint / Mile / Medium / Long)**: Directly scales your speed bonus. `A` is 100%, `S` is 105%, `B` is 90%, `C` is 80%, and from `D` down it drops sharply (`G` leaves only 10%). **Picking races with high distance aptitude matters most.**
 - **Surface aptitude (Turf / Dirt / Synthetic)**: Directly scales your acceleration (does not affect the initial burst out of the gate).
@@ -33,6 +33,12 @@ Before the race starts, check the race conditions in the terminal preview or on 
 
 > [!NOTE]
 > All tracks in the current version are flat, with **no uphill or downhill speed or stamina modifiers** (hills outside the turns are purely background scenery). Slope mechanics will be added in a future update.
+
+### Racecourses, Inner/Outer Courses, and Mid-Race Switches
+- Each of the 14 Japanese racecourses has its own course: bends, chutes (pockets), starts and the final straight differ from venue to venue. Races without their own venue (overseas races and the URA Finale) are held at the default venue Nullum for now. See [Race and Racecourse Data](Race-List) for the full venue table.
+- **Inner / outer courses**: Kyoto, Nakayama, Hanshin, Niigata, Oi, and Funabashi have two courses of one surface. Official races use the course they use in reality; where both courses have that distance and the race does not specify one, a course is picked at random.
+- **Mid-race course switches**: The Arima Kinen, Takarazuka Kinen, and 3200 m races at Nakayama and Hanshin start on the outer course and finish on the inner one. The track starts laid out as the outer course and switches to the inner one once the last runner passes the junction (or the leader reaches a deadline). **A player still behind the junction when the course switches is disqualified**, sent to the stand, and given the spectator kit.
+- **Niigata straight 1000 m**: A straight course with no turns, used by the Ibis Summer Dash and two other races (the phone shows a 1000 m straight length). On the straight course, duels can trigger soon after the gates open.
 
 ---
 
@@ -111,3 +117,31 @@ Runners have no physical collision with each other, but a wedge-shaped blocking 
 - Upon entering the racecourse, skills automatically switch to their **race-specific effects** (no longer granting vanilla potion effects); press `[` to activate and `↑` / `↓` to switch.
 - A grayed-out skill slot means the current phase, position, or condition is not met (cannot be used); when lit up and your AP bar reaches the white line, you can activate it, and the skill box displays a flame effect while active.
 - For the exact trigger conditions and effects of every skill in races, see [Skills and Evolution](Skills-and-Evolution).
+
+### Skill Effect Panel
+During a race, a **skill effect panel** appears at the top left of the screen, showing all currently active skills and their effects:
+
+`<placeholder :D imstill making image>`
+
+- **Top summary line (wind icon)**: Shows the combined change to the **Umamusume speed bonus**. For example, `+12%` with Speed II (+40%) and Slowness I (-20%) is calculated as `(1 + 0.4) × (1 - 0.2) - 1`. This changes the speed bonus, not your whole speed.
+- **Skill rows and time bars**: One row per active skill, showing the skill's icon, one small icon per effect with its level or factor, and a time bar underneath. All time bars share one scale so their lengths can be compared directly. Rows stay on screen for at least **2 seconds**.
+- **Rival hindrances**: A rival's hindering skill shows her gate number in a red badge at the right of its row.
+- **Stacking and inactive rules**:
+  - Among speed effects and among slowness effects, only the **highest active level** counts; a lower level does nothing until the higher one ends.
+  - Acceleration, saving up, and stamina use effects **multiply**.
+  - An effect that does nothing for now is greyed out and struck through with a white slash. If every effect of a skill is inactive, the skill's icon greys out as well.
+
+| Effect | Icon | Value Shown |
+| :--- | :--- | :--- |
+| Speed | Double chevron up | Level `I` – `V` |
+| Slowness | Red double chevron down | Level |
+| Acceleration | Double chevron right | `×factor` |
+| Top speed + | Arrow up under a bar | `+ blocks/s` |
+| Stamina use | Battery | `×factor` |
+| No stamina used | Battery with a pause sign | — |
+| Stamina back | Battery with a plus | `+%` |
+| Ends when stamina runs out | Small sideways battery after the time bar | — |
+| Saving up for the last leg | Arrow into a tray | `×factor` |
+| Lost touch (nothing saved up) | Cross over the tray | — |
+| Release + | Arrow out of the tray | `+ blocks/s` |
+| Keep bonus | Lock (keeps the full speed bonus even below half stamina) | — |
