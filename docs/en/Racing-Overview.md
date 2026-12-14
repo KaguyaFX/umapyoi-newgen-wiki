@@ -53,7 +53,7 @@ Hovering over a Race Ticket shows a **race card**: the first row has the tier, t
 
 ### URA Finale and Twelve Zodiac Cups (Major Match)
 These two high-difficulty live race types **cannot** be skipped with quick races; computer opponents scale dynamically to the host's own strength and carry extra skills:
-- **URA Finale**: Adaptive (uses your best surface and distance), must be started via "Hold & run", and all opponents are guaranteed at least S rank with Great mood. Held at the default venue Nullum for now.
+- **URA Finale**: Adaptive (uses your best surface and distance), must be started via "Hold & run", and all opponents are guaranteed at least S rank with Great mood. The venue is picked at random among the racecourses that suit that surface and distance.
 - **Twelve Zodiac Cups (12 races)**: 9-runner races, **restricted to retired Umamusume that have reached graduation (full awakening)**, and you must first win a **URA Finale** in a **live race meeting you held yourself**.
   - **Exclusive Skill Books**: When the host personally wins a Twelve Zodiac Cup, there is an **8%** chance to receive 1 rare Skill Book by mail (60% chance for one of the 4 Zodiac Cup-exclusive race skills, 40% chance for one of 8 upper skills).
 

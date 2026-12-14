@@ -36,7 +36,7 @@ In quick races, the corresponding stat score gets **+5%**; in live races, the mo
 These 13 EX races can only be held as **live race meetings**, and the **host must personally win** for the race to count as cleared and unlock advancements.
 
 ### URA Finale
-Senior Late December · Adaptive racecourse, surface, and distance (held at the default venue Nullum for now) · Open to trained or retired Umamusume (must use "Hold & run").
+Senior Late December · Adaptive racecourse, surface, and distance (a racecourse picked at random among those that suit your Umamusume's best surface and distance) · Open to trained or retired Umamusume (must use "Hold & run").
 - Opponent strength: 12-runner field, all guaranteed at least **S** rank, slightly above the host by 1 level, and all in **Great** mood.
 
 ### Twelve Zodiac Cups (12 Races)
@@ -62,7 +62,7 @@ In addition to GI-tier base rewards, when the host personally wins there is an *
 
 ## All 23 Racecourses and the Default Venue
 
-Starting in 0.2.0, all **14 Japanese racecourses** (10 JRA, 4 NAR) each have their own course: lap length, home straight, the start of every distance, bends and chutes (pockets) differ from venue to venue. 310 of the 322 races are held at their own venue; races without a venue (the 10 overseas races and the URA Finale) are held at the default venue **Nullum** for now.
+Starting in 0.2.0, all **14 Japanese racecourses** (10 JRA, 4 NAR) each have their own course: lap length, home straight, the start of every distance, bends and chutes (pockets) differ from venue to venue. 310 of the 322 races are held at their own venue; the 10 overseas races are held at the default venue **Nullum** for now, and the URA Finale is held at a racecourse picked at random among those that suit your Umamusume's best surface and distance.
 
 - **Automatic venue switching**: Before a race opens, its venue is built automatically. The first build takes a while; after that, only what changes is laid again.
 - **Inner / outer courses**: Kyoto, Nakayama, Hanshin, Niigata, Oi, and Funabashi have two courses of one surface. Races use the course they use in reality; where both courses have that distance and the race does not specify one, a course is picked at random.
@@ -87,7 +87,7 @@ Starting in 0.2.0, all **14 Japanese racecourses** (10 JRA, 4 NAR) each have the
 | Funabashi | Left-handed | dirt outer / inner | 5 | the inner course is a separate loop inside the outer one |
 | Kawasaki | Left-handed | dirt | 5 | — |
 | Morioka | Left-handed | dirt outside, turf inside | 3 | — |
-| Nullum (default) | Right-handed | turf | — | the old stadium; races without a venue (overseas races, URA Finale) are held here |
+| Nullum (default) | Right-handed | turf | — | the old stadium; races without a venue (overseas races) are held here |
 
 **Overseas racecourses (9, since 0.1.4)**
 
