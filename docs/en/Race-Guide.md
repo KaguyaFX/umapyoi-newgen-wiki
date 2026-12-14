@@ -121,7 +121,8 @@ Runners have no physical collision with each other, but a wedge-shaped blocking 
 ### Skill Effect Panel
 During a race, a **skill effect panel** appears at the top left of the screen, showing all currently active skills and their effects:
 
-`<placeholder :D imstill making image>`
+<img width="1605" height="980" alt="image" src="https://github.com/user-attachments/assets/d1112e5c-c147-475e-bfae-4bf8f939bb86" />
+This image was quickly generated using AI, and I apologize if it looks a little strange? Please review the content below to determine its actual purpose :)
 
 - **Top summary line (wind icon)**: Shows the combined change to the **Umamusume speed bonus**. For example, `+12%` with Speed II (+40%) and Slowness I (-20%) is calculated as `(1 + 0.4) × (1 - 0.2) - 1`. This changes the speed bonus, not your whole speed.
 - **Skill rows and time bars**: One row per active skill, showing the skill's icon, one small icon per effect with its level or factor, and a time bar underneath. All time bars share one scale so their lengths can be compared directly. Rows stay on screen for at least **2 seconds**.
