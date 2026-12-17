@@ -52,10 +52,11 @@ Skill Books found in chests do not include evolved skills or Zodiac Cup-exclusiv
 
 ### Umamusume Apparel
 Can be worn in the "Umamusume Apparel" slot after equipping an Umamusume Soul; purely cosmetic with no stat bonuses:
-- **4 craftable permanent costumes** (right-click while holding to equip directly):
+- **5 craftable permanent costumes** (right-click while holding to equip directly):
   - **Tracen Training Uniform**: 6× Red Wool + 2× White Wool + 1× Carat
   - **Tracen Summer Uniform**: 6× Purple Wool + 2× White Wool + 1× Carat
   - **Tracen Winter Uniform**: 8× Purple Wool + 1× Carat
+  - **Tracen Winter Uniform (Pink)**: 6× Pink Wool + 2× Purple Wool + 1× Carat (shaped like the winter uniform: pink wool around the Carat on top, purple wool down the middle)
   - **Tracen Swimsuit**: 5× Leather + 1× Blue Dye + 1× Carat
 - **6 special decorative costumes** (White T-Shirt, Starting Future Costume, Kasamatsu Tracen Training Uniform, Kindergarten Uniform, Super Suki♡Shuki Rush! Black/Pink): Currently have no survival crafting recipes in this version and must be obtained via Creative mode or datapacks; drag them manually into the Curios apparel slot to equip.
 

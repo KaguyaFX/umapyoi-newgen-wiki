@@ -1,6 +1,6 @@
 # Umapyoi: NewGen Wiki
 
-**Umapyoi: NewGen** 是 Minecraft《赛马娘 Pretty Derby》主题模组 **Umapyoi** 的非官方重制与续作分支 :D
+**Umapyoi: NewGen** 是 Minecraft《赛马娘 Pretty Derby》主题模组 **Umapyoi** 的非官方重制与续作分支 :D（当前适用版本：**0.2.1 beta** · Minecraft 1.21.1 / NeoForge）
 
 > [!NOTE]
 > 本模组为个人维护的非官方续作，与原版 Umapyoi 共享模组 ID，**请勿同时安装**。遇到问题请直接向 [umapyoi_kaguyaBuild](https://github.com/KaguyaFX/umapyoi_kaguyaBuild/issues) 反馈，勿向原版作者提交。
@@ -42,7 +42,7 @@ Github: https://github.com/KaguyaFX
 - [育成双路线：自动训练与自主育成](Training-and-Career) — 两种育成方式对比、训练流程、日常成长来源与毕业奖励
 - [特质、性格与生涯事件](Traits-and-Events) — 7 种马娘特质、17 种性格与互斥组合、自主育成事件应对指南
 - [技能与进化](Skills-and-Evolution) — 技能学习、异样的萝卜宝石进化路线，以及全部 **35 个技能数据速查表**
-- [退役、本格化与因子继承](Retirement-and-Inheritance) — 退役流程、全部 **18 种因子效果表**、双亲继承、因子拆解与研究台
+- [退役、本格化与因子继承](Retirement-and-Inheritance) — 退役规则、因子效果速查表（含适性）、三代血统与双亲继承、因子研究书、拆解台与研究台
 
 ### 比赛系统与赛事数据
 - [比赛系统总览](Racing-Overview) — 快速比赛与实跑比赛会对比、比赛券、赛程日历、八大赛事加成、十二星座杯与自定义比赛
@@ -51,4 +51,8 @@ Github: https://github.com/KaguyaFX
 - [比赛与赛场数据](Race-List) — 游戏内全部 **323 场比赛**、**23 座赛场**（14 座日本赛场与 9 座海外赛场）、**13 场重大赛事**、**八大赛事**与**十二星座杯**完整数据
 
 ### 世界探索与杂项
-- [世界探索、装饰与杂项](World-and-Misc) — 训练员村民交易、宝箱掉落等
+- [世界探索、装饰与杂项](World-and-Misc) — 训练员村民交易、宝箱掉落、服饰、相机与特色武器等
+
+### 其他
+- [新继承系统指导](New-Inheritance-Guide) — 0.2.1 继承重做对照、三代血统规划与种马培育导览
+- [Wiki 更新记录](ChangeLog) — 各版本模组更新与 Wiki 页面修改存档

@@ -42,7 +42,7 @@ Each of the five stats ranges from `G-` (0) to `MAX` (39). The initial cap is us
 > **Growth rates** (such as Speed +20%) affect not only training growth, but also directly amplify the final output of the corresponding stat in the survival world.
 
 ### Extra Stats
-- **Physique**: Defaults to 1 (up to 5 via factor inheritance). Auto-training consumes 1 point per training session; at the start of a career, Physique is factored in once to determine the guaranteed minimum and Support Card durability.
+- **Physique**: Defaults to 2 for newly activated souls (existing souls keep their previous value; up to 5 via factor inheritance). Auto-training consumes 1 point per training session; at the start of a career, Physique is factored in once to determine the guaranteed minimum and Support Card durability.
 - **Talent (Learning Uses)**: Defaults to 6. Consumes 1 point when right-clicking directly to read training Notepads/Writings/Scrolls.
 - **Memory (Skill Slots)**: Defaults to 5 slots (the unique skill takes 1 slot), determining how many skills can be learned at most.
 - **Action Points (AP)**: The resource spent to cast active skills. Normally regenerates automatically at **20 points/sec**; higher Wisdom increases the cap.

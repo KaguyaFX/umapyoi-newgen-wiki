@@ -15,7 +15,7 @@
 | **Create** | Version for 1.21.1 | Optional; enables mixing recipes for the 8 specialty foods and drinks |
 
 - Do not install the original Umapyoi at the same time.
-- On a server, the server and every player must use 0.2.0 (the network protocol is 1.1; mismatched versions are refused).
+- On a server, the server and every player must all use 0.2.1 (the network protocol is still 1.1, but the new items and data require matching versions).
 - With Patchouli installed, you automatically receive a *Tracen Trainers' Manual* when entering a world for the first time. You can also craft one with **any book + Carat**.
 - If you install third-party Umamusume or Support Card addons on the server and want them included in the random gacha pool, add their mod IDs to `pool_namespaces` in the server config file `umapyoi-common.toml`.
 

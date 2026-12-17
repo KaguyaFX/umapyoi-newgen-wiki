@@ -130,6 +130,10 @@ export default defineConfig({
           "text": "其他",
           "items": [
             {
+              "text": "新继承系统指导",
+              "link": "/New-Inheritance-Guide"
+            },
+            {
               "text": "Wiki 更新记录",
               "link": "/ChangeLog"
             }
@@ -231,6 +235,10 @@ export default defineConfig({
             "text": "Other",
             "items": [
               {
+                "text": "New Inheritance Guide",
+                "link": "/en/New-Inheritance-Guide"
+              },
+              {
                 "text": "Wiki Changelog",
                 "link": "/en/ChangeLog"
               }
@@ -242,7 +250,7 @@ export default defineConfig({
           "text": "Edit this page on GitHub"
         },
         "footer": {
-          "message": "Umapyoi: NewGen Wiki (For version: 0.2.0 beta · Minecraft 1.21.1 / NeoForge) · Repository: <a href=\"https://github.com/KaguyaFX/umapyoi_kaguyaBuild/tree/Beta-1.21\">umapyoi_kaguyaBuild</a> · This mod is a personally maintained unofficial fork of Umapyoi."
+          "message": "Umapyoi: NewGen Wiki (For version: 0.2.1 beta · Minecraft 1.21.1 / NeoForge) · Repository: <a href=\"https://github.com/KaguyaFX/umapyoi_kaguyaBuild/tree/Beta-1.21\">umapyoi_kaguyaBuild</a> · This mod is a personally maintained unofficial fork of Umapyoi."
         }
       },
     },
@@ -274,6 +282,6 @@ export default defineConfig({
   }
 },
     socialLinks: [{ icon: 'github', link: 'https://github.com/KaguyaFX/umapyoi_kaguyaBuild' }],
-    footer: { message: "Umapyoi: NewGen Wiki（适用版本：0.2.0 beta · Minecraft 1.21.1 / NeoForge） · 仓库：<a href=\"https://github.com/KaguyaFX/umapyoi_kaguyaBuild/tree/Beta-1.21\">umapyoi_kaguyaBuild</a> · 本模组为个人维护的非官方 Umapyoi 分支。" },
+    footer: { message: "Umapyoi: NewGen Wiki（适用版本：0.2.1 beta · Minecraft 1.21.1 / NeoForge） · 仓库：<a href=\"https://github.com/KaguyaFX/umapyoi_kaguyaBuild/tree/Beta-1.21\">umapyoi_kaguyaBuild</a> · 本模组为个人维护的非官方 Umapyoi 分支。" },
   },
 })

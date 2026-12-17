@@ -23,7 +23,7 @@ An Umamusume Soul newly activated at the [Three Goddesses Statue](Summoning-and-
 
 Place an Umamusume Soul into a Training Terminal, insert **Support Cards** or **training books** into the 6 support slots, and click "Start" to begin auto-training.
 
-A newly activated soul starts with **1 Physique** by default (up to 5 via factor inheritance). Every 13 seconds, 1 round finishes, consuming 1 Physique, 1 durability from each Support Card, and 1 copy of each training book, then applying all support effects.
+A newly activated soul starts with **2 Physique** by default (existing souls keep their previous value; up to 5 via factor inheritance). Every 13 seconds, 1 round finishes, consuming 1 Physique, 1 durability from each Support Card, and 1 copy of each training book, then applying all support effects.
 
 **Resolution Order Tip**: The terminal resolves slots 1→6 in order, and **deducts 1 Physique before applying support effects**. Placing Support Cards that add skill slots (Memory Increase) or have the acupuncture event in earlier slots lets later slots benefit right away.
 

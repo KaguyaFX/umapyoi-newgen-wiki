@@ -2,8 +2,8 @@
 
 This page lists all **321 enterable official races** in the game (plus 1 freely customizable EX Custom Race Ticket template), **23 racecourses** (9 of them overseas), **14 races with stat modifiers**, **13 high-difficulty special races**, and **9 race tags**. For racing rules and gameplay, see [Racing System Overview](Racing-Overview) and [Live Race Guide](Race-Guide).
 
-- **By tier**: GI **42** · GII **43** · GIII **75** · Open **120** · Pre-OP **26** · Debut **1** · EX official races **14** (URA 1 + Twelve Zodiac Cups 12 + Jericho Cup 1)
-- **By surface**: Turf **233** · Dirt **86** · Adaptive **2**
+- **By tier**: GI **42** · GII **42** · GIII **77** · Open **119** · Pre-OP **26** · Debut **1** · EX official races **14** (URA 1 + Twelve Zodiac Cups 12 + Jericho Cup 1)
+- **By surface**: Turf **226** · Dirt **93** · Adaptive **2**
 
 ---
 
@@ -62,7 +62,7 @@ In addition to GI-tier base rewards, when the host personally wins there is an *
 
 ## All 23 Racecourses and the Default Venue
 
-Starting in 0.2.0, all **14 Japanese racecourses** (10 JRA, 4 NAR) each have their own course: lap length, home straight, the start of every distance, bends and chutes (pockets) differ from venue to venue. 310 of the 322 races are held at their own venue; the 10 overseas races are held at the default venue **Nullum** for now, and the URA Finale is held at a racecourse picked at random among those that suit your Umamusume's best surface and distance.
+Starting in 0.2.0, all **14 Japanese racecourses** (10 JRA, 4 NAR) each have their own course: lap length, home straight, the start of every distance, bends and chutes (pockets) differ from venue to venue (starting in 0.2.1, every race at these 14 venues has an official start there). 310 of the 322 races are held at their own venue; the 10 overseas races are held at the default venue **Nullum** for now, and the URA Finale is held at a racecourse picked at random among those that suit your Umamusume's best surface and distance.
 
 - **Automatic venue switching**: Before a race opens, its venue is built automatically. The first build takes a while; after that, only what changes is laid again.
 - **Inner / outer courses**: Kyoto, Nakayama, Hanshin, Niigata, Oi, and Funabashi have two courses of one surface. Races use the course they use in reality; where both courses have that distance and the race does not specify one, a course is picked at random.
@@ -198,7 +198,7 @@ Winning all races in a set lights up that tag in the Umamusume Soul's race histo
 | Twinkle Series Debut | Adaptive | Adaptive | Adaptive | Junior Early January |
 
 <details>
-<summary><strong>GII Races (43 total, click to expand)</strong></summary>
+<summary><strong>GII Races (42 total, click to expand)</strong></summary>
 
 | Race Name | Racecourse | Surface | Distance | Schedule | Notes |
 | :--- | :---: | :---: | :--- | :--- | :--- |
@@ -212,8 +212,7 @@ Winning all races in a set lights up that tag in the Umamusume Soul's race histo
 | Flora Stakes | Tokyo | Turf | 2000 m (Medium) | Classic Late April | — |
 | Aoba Sho | Tokyo | Turf | 2400 m (Medium) | Classic Late April | — |
 | Kyoto Shimbun Hai | Kyoto | Turf | 2200 m (Medium) | Classic Early May | — |
-| Aoi Stakes | Kyoto | Turf | 1200 m (Sprint) | Classic Late May | — |
-| Kanto Oaks | Kawasaki | Dirt | 1600 m (Mile) | Classic Late June | — |
+| Kanto Oaks | Kawasaki | Dirt | 2100 m (Medium) | Classic Late June | — |
 | Sapporo Kinen | Sapporo | Turf | 2000 m (Medium) | Classic / Senior Late August | — |
 | Centaur Stakes | Hanshin | Turf | 1200 m (Sprint) | Classic Early September | — |
 | Rose Stakes | Hanshin | Turf | 1800 m (Mile) | Classic Early September | — |
@@ -232,7 +231,7 @@ Winning all races in a set lights up that tag in the Umamusume Soul's race histo
 | Stayers Stakes | Nakayama | Turf | 3600 m (Long) | Classic / Senior Early December | — |
 | Hanshin Cup | Hanshin | Turf | 1400 m (Sprint) | Classic / Senior Late December | — |
 | Nikkei Shinshun Hai | Kyoto | Turf | 2400 m (Medium) | Senior Early January | — |
-| Tokai Stakes | Chukyo | Turf | 2200 m (Medium) | Senior Late January | — |
+| Tokai Stakes | Chukyo | Dirt | 1800 m (Mile) | Senior Late January | — |
 | American Jockey Club Cup | Nakayama | Turf | 2200 m (Medium) | Senior Late January | — |
 | Kyoto Kinen | Kyoto | Turf | 2200 m (Medium) | Senior Early February | — |
 | Nakayama Kinen | Nakayama | Turf | 1800 m (Mile) | Senior Late February | — |
@@ -249,7 +248,7 @@ Winning all races in a set lights up that tag in the Umamusume Soul's race histo
 </details>
 
 <details>
-<summary><strong>GIII Races (75 total, click to expand)</strong></summary>
+<summary><strong>GIII Races (77 total, click to expand)</strong></summary>
 
 | Race Name | Racecourse | Surface | Distance | Schedule | Notes |
 | :--- | :---: | :---: | :--- | :--- | :--- |
@@ -274,6 +273,8 @@ Winning all races in a set lights up that tag in the Umamusume Soul's race histo
 | Marine Cup | Funabashi | Dirt | 1600 m (Mile) | Classic / Senior Early April | — |
 | Arlington Cup | Hanshin | Turf | 1600 m (Mile) | Classic Early April | — |
 | Downhill Turf | Santa Anita | Turf | 1300 m (Sprint) | Classic / Senior Early April | Overseas (USA); A downhill turf course turning both ways in reality; left-handed for now |
+| Unicorn Stakes | Tokyo | Dirt | 1600 m (Mile) | Classic Early May | — |
+| Aoi Stakes | Kyoto | Turf | 1200 m (Sprint) | Classic Late May | — |
 | Mermaid Stakes | Hanshin | Turf | 2000 m (Medium) | Classic / Senior Early June | — |
 | Epsom Cup | Tokyo | Turf | 1800 m (Mile) | Classic / Senior Early June | — |
 | Naruo Kinen | Hanshin | Turf | 2000 m (Medium) | Classic / Senior Early June | — |
@@ -332,7 +333,7 @@ Winning all races in a set lights up that tag in the Umamusume Soul's race histo
 </details>
 
 <details>
-<summary><strong>Open (OP) Races (120 total, click to expand)</strong></summary>
+<summary><strong>Open (OP) Races (119 total, click to expand)</strong></summary>
 
 | Race Name | Racecourse | Surface | Distance | Schedule |
 | :--- | :---: | :---: | :--- | :--- |
@@ -357,21 +358,20 @@ Winning all races in a set lights up that tag in the Umamusume Soul's race histo
 | Wakagoma Stakes | Kyoto | Turf | 2000 m (Medium) | Classic Late January |
 | Crocus Stakes | Tokyo | Turf | 1400 m (Sprint) | Classic Late January |
 | Elfin Stakes | Kyoto | Turf | 1600 m (Mile) | Classic Early February |
-| Marguerite Stakes | Hanshin | Dirt | 1200 m (Sprint) | Classic Late February |
+| Marguerite Stakes | Hanshin | Turf | 1200 m (Sprint) | Classic Late February |
 | Sumire Stakes | Hanshin | Turf | 2200 m (Medium) | Classic Late February |
 | Hyacinth Stakes | Tokyo | Dirt | 1600 m (Mile) | Classic Late February |
-| Shoryu Stakes | Chukyo | Turf | 1400 m (Sprint) | Classic Early March |
+| Shoryu Stakes | Chukyo | Dirt | 1400 m (Sprint) | Classic Early March |
 | Anemone Stakes | Nakayama | Turf | 1600 m (Mile) | Classic Early March |
 | Wakaba Stakes | Hanshin | Turf | 2000 m (Medium) | Classic Late March |
 | Fukuryu Stakes | Nakayama | Dirt | 1800 m (Mile) | Classic Early April |
 | Wasurenagusa Sho | Hanshin | Turf | 2000 m (Medium) | Classic Early April |
 | Tachibana Stakes | Kyoto | Turf | 1400 m (Sprint) | Classic Late April |
-| Tango Stakes | Kyoto | Turf | 1400 m (Sprint) | Classic Late April |
+| Tango Stakes | Kyoto | Dirt | 1400 m (Sprint) | Classic Late April |
 | Sweet Pea Stakes | Tokyo | Turf | 1800 m (Mile) | Classic Late April |
 | Principal Stakes | Tokyo | Turf | 2000 m (Medium) | Classic Early May |
-| Unicorn Stakes | Tokyo | Turf | 1600 m (Mile) | Classic Early May |
-| Seiryu Stakes | Tokyo | Turf | 1600 m (Mile) | Classic Early May |
-| Hosu Stakes | Kyoto | Turf | 1800 m (Mile) | Classic Late May |
+| Seiryu Stakes | Tokyo | Dirt | 1600 m (Mile) | Classic Early May |
+| Hosu Stakes | Kyoto | Dirt | 1800 m (Mile) | Classic Late May |
 | Shirayuri Stakes | Kyoto | Turf | 1800 m (Mile) | Classic Late May |
 | Tempozan Stakes | Hanshin | Dirt | 1400 m (Sprint) | Classic / Senior Early June |
 | Sleipnir Stakes | Tokyo | Dirt | 2100 m (Medium) | Classic / Senior Early June |
@@ -382,19 +382,19 @@ Winning all races in a set lights up that tag in the Umamusume Soul's race histo
 | Akhal Teke Stakes | Tokyo | Dirt | 1600 m (Mile) | Classic / Senior Late June |
 | Meitetsu Hai | Chukyo | Dirt | 1800 m (Mile) | Classic / Senior Early July |
 | Tomoe Sho | Hakodate | Turf | 1800 m (Mile) | Classic / Senior Early July |
-| Marine Stakes | Hakodate | Turf | 1700 m (Mile) | Classic / Senior Early July |
+| Marine Stakes | Hakodate | Dirt | 1700 m (Mile) | Classic / Senior Early July |
 | Fukushima TV Open | Fukushima | Turf | 1200 m (Sprint) | Classic / Senior Late July |
 | UHB Sho | Sapporo | Turf | 1200 m (Sprint) | Classic / Senior Early August |
-| Kanetsu Stakes | Niigata | Turf | 1700 m (Mile) | Classic / Senior Early August |
+| Kanetsu Stakes | Niigata | Turf | 1800 m (Mile) | Classic / Senior Early August |
 | Sapporo Nikkei Stakes | Sapporo | Turf | 2600 m (Long) | Classic / Senior Early August |
 | Aso Stakes | Kokura | Dirt | 1700 m (Mile) | Classic / Senior Early August |
-| BSN Sho | Niigata | Dirt | 1200 m (Sprint) | Classic / Senior Late August |
-| NST Sho | Niigata | Dirt | 1800 m (Mile) | Classic / Senior Late August |
+| BSN Sho | Niigata | Dirt | 1800 m (Mile) | Classic / Senior Late August |
+| NST Sho | Niigata | Dirt | 1200 m (Sprint) | Classic / Senior Late August |
 | Kokura Nikkei Open | Kokura | Turf | 1800 m (Mile) | Classic / Senior Late August |
 | Toki Stakes | Niigata | Turf | 1400 m (Sprint) | Classic / Senior Late August |
 | Tancho Stakes | Sapporo | Turf | 2600 m (Long) | Classic / Senior Early September |
 | Enif Stakes | Nakayama | Turf | 1400 m (Sprint) | Classic / Senior Early September |
-| Radio Nippon Sho | Nakayama | Turf | 1800 m (Mile) | Classic / Senior Early September |
+| Radio Nippon Sho | Nakayama | Dirt | 1800 m (Mile) | Classic / Senior Early September |
 | Port Island Stakes | Hanshin | Turf | 1600 m (Mile) | Classic / Senior Late September |
 | Nagatsuki Stakes | Nakayama | Dirt | 1200 m (Sprint) | Classic / Senior Late September |
 | Shinetsu Stakes | Niigata | Turf | 1400 m (Sprint) | Classic / Senior Early October |

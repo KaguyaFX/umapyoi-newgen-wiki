@@ -1,6 +1,6 @@
 # Umapyoi: NewGen Wiki
 
-**Umapyoi: NewGen** is an unofficial remake and continuation fork of the Minecraft *Umamusume: Pretty Derby*-themed mod **Umapyoi** :D
+**Umapyoi: NewGen** is an unofficial remake and continuation fork of the Minecraft *Umamusume: Pretty Derby*-themed mod **Umapyoi** :D (Current version: **0.2.1 beta** · Minecraft 1.21.1 / NeoForge)
 
 > [!NOTE]
 > This mod is a personally maintained unofficial continuation that shares the same mod ID as the original Umapyoi. **Do not install both at the same time.** If you encounter any issues, please report them directly to [umapyoi_kaguyaBuild](https://github.com/KaguyaFX/umapyoi_kaguyaBuild/issues) rather than to the original authors.
@@ -42,7 +42,7 @@ I admit contacting me is a bit of a hassle.
 - [Two Training Routes: Auto-Training and Career](Training-and-Career) — Comparison of both training methods, training workflow, daily growth sources, and career completion rewards
 - [Traits, Personalities, and Career Events](Traits-and-Events) — 7 Uma traits, 17 personalities and mutually exclusive combinations, and a guide to handling career events
 - [Skills and Evolution](Skills-and-Evolution) — Skill learning, Strange Carat evolution paths, and a **quick-reference data table for all 35 skills**
-- [Retirement, Graduation, and Factor Inheritance](Retirement-and-Inheritance) — Retirement workflow, **effects table for all 18 factors**, dual-parent inheritance, Factor Decomposition Table, and Factor Research Table
+- [Retirement, Graduation, and Factor Inheritance](Retirement-and-Inheritance) — Retirement rules, factor effects quick-reference table (including aptitudes), three-generation inheritance, Factor Study Book, Decomposition Table, and Research Table
 
 ### Racing System and Race Data
 - [Racing System Overview](Racing-Overview) — Quick races vs. live race meetings, Race Tickets, race calendar, Eight Great Races bonuses, Twelve Zodiac Cups, and Custom Races
@@ -51,4 +51,8 @@ I admit contacting me is a bit of a hassle.
 - [Race and Racecourse Data](Race-List) — Complete data for all **323 races**, **23 racecourses** (14 Japanese racecourses and 9 overseas racecourses), **13 Major Matches**, the **Eight Great Races**, and the **Twelve Zodiac Cups** in the game
 
 ### World Exploration and Misc
-- [World Exploration, Decorations, and Misc](World-and-Misc) — Trainer villager trades, chest loot, and more
+- [World Exploration, Decorations, and Misc](World-and-Misc) — Trainer villager trades, chest loot, costumes, cameras, special weapons, and more
+
+### Other
+- [New Inheritance Guide](New-Inheritance-Guide) — Old-vs-new overview for the 0.2.1 inheritance rework, three-generation pedigree planning, and legacy parent guide
+- [Wiki Changelog](ChangeLog) — Archive of mod updates and Wiki page changes by version

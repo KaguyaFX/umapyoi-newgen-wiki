@@ -27,7 +27,7 @@ On the second page of the [Three Goddesses Statue](Summoning-and-Goddesses) inte
 
 ## How to Obtain: Offerings and Grace
 
-Open the Three Goddesses Statue interface, click the arrow in the top-right corner to switch to the blessings page, and place offerings into the offering slot to **consume them immediately** and convert them into Grace points:
+Open the Three Goddesses Statue interface, click the arrow in the top-right corner to switch to the blessings page, and place offerings into the offering slot to **consume them immediately** and convert them into Grace points (in addition to blessings, Grace is also spent on dual-parent factor inheritance at the [Three Goddesses Statue](Summoning-and-Goddesses)):
 
 | Offering | Grace Points | Block Equivalent | Grace Points |
 | :--- | :---: | :--- | :---: |

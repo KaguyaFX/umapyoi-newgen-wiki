@@ -85,7 +85,7 @@ Surplus **activated Umamusume Souls** or **Support Cards** can be placed into a 
 The **Three Goddesses Statue** (3× Carat + 1× Block of Quartz + 3× Stone; can also be bought from a Level 5 Mason villager) is 2 blocks tall. The arrow in the top-right corner of its interface switches between the **Activation / Inheritance page** and the **[Three Goddesses' Blessings](Blessings) page**.
 
 ### Activation Process
-1. Place 1 **Faded Umamusume Soul** into the center slot—no XP or other materials are consumed. Wait **10 seconds** to take out a brand-new **Umamusume Soul**.
+1. Place 1 **Faded Umamusume Soul** into the center slot—without parent Spirits it remains free, consuming no Grace, XP, or other materials. Wait **10 seconds** to take out a brand-new **Umamusume Soul** (newly activated souls start with **2 Physique**, allowing 2 trainings; existing souls keep their previous Physique).
 2. At the moment of activation, the following are automatically rolled for the Umamusume Soul:
    - **2 Uma traits** (chosen randomly from 7, with no duplicates)
    - **1 negative personality** (chosen randomly from 12; kept only in a career)
@@ -97,7 +97,9 @@ The **Three Goddesses Statue** (3× Carat + 1× Block of Quartz + 3× Stone; can
   - **Place either 0 or 2** (placing only 1 will not start activation).
   - **Activation does not consume the parent Spirits**, so both Spirits can stay in the statue and be reused an unlimited number of times.
   - The **character entries** of the faded soul and the two Spirits **must all be distinct from one another** (different costume variants of the same character can inherit from each other).
-- Inheritance takes effect all at once when activation finishes, applying the left Spirit's factors first and then the right Spirit's factors. For exact bonuses of each factor type, see [Retirement, Graduation, and Factor Inheritance](Retirement-and-Inheritance).
+- **Grace cost**: Breeding with two Spirits consumes **Grace** stored in the statue—base **8**, plus **2** per level of blue and aptitude factors, plus **8** per level of Physique, Talent, Memory, and Action Pt factors across both parent Spirits (green factors, white factors, and grandparents cost nothing; a usual pair costs **20–30** Grace). The statue page shows the inheritance cost against stored Grace (green when Grace suffices, red when not), and activation waits until enough Grace is available. Activating without Spirits stays free.
+- **New soul preview**: With two Spirits placed, hover over the empty **result slot** to preview guaranteed bonuses (stat caps, Physique and other extra stats, and aptitude changes such as Turf Aptitude `G → D`) and which parent or grandparent provides them. White factors and skills are omitted because they are chance-based.
+- Inheritance takes effect all at once when activation finishes, counting both parent Spirits and up to 4 recorded grandparents. For exact factor rules, see [Retirement, Graduation, and Factor Inheritance](Retirement-and-Inheritance); for breeding strategy, see the [New Inheritance Guide](New-Inheritance-Guide).
 
 > [!WARNING]
 > If you feed items into the Three Goddesses Statue automatically with hoppers, it is recommended to keep both Spirits filled or activate manually; in addition, **breaking the Three Goddesses Statue clears all Grace points stored inside** (items in the slots still drop normally).

@@ -3,6 +3,53 @@
 
 To avoid confusion, future updates will also be archived here.
 
+## 2026-12-17 PST (0.2.1 beta)
+
+### Mod Updates
+
+**Inheritance rework**
+- Reworked factors and inheritance across the board to curb stat inflation and make progression clearer (the numbers of the new inheritance system may still change based on feedback).
+- Each soul's retirement result is now fixed to its own number assigned when created at the Three Goddesses Statue (older souls receive one the first time they are placed on a Retire Register Lectern); taking her in and out or enchanting no longer changes the Spirit, though changing her stats or skills before registering can still change it.
+- Retirement factor rules: Blue is weighted by the five stats (Level I–III at B or better, else I–II); Red is 80% an aptitude (config `aptitude_factor_chance`, drawn from aptitudes at A or better, or her highest if she has no A) and 20% Physique, Talent, Memory, or Action Pt at 5% each (Level I–III at total rating UG- or better, else I–II); Green is her unique skill at Level I; White (stat experiences, Effective Learning, Action Planning, and learned inheritable skills) rolls 0–III (no longer up to V). Levels directly from retirement cap at III; IV and V require merging.
+- Added three-generation inheritance: Spirits record their two parents (name, blue, and red factors). Parents: Blue raises cap by level and starting value by +1 (I, II), +2 (III, IV), or +3 (V); Red extra stats work as before; White stat experiences raise cap only (50% chance of +1 per level, averaging +2.5 at Level V); Effective Learning, Action Planning, skills, and Green work as before. Grandparents (up to 4, may repeat): Blue raises cap by +1 (I, II), +2 (III, IV), or +3 (V) and starting value by +1 from Level III; Red extra stats apply at half level rounded down (+1 at II and III); aptitudes apply at half level; grandparent white, green, and skills do nothing.
+- Added aptitude inheritance: levels of the same aptitude add up (parents full, grandparents half); totals of 1 / 4 / 7 / 10 raise the aptitude by +1 / +2 / +3 / +4 grades from the soul's inborn aptitude each generation, never above A (inborn C needs 4 to reach A, D needs 7, E needs 10; F caps at B, G caps at C).
+- Newly activated souls start with **2 Physique** (2 trainings, up from 1; Physique factors still raise it up to 5; existing souls keep theirs).
+- Redesigned the Umamusume Spirit tooltip card: shows name, coloured plates with levels for blue/red/green factors, both parents' blue and red factors below, white factor count with `Shift` (hold `Shift` to view white factors), and remaining decomposition uses in the corner once unlocked. Older Spirits remain usable (may hold multiple coloured factors and higher levels, have no parents recorded, and existing factors can still be upgraded).
+- Fixed the description of the white factor Effective Learning, which previously said "more skill slots" instead of more training book uses.
+
+**Factor tables, Factor Study Book, and Three Goddesses Statue**
+- Breeding with two Spirits at the Three Goddesses Statue now costs **Grace** stored in the statue: base 8, plus 2 per level of blue and aptitude factors, plus 8 per level of Physique, Talent, Memory, and Action Pt factors across both parent Spirits (green, white, and grandparents cost nothing; a usual pair costs 20–30; the statue waits until Grace suffices; activating without Spirits stays free). The statue page shows the cost against stored Grace (green when sufficient, red when not).
+- Added a **New Soul Preview** when hovering the statue's empty result slot with two Spirits placed, showing guaranteed bonuses (caps, Physique and other extra stats, and aptitude changes) and which parent or grandparent provides them (omitting chance-based white factors and skills).
+- Added the **Factor Study Book**: shaped recipe of Carat + Water Bottle + Carat on the top row and a Book in the center (returns an empty Glass Bottle).
+- Reworked the **Factor Decomposition Table** with a new screen: inspect factors before paying; spend 1 Factor Study Book to unlock; extract up to 2 coloured factors (tracked on the Spirit; green factors can now be extracted); white factors do not use the count but destroy another white factor at random (the last one is free); every extracted factor has an 80% chance to lose 1 level (Level I stays I); progress stays on the Spirit so you can pause, resume, or still breed; added Recycle (2 Carats, or 1 if unlocked, with an orange second confirmation), top result bar, and crystal/page sounds.
+- Reworked the **Factor Research Table** with a new screen: single row with a Carat slot and rainbow bar (1 Carat converts immediately into 2 merge uses, max 10; breaking the table drops Carats but loses stored uses), Spirit (or shard), shard, and result; 1 use per merge, equal levels +1 and different levels keep the higher one; a Spirit holds at most 1 blue, 1 red, 1 green, and unlimited white factors; coloured shards merge only with identical factors while white shards can be bundled; top bar shows changes or why no result is produced, and no-op merges are refused without consuming shards or uses; merging keeps the Spirit's recorded parents.
+
+**Races and the racecourse**
+- Replaced the grandstand with a new three-gallery open stand (ground-floor crosswalk and two upper galleries) with stairwells and a canopy (small custom ovals get a smaller version), keeping the same size, tunnels, and entrance so the paddock, deck passage, and spectator arrival are unchanged.
+- Runners now slow down to a walk after crossing the finish line and stay on the course until the fireworks end (instead of stopping immediately); in races that start from a chute, runners no longer reappear at the start after the line.
+- Slow Metabolism and Hyper Mood soul bonuses now take effect within a second.
+- Fixed the race skill effect panel rendering when ImmediatelyFast is installed.
+- Corrected 14 races (surface, distance, or grade; old → new): Marguerite Stakes (dirt → turf); Shoryu Stakes, Tango Stakes, Hosu Stakes, Seiryu Stakes, Marine Stakes, Radio Nippon Sho (turf → dirt); Aoi Stakes (GII → GIII); Unicorn Stakes (OP turf → GIII dirt); Kanto Oaks (1600 → 2100 m); Tokai Stakes (turf 2200 → dirt 1800 m); Kanetsu Stakes (1700 → 1800 m); NST Sho (1800 → 1200 m) and BSN Sho (1200 → 1800 m, which had swapped distances). Every race at the 14 Japanese venues now has an official start there.
+
+**Other**
+- Added a new outfit, **Tracen Winter Uniform (Pink)**: 6× Pink Wool + 2× Purple Wool + 1× Carat (shaped like the winter uniform).
+- Existing worlds open as they are; the network protocol remains 1.1, but the server and all players must use 0.2.1 due to new items and data.
+- Documentation note for 0.2.0: the in-game manual still states the URA Finale is held at Nullum, whereas it picks a suitable venue at random (already accurate on the wiki).
+
+### Wiki Updates
+
+- [New Inheritance Guide](New-Inheritance-Guide): Translated the 0.2.1 inheritance transition and breeding strategy guide into English and added it to the sidebar.
+- [Retirement, Graduation, and Factor Inheritance](Retirement-and-Inheritance): Rewrote the factor table (with aptitudes and grandparents), retirement roll and fixed-result rules, Three Goddesses Statue inheritance and Grace cost, Factor Study Book, Factor Decomposition Table, and Factor Research Table for 0.2.1, and linked to the New Inheritance Guide.
+- [Gacha, Pedestals, and the Three Goddesses Statue](Summoning-and-Goddesses): Added dual-parent inheritance Grace cost and display, result-slot new soul preview, grandparent lineage, and 2 starting Physique for newly activated souls.
+- [Three Goddesses' Blessings](Blessings): Noted that Grace is also spent on dual-parent factor inheritance at the Three Goddesses Statue.
+- [Becoming an Umamusume: Soul, Stats, and Status](Umamusume-Basics): Updated default Physique for newly activated souls to 2 (existing souls keep their previous value).
+- [Two Training Routes](Training-and-Career): Updated default starting Physique in auto-training to 2 (existing souls keep their previous value).
+- [Getting Started and Basic Controls](Getting-Started): Updated the multiplayer version requirement to 0.2.1.
+- [Race Meetings, Race Phone, and Betting](Race-Meeting-and-Betting): Added the new three-gallery open grandstand description and noted that runners slow to a walk after the finish line until the fireworks end.
+- [Race and Racecourse Data](Race-List): Corrected all 14 races' surface, distance, or tier, updated the tier and surface totals, and noted that every race at the 14 Japanese venues now has an official start there.
+- [World Exploration, Decorations, and Misc](World-and-Misc): Added Tracen Winter Uniform (Pink) and its crafting recipe under craftable costumes.
+- [Home](/en/) and footer: Added the 0.2.1 beta version note, updated the Retirement and Inheritance summary, added links to the New Inheritance Guide and Changelog, and updated the footer version to 0.2.1 beta.
+
 ## 2026-12-14 PST (0.2.0 beta)
 
 ### Mod Updates
