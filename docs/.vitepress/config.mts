@@ -127,6 +127,15 @@ export default defineConfig({
           ]
         },
         {
+          "text": "工具",
+          "items": [
+            {
+              "text": "继承模拟器",
+              "link": "/Inheritance-Simulator"
+            }
+          ]
+        },
+        {
           "text": "其他",
           "items": [
             {
@@ -228,6 +237,15 @@ export default defineConfig({
               {
                 "text": "World Exploration, Decorations, and Misc",
                 "link": "/en/World-and-Misc"
+              }
+            ]
+          },
+          {
+            "text": "Tools",
+            "items": [
+              {
+                "text": "Inheritance Simulator",
+                "link": "/en/Inheritance-Simulator"
               }
             ]
           },

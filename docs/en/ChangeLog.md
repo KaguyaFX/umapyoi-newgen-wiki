@@ -38,6 +38,7 @@ To avoid confusion, future updates will also be archived here.
 
 ### Wiki Updates
 
+- [Inheritance Simulator](Inheritance-Simulator): added a Tools section with the inheritance simulator.
 - [New Inheritance Guide](New-Inheritance-Guide): Translated the 0.2.1 inheritance transition and breeding strategy guide into English and added it to the sidebar.
 - [Retirement, Graduation, and Factor Inheritance](Retirement-and-Inheritance): Rewrote the factor table (with aptitudes and grandparents), retirement roll and fixed-result rules, Three Goddesses Statue inheritance and Grace cost, Factor Study Book, Factor Decomposition Table, and Factor Research Table for 0.2.1, and linked to the New Inheritance Guide.
 - [Gacha, Pedestals, and the Three Goddesses Statue](Summoning-and-Goddesses): Added dual-parent inheritance Grace cost and display, result-slot new soul preview, grandparent lineage, and 2 starting Physique for newly activated souls.
