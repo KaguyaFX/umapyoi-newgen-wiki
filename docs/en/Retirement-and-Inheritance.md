@@ -19,7 +19,7 @@ Factors are divided by colour into four types: **Blue (five stats), Red (aptitud
 | Type | Factor Name | Max Level | Parent Effect (at Level L) | Grandparent Effect (Up to 4) |
 | :--- | :--- | :---: | :--- | :--- |
 | **Blue** | Speed / Stamina / Power / Guts / Wit | V | Stat cap `+L`; starting value `+1` (I, II) / `+2` (III, IV) / `+3` (V) | Stat cap `+1` (I, II) / `+2` (III, IV) / `+3` (V); starting value `+1` from III |
-| **Red (Aptitude)** | Turf / Dirt / Sprint / Mile / Medium / Long | III | Counts at full level toward matching aptitude (see below) | Counts at half level toward matching aptitude (see below) |
+| **Red (Aptitude)** | Turf / Dirt / Sprint / Mile / Medium / Long | V | Counts at full level toward matching aptitude (see below) | Counts at half level toward matching aptitude (see below) |
 | **Red (Extra Stat)** | Physique | III | Level I `+1`; Level II `+2` (1 in 3 chance of `+1`); Level III `+3` (max Physique 5) | Half level rounded down (`+1` at II and III) |
 | **Red (Extra Stat)** | Talent | III | Level I `+1`; Level II `+2` (1 in 3 chance of `+1`); Level III `+3` training book uses | Half level rounded down (`+1` at II and III) |
 | **Red (Extra Stat)** | Memory | III | Level I `+1`; Level II `+2` (1 in 3 chance of `+1`); Level III `+3` skill slots | Half level rounded down (`+1` at II and III) |
@@ -31,9 +31,10 @@ Factors are divided by colour into four types: **Blue (five stats), Red (aptitud
 | **White** | Action Planning | V | Chance to add up to `+(L × 100)` extra AP cap (guaranteed `+500` at Level V) | Does nothing |
 
 ### Aptitude Inheritance Thresholds
-Levels of the same aptitude factor add up across both generations—**parents count at full value, grandparents at half**. Each new generation is counted from her **inborn starting aptitude**, and inheritance never raises an aptitude above **A**:
+Levels of the same aptitude factor add up across both generations—**parents count at full value, grandparents at half**. Each new generation is counted from her **inborn starting aptitude**, and an aptitude can reach **S** at most:
 - Total effective level **1 / 4 / 7 / 10** raises the aptitude by **+1 / +2 / +3 / +4 grades**.
 - An inborn `C` needs a total of 4 to reach `A`, `D` needs 7, and `E` needs 10; an inborn `F` can reach `B` at most, and `G` can reach `C` at most.
+- Going from `A` to `S` takes **3 more grades**: an inborn `A` needs a total of 7 to reach `S`, an inborn `B` needs 10; an inborn `C` or lower cannot reach `S`.
 
 ---
 
@@ -41,7 +42,7 @@ Levels of the same aptitude factor add up across both generations—**parents co
 
 Every Umamusume Spirit produced on retirement contains **1 blue factor + 1 red factor + 1 green factor (her unique skill, Level I)**, plus white factors rolled by chance, and records her **two parents** (name, blue factor, and red factor).
 
-Levels rolled directly on retirement cap at **III**; **IV and V** can only be reached by merging at the Factor Research Table.
+Levels rolled directly on retirement cap at **III**; **IV and V** can only be reached by merging at the Factor Research Table (Physique, Talent, Memory and Action Points stop at III).
 
 | Factor Type | Selection Rule | Base Level | Higher-Level Threshold and Range |
 | :--- | :--- | :---: | :--- |
@@ -82,7 +83,7 @@ Shaped crafting recipe: top row `Carat + Water Bottle + Carat`, center `Book`. T
 - **Extracting white factors**: Does not use the coloured decomposition count, but taking one out **destroys another white factor on the Spirit at random**; extracting the last remaining white factor is free.
 - **Level loss**: Every factor extracted has an **80%** chance to lose 1 level (Level I stays Level I).
 - **Progress saved**: Decomposition progress stays on the Spirit—you can stop at any time, take it out, return to it later, or breed with it.
-- **Recycle**: Clicking the Recycle button turns the Spirit into **2 Carats**, or **1 Carat** if it has already been unlocked; the confirmation box turns orange and asks a second time before recycling.
+- **Scrap**: Clicking the Scrap button turns the Spirit into **2 Carats**, or **1 Carat** if it has already been unlocked; the confirmation box turns orange and asks a second time before scrapping.
 - **Result bar**: After taking a factor, the top bar displays what was gained (with any level change) and what was lost.
 
 ### Factor Research Table

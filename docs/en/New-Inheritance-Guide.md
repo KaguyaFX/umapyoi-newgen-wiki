@@ -61,7 +61,7 @@ As for the green factor representing the unique skill, although it can pass the 
 
 When planning a breeding goal, the most reliable approach is to lock in **one core main stat** (Speed is recommended for beginners) and **one target aptitude**, leaving the other stats aside for now.
 
-Aptitude increases are calculated from the sum of effective levels of the same aptitude factor across both generations—parents count at full value and the four grandparents count at half. Each new generation is still counted from her **inborn starting aptitude**, and inheritance can raise an aptitude to **A** at most:
+Aptitude increases are calculated from the sum of effective levels of the same aptitude factor across both generations—parents count at full value and the four grandparents count at half. Each new generation is still counted from her **inborn starting aptitude**, and inheritance can raise an aptitude to **S** at most (going from A to S takes 3 more grades):
 
 | Effective Level Sum | Aptitude Increase | Common Example |
 | :---: | :---: | :--- |
@@ -72,7 +72,7 @@ Aptitude increases are calculated from the sum of effective levels of the same a
 
 Because a quickly trained single-stat legacy parent will not have a high total rating, she can leave at most a level II aptitude factor on retirement. Getting a level III aptitude factor requires either merging at the Factor Research Table or raising the parent to a high rating.
 
-This means an Umamusume with an inborn **C** aptitude only needs a sum of 4 (+2 grades) to reach A; an inborn **D** needs a full three-generation pedigree reaching 7; an inborn **E** reaching 10 takes considerable effort; and an inborn **F** or **G** aptitude can at best reach B or C even with the full +4 grades.
+This means an Umamusume with an inborn **C** aptitude only needs a sum of 4 (+2 grades) to reach A; an inborn **D** needs a full three-generation pedigree reaching 7; an inborn **E** reaching 10 takes considerable effort; and an inborn **F** or **G** aptitude can at best reach B or C even with the full +4 grades. To take an inborn **A** aptitude on to **S**, you need a sum of 7; an inborn **B** needs 10. Aptitude factors can be merged up to Level V at the research table, so one Level V parent and one Level II parent are enough to reach 7.
 
 > [!TIP]
 > The four **Nameless Umamusume** (R-tier) have C aptitude in Turf, Dirt, and every distance, making them natural bases for aptitude customization. In addition, a future version will add a hidden race where R-tier Umamusume (or Easter egg Umamusume) have an advantage :3
