@@ -3,6 +3,24 @@
 
 To avoid confusion, future updates will also be archived here.
 
+## 2026-12-22 PST (0.2.2 beta)
+
+### Mod Updates
+
+- Took over parts of the original Umapyoi 1.13.2: corrected models for Agnes Digital, Chrono Genesis, Dumnheint, Forever Young, Haru Urara, Loves Only You, Matikane Fukukitaru, Mr.CB, and Phalaenopsis, and new head models for Loves Only You and Hishi Akebono under shared outfits.
+- The 6 special decorative costumes (White T-Shirt, Starting Future Costume, Kasamatsu Tracen Training Uniform, Kindergarten Uniform, Super Suki♡Shuki Rush! Black/Pink) can now be crafted.
+- Faded Umamusume Souls drawn from Umamusume pedestals now record their rarity.
+- The Three Goddesses Statue is now crafted from 3× Carat + 4× Stone, without the Block of Quartz.
+- The Trainers' Manual recipe takes only a plain book.
+- Getting a Race Ticket now unlocks the recipe for the Race Selection Lectern.
+- Fixed: with animation mods installed, computer runners' movements now show properly.
+- Fixed: without Patchouli installed, loading a world no longer logs an error about the manual.
+
+### Wiki Updates
+
+- [World Exploration, Decorations, and Misc](World-and-Misc): Added the recipes for the 6 special decorative costumes, and a warning that older Faded Umamusume Souls count as R rank.
+- [Getting Started and Basic Controls](Getting-Started), [Gacha, Pedestals, and the Three Goddesses Statue](Summoning-and-Goddesses): Updated the materials for the Three Goddesses Statue.
+
 ## 2026-12-21 PST (0.2.2 beta)
 
 ### Mod Updates

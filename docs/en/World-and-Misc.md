@@ -58,7 +58,15 @@ Can be worn in the "Umamusume Apparel" slot after equipping an Umamusume Soul; p
   - **Tracen Winter Uniform**: 8× Purple Wool + 1× Carat
   - **Tracen Winter Uniform (Pink)**: 6× Pink Wool + 2× Purple Wool + 1× Carat (shaped like the winter uniform: pink wool around the Carat on top, purple wool down the middle)
   - **Tracen Swimsuit**: 5× Leather + 1× Blue Dye + 1× Carat
-- **6 special decorative costumes** (White T-Shirt, Starting Future Costume, Kasamatsu Tracen Training Uniform, Kindergarten Uniform, Super Suki♡Shuki Rush! Black/Pink): Currently have no survival crafting recipes in this version and must be obtained via Creative mode or datapacks; drag them manually into the Curios apparel slot to equip.
+- **6 special decorative costumes** (craftable since 0.2.2 beta; drag them manually into the Curios apparel slot to equip):
+  - **White T-Shirt**: 6× White Wool + 1× Carat (shaped: Carat in the top middle; White Wool on both sides of it, across the whole middle row, and in the bottom middle)
+  - **Kasamatsu Tracen Training Uniform**: 4× White Wool + 4× Purple Wool + 1× Carat (shaped: Carat in the top middle with White Wool on both sides; in the two rows below, Purple Wool on both sides and White Wool in the middle)
+  - **Kindergarten Uniform**: White T-Shirt + 1× Cyan Dye
+  - **Starting Future Costume**: White T-Shirt + 1× **R-rank** Faded Umamusume Soul
+  - **Super Suki♡Shuki Rush! (Black / Pink)**: White T-Shirt + 1× Gray Dye / Pink Dye + 1× Carat
+
+> [!WARNING]
+> Faded Umamusume Souls drawn from Umamusume pedestals before 0.2.2 beta have no rarity recorded and always count as R. Before crafting the Starting Future Costume, check which soul you are putting in.
 
 ### Display Statues and Memories Figurines
 - **Umamusume Statue** (4× Stone + 1× Carat, or bought from a Level 3 Mason): 2-block-tall display stand; right-click with 1 Umamusume Soul to display that Umamusume's model, and right-click again to put 1 costume on top (right-clicking again removes the costume first, then the Umamusume Soul).

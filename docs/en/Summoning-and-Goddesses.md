@@ -82,7 +82,7 @@ Surplus **activated Umamusume Souls** or **Support Cards** can be placed into a 
 
 ## Three Goddesses Statue
 
-The **Three Goddesses Statue** (3× Carat + 1× Block of Quartz + 3× Stone; can also be bought from a Level 5 Mason villager) is 2 blocks tall. The arrow in the top-right corner of its interface switches between the **Activation / Inheritance page** and the **[Three Goddesses' Blessings](Blessings) page**.
+The **Three Goddesses Statue** (3× Carat + 4× Stone; can also be bought from a Level 5 Mason villager) is 2 blocks tall. The arrow in the top-right corner of its interface switches between the **Activation / Inheritance page** and the **[Three Goddesses' Blessings](Blessings) page**.
 
 ### Activation Process
 1. Place 1 **Faded Umamusume Soul** into the center slot—without parent Spirits it remains free, consuming no Grace, XP, or other materials. Wait **10 seconds** to take out a brand-new **Umamusume Soul** (newly activated souls start with **2 Physique**, allowing 2 trainings; existing souls keep their previous Physique).
