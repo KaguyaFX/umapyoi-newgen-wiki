@@ -10,9 +10,9 @@ Live races use an independent racing physics and pacing system where every runne
 | :--- | :--- |
 | **Speed** | Determines your **top sprint speed** (scaled by distance aptitude) |
 | **Stamina** | Determines your **total stamina bar capacity** (too little stamina causes early slowdown or exhaustion) |
-| **Power** | Determines **acceleration** and **gate break burst** (scaled by surface aptitude) |
-| **Guts** | Lowers the stamina low line, raises floor speed when out of stamina, and boosts speed gains from **position fights** and **Final leg duels** |
-| **Wisdom** | Determines **action points (AP) recovery speed** for skills during a race |
+| **Power** | Determines **acceleration** and **gate break burst** (scaled by surface aptitude), and reduces speed and acceleration loss going uphill |
+| **Guts** | Lowers the stamina low line, raises floor speed when out of stamina, boosts speed gains from **position fights** and **Final leg duels**, and reduces extra stamina drain while sprinting uphill |
+| **Wisdom** | Determines **action points (AP) recovery speed** for skills during a race, and improves speed gain and stamina savings going downhill |
 
 - In live races, **both unretired and retired Umamusume run at full strength** (unlike the 25% cap in the survival world).
 - Mood has a much milder impact in races than in survival (Great +4%, Good +2%, Bad -2%, Awful -4%).
@@ -31,14 +31,29 @@ Before the race starts, check the race conditions in the terminal preview, on th
   - **Thunderstorm / heavy** (5%): Acceleration **-12%**, sprint stamina drain **+8%**.
   - In rain and thunderstorms, be sure to save extra stamina early for the Final leg.
 
-> [!NOTE]
-> All tracks in the current version are flat, with **no uphill or downhill speed or stamina modifiers** (hills outside the turns are purely background scenery). Slope mechanics will be added in a future update.
-
 ### Racecourses, Inner/Outer Courses, and Mid-Race Switches
-- Each of the 14 Japanese racecourses has its own course: bends, chutes (pockets), starts and the final straight differ from venue to venue. Overseas races are held at the default venue Nullum for now; the URA Finale is held at a racecourse picked at random among those that suit your Umamusume's best surface and distance. See [Race and Racecourse Data](Race-List) for the full venue table.
+- Each of the 14 Japanese racecourses has its own course: bends, chutes (pockets), starts and the final straight differ from venue to venue. Overseas races are held at the default venue Nullum for now; the URA Finale is held only at five venues (Tokyo, Nakayama, Kyoto, Hanshin, and Hakodate), picking a suitable one at random for your Umamusume's best surface and distance. See [Race and Racecourse Data](Race-List) for the full venue table.
 - **Inner / outer courses**: Kyoto, Nakayama, Hanshin, Niigata, Oi, and Funabashi have two courses of one surface. Official races use the course they use in reality; where both courses have that distance and the race does not specify one, a course is picked at random.
 - **Mid-race course switches**: The Arima Kinen, Takarazuka Kinen, and 3200 m races at Nakayama and Hanshin start on the outer course and finish on the inner one. The track starts laid out as the outer course and switches to the inner one once the last runner passes the junction (or the leader reaches a deadline). **A player still behind the junction when the course switches is disqualified**, sent to the stand, and given the spectator kit.
 - **Niigata straight 1000 m**: A straight course with no turns, used by the Ibis Summer Dash and two other races (the phone shows a 1000 m straight length). On the straight course, duels can trigger soon after the gates open.
+
+### Slopes
+Of the 14 Japanese racecourses, 11 have uphill and downhill slopes; Oi, Funabashi, Kawasaki, and the default venue Nullum (where overseas races are also held) are flat. The steepest uphills are Nakayama 2.0%, Chukyo 1.9%, Hanshin 1.5%, Tokyo 1.5%, and Kyoto 1.3%. See [Race and Racecourse Data](Race-List) for each venue's numbers.
+
+Slope effects on speed and stamina scale proportionally with the slope percentage, and slopes under 0.18% count as flat. Effects per 1% slope (from lowest to highest in the matching stat):
+
+| Effect | Stat | Lowest Stat | Highest Stat |
+| :--- | :---: | :---: | :---: |
+| Uphill: full speed and cruising speed reduced | Power | 3.0% | 0.8% |
+| Uphill: acceleration reduced | Power | 25% | 8% |
+| Uphill: extra sprinting stamina drain | Guts | 60% | 30% |
+| Downhill: full speed and cruising speed increased | Wisdom | 0.2% | 0.5% |
+| Downhill: sprinting stamina drain reduced | Wisdom | 5% | 20% |
+
+- Cruising uphill still uses no stamina. Going downhill does not affect acceleration, and the initial burst out of the gate is unaffected by slopes.
+- Highlander, Mountaintop, and I Haven't Lost Yet! apply unconditionally for the entire race: uphill speed loss is halved, and extra uphill stamina drain is reduced by 25% (holding more than one does not stack).
+- **Slope meter**: On sloped racecourses, a slope meter appears above the stamina bar on the left side of the screen, showing the slope underfoot, `▲` uphill / `▼` downhill / gray bar flat, and the terrain from 35 m behind to about 130 m ahead.
+- **Pacing tips**: Where you can, get over a steep hill first and sprint after it. At Nakayama, Hanshin, Chukyo, and Tokyo, a hill sits within the final 500 m before the finish line and cannot be avoided, so save extra stamina ahead of time. Steep courses favor Power and Guts, and skills from the Highlander line also help.
 
 ---
 

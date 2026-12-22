@@ -1,16 +1,17 @@
 # Skills and Evolution
 
-The mod's built-in **skills** fall into four categories: buff, recovery, debuff, and passive. Normally, press **`↑` / `↓`** to switch skills and **`[`** to spend action points (AP) to activate one; when running live races at the racecourse, skills automatically switch to their dedicated race effects.
+The mod's built-in **skills** fall into four categories: buff, recovery, debuff, and passive, plus a Drawback category assigned only by specific races. Normally, press **`↑` / `↓`** to switch skills and **`[`** to spend action points (AP) to activate one; when running live races at the racecourse, skills automatically switch to their dedicated race effects.
 
 ---
 
 ## Skill Rarities and Acquisition
 
-### 4 Rarity Tiers
+### 5 Rarity Tiers
 - **Normal (silver frame)**: Basic active and passive skills.
 - **Upper (gold frame)**: Upgraded versions of normal skills; upgrading at the Skill Learning Table requires already having the corresponding lower skill.
 - **Evolved (pink frame)**: Evolved from specific skills by spending a Strange Carat; **cannot** be learned from Skill Books and **cannot** be inherited by the next generation.
 - **Unique / Special (rainbow frame)**: Includes 1 universal unique skill (Japan's #1 Umamusume) and 4 Zodiac Cup-exclusive skills that are **usable only in races**.
+- **Drawback (purple frame)**: Permanent negative effects assigned only by specific races to all runners in the field. They cannot be activated, learned, inherited, bought, or found in chests, and are not written to the Umamusume Soul.
 
 ### Skill Slots and the Skill Learning Table
 Every Umamusume Soul starts with **5 skill slots** by default (the unique skill gained upon activation takes 1 slot), which can be expanded using "Memory Increase" Support Cards or a red Memory Factor. **There is no normal way to forget skills in this version**, so plan your slots carefully before learning. (This feature will be added in a future version.)
@@ -24,13 +25,17 @@ Place an **unretired** Umamusume Soul into a **Skill Learning Table** to learn o
 | **Skill Evolution** | Strange Carat **×1** | Meets Wisdom requirement + select an evolvable skill on the right (replaces in place) |
 
 **Common skill sources**:
-- **Trainer villagers** Levels 2–5 randomly sell 27 regular Skill Books (excluding evolved skills and Zodiac Cup skills).
+- **Trainer villagers** Levels 2–5 randomly sell 28 regular Skill Books (excluding evolved skills and Zodiac Cup skills).
 - **Support Cards and factor inheritance** Learned for free during training or Three Goddesses inheritance (note: learning via Support Cards or factors requires an empty slot, and does not check the Wisdom requirement).
 - **Winning Twelve Zodiac Cups** When you hold and personally win a Twelve Zodiac Cups race meeting, there is an **8%** chance to receive a rare Skill Book via race meeting mail (60% chance for one of the 4 race-only skills, 40% chance for one of the 8 upper skills).
 - **Dungeon and structure chests** Skill Books can be found in chests while exploring the world.
 
 > [!NOTE]
 > Evolved skills can **only** be obtained by evolving with a Strange Carat and cannot be learned directly from Skill Books at the Skill Learning Table. Starting in 0.1.3, chests no longer generate Skill Books for evolved skills (a new use for them will be designed later).
+
+### Skill Book Appearance and Tooltips
+- **Cover and bookmark**: Cover color indicates skill type (orange for buff, blue for recovery, red for debuff, green for passive), and bookmark color indicates rarity (white for Normal, gold for Upper, pink for Evolved, rainbow for Unique / Special).
+- **Tooltip card**: Hover to view learning requirements and survival effects, and hold `Shift` to view race effects.
 
 ---
 
@@ -95,15 +100,25 @@ The only regular way to obtain a **Strange Carat** is by **completing a career**
 | **Requiem** | **Evolved** | 700 | A | Evolved from Dominator | Slowness III to enemies within 35 blocks (60 s) | Guts ≥ A: moderately slows rivals within 3 blocks for 5 s, stamina drain +10%, interrupts cruising rivals' saving up |
 | **Redshift** | **Special** | 1200 | S | Zodiac Cup exclusive | *Race only (cannot activate in survival)* | Front/Runaway/Pace in the middle leg: slows rivals within 2 blocks for 3 s and steals 25% saving up; heavily slows rivals at 2–4.5 blocks for 5 s and interrupts saving up |
 
-### 4. Passive Skills (8, All Cost 0 AP)
+### 4. Passive Skills (9, All Cost 0 AP)
 
 | Skill Name | Rarity | Wisdom Req. | Upgrade / Evolution | Survival World Effect | Live Race Effect |
 | :--- | :---: | :-: | :--- | :--- | :--- |
-| **Highlander** | Normal | G+ | → Mountaintop | Auto step height +0.5 (can walk directly up 1-block-tall blocks) | No race effect |
-| **Mountaintop** | Upper | F+ | Upgraded from Highlander → **I Haven't Lost Yet!** | Same as Highlander (step height +0.5) | Speed and Guts ≥ A: extra slight speed boost when past 60% position in the final leg; stops once back ahead |
-| **I Haven't Lost Yet!** | **Evolved** | S | Evolved from Mountaintop | Same as Highlander (step height +0.5) | Speed and Guts ≥ S: retains a 20% saving-up floor speed at any position; extra major speed boost in the back half of the field during the final leg |
+| **Highlander** | Normal | G+ | → Mountaintop | Auto step height +0.5 (can walk directly up 1-block-tall blocks) | Applies unconditionally for the entire race: uphill speed loss is halved, and extra uphill stamina drain is reduced by 25% (does not stack with Mountaintop or I Haven't Lost Yet!) |
+| **Mountaintop** | Upper | F+ | Upgraded from Highlander → **I Haven't Lost Yet!** | Same as Highlander (step height +0.5) | Same uphill effect as Highlander; Speed and Guts ≥ A: extra slight speed boost when past 60% position in the final leg; stops once back ahead |
+| **I Haven't Lost Yet!** | **Evolved** | S | Evolved from Mountaintop | Same as Highlander (step height +0.5) | Same uphill effect as Highlander; Speed and Guts ≥ S: retains a 20% saving-up floor speed at any position; extra major speed boost in the back half of the field during the final leg |
 | **Mining Skills** | Normal | G+ | — | Mining speed **+10%** | No race effect |
 | **Turf Runner** | Normal | G+ | — | Movement speed **+10%** on grass blocks/dirt paths/nylium | Slightly increases full speed on Turf courses |
 | **Dirt Runner** | Normal | G+ | — | Movement speed **+10%** on dirt/sand/podzol | Slightly increases full speed on Dirt courses |
 | **Snow Runner** | Normal | G+ | — | Movement speed **+10%** on snow | No race effect |
 | **Inquisitive Mind** | Normal | G+ | — | Attack speed **+5%** (**+7.5%** when both Speed and Wisdom ≥ B+) | Noticeably increases full speed when Speed ≥ S (increases further when Wisdom ≥ S as well) |
+| **Impulse** | Normal | SS+ | — (non-inheritable) | Combines the effects of Highlander, Turf Runner, Dirt Runner, Snow Runner, and Mining Skills | On Turf courses when the Umamusume Soul's innate strategy is Late/End: slight full speed boost for the entire race (+0.05 blocks/s) and an extra +0.2 blocks/s when saving up releases, with +10% stamina drain before the final leg |
+
+### 5. Drawback Skills (2, Race-Assigned Only)
+
+Drawback skills are assigned only by specific races to all runners in the field. They cannot be learned, inherited, bought, or found in chests, and are not written to the Umamusume Soul.
+
+| Skill Name | Rarity | Live Race Effect |
+| :--- | :---: | :--- |
+| **Malacclimatization** | Drawback | Full speed -1.0 blocks/s |
+| **Decompensation** | Drawback | Stamina drain ×1.5; drains at least 1% of max stamina per 100 m (including while cruising) |

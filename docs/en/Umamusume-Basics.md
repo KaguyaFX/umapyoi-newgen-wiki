@@ -31,9 +31,9 @@ Each of the five stats ranges from `G-` (0) to `MAX` (39). The initial cap is us
 | :--- | :--- | :--- |
 | **Speed** | Increases **sprint speed** and **swim speed** (at default max level, about +70% sprinting and +99% swimming) | Determines the top sprint speed cap |
 | **Stamina** | Increases **max health** (up to about +16.6 health) and greatly reduces hunger drain | Determines the total capacity of the race stamina bar |
-| **Power** | Increases **attack damage** (up to about +166%) | Determines acceleration and burst out of the gate |
-| **Guts** | Increases **armor** and **armor toughness** (up to about +4.1 armor and +3.3 toughness) | Lowers the low line, raises floor speed when out of stamina, and strengthens position fights and final leg duels |
-| **Wisdom** | Determines the **max action points (AP)** cap and skill evolution threshold | Increases AP recovery speed during races |
+| **Power** | Increases **attack damage** (up to about +166%) | Determines acceleration and burst out of the gate, and reduces speed and acceleration loss going uphill |
+| **Guts** | Increases **armor** and **armor toughness** (up to about +4.1 armor and +3.3 toughness) | Lowers the low line, raises floor speed when out of stamina, strengthens position fights and final leg duels, and reduces extra stamina drain while sprinting uphill |
+| **Wisdom** | Determines the **max action points (AP)** cap and skill evolution threshold | Increases AP recovery speed during races, and improves speed gain and stamina savings going downhill |
 
 > [!NOTE]
 >

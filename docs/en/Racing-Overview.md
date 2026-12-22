@@ -1,6 +1,6 @@
 # Racing System Overview
 
-The game includes **321 official races** (covering the Debut race, regular graded races, overseas races, the URA Finale, and the Twelve Zodiac Cups) as well as **EX Custom Races**. All races are initiated through a **Race Registration Terminal** (4× Iron Ingot + 1× Race Ticket + 1× Crafting Table), supporting two modes: **quick races** and **live race meetings**.
+The game includes **322 official races** (covering the Debut race, regular graded races, overseas races, the URA Finale, the Twelve Zodiac Cups, and the Pattolig Cup) as well as **EX Custom Races**. All races are initiated through a **Race Registration Terminal** (4× Iron Ingot + 1× Race Ticket + 1× Crafting Table), supporting two modes: **quick races** and **live race meetings**.
 
 For the full race list and racecourse parameters, see [Race and Racecourse Data](Race-List); for live racing tips, see [Live Race Guide](Race-Guide); for race meetings and betting, see [Race Meetings, Race Phone, and Betting](Race-Meeting-and-Betting).
 
@@ -34,7 +34,7 @@ Hovering over a Race Ticket shows a **race card**: the first row has the tier, t
 | **Open (OP)** | Iron Ingot | Iron Ingot, Copper Ingot |
 | **GIII** | Gold Ingot | Iron Ingot, Gold Ingot, Carat |
 | **GII** | Emerald | Carat, Gold Ingot, Iron Ingot, Diamond |
-| **GI / URA Finale** | Diamond | Carat, Emerald, Diamond |
+| **GI / URA Finale / Pattolig Cup / Jericho Cup** | Diamond | Carat, Emerald, Diamond |
 | **Twelve Zodiac Cups (EX)** | Eye of Ender | Carat, Emerald, Diamond + chance for rare Skill Books |
 
 ---
@@ -53,9 +53,14 @@ Hovering over a Race Ticket shows a **race card**: the first row has the tier, t
 
 ### URA Finale and Twelve Zodiac Cups (Major Match)
 These two high-difficulty live race types **cannot** be skipped with quick races; computer opponents scale dynamically to the host's own strength and carry extra skills:
-- **URA Finale**: Adaptive (uses your best surface and distance), must be started via "Hold & run", and all opponents are guaranteed at least S rank with Great mood. The venue is picked at random among the racecourses that suit that surface and distance.
+- **URA Finale**: Adaptive (uses your best surface and distance), must be started via "Hold & run", and all opponents are guaranteed at least S rank with Great mood. It is held only at five venues (Tokyo, Nakayama, Kyoto, Hanshin, and Hakodate), picking a suitable one at random for that surface and distance.
 - **Twelve Zodiac Cups (12 races)**: 9-runner races, **restricted to retired Umamusume that have reached graduation (full awakening)**, and you must first win a **URA Finale** in a **live race meeting you held yourself**.
   - **Exclusive Skill Books**: When the host personally wins a Twelve Zodiac Cup, there is an **8%** chance to receive 1 rare Skill Book by mail (60% chance for one of the 4 Zodiac Cup-exclusive race skills, 40% chance for one of 8 upper skills).
+
+### Pattolig Cup (EX)
+- **Race details**: EX tier, Nakayama Dirt 2900 m (about two laps), late December of Classic / Senior years, 9-runner limit, Stamina and Wisdom stat modifiers, and AI opponent strength at GI baseline +4.
+- **Eligibility and ticket**: Not a Major Match, with no extra entry prerequisites (follows normal debut and calendar rules). Its Race Ticket can be exchanged at a Race Selection Lectern using a **Twinkle Series Debut Race Ticket + Diamond**.
+- **Drawbacks for all runners**: Every runner in this race (both players and computer rivals) carries two [Drawback skills](Skills-and-Evolution): **Malacclimatization** (full speed -1.0 blocks/s) and **Decompensation** (stamina drain ×1.5, plus at least 1% of max stamina drained per 100 m, including while cruising). Both Drawbacks apply only for this race and are not written to the Umamusume Soul.
 
 ### 3. EX Custom Race Tickets
 Switch to the second tab ("Custom race") on a **Race Selection Lectern** and insert 1 **Twinkle Series Debut Race Ticket** to freely customize 1 EX Custom Race Ticket:

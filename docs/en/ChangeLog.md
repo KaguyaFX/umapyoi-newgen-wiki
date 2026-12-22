@@ -3,6 +3,43 @@
 
 To avoid confusion, future updates will also be archived here.
 
+## 2026-12-21 PST (0.2.2 beta)
+
+### Mod Updates
+
+**Course slopes and visuals**
+- Added uphill and downhill slopes to 11 of the 14 Japanese racecourses, leaving Oi, Funabashi, Kawasaki, the default venue Nullum, and overseas races flat. Going uphill lowers full speed, cruising speed, and acceleration (less with higher Power) and increases sprinting stamina drain (less with higher Guts). Going downhill raises full speed and cruising speed and reduces sprinting stamina drain (more with higher Wisdom). Cruising uphill drains no stamina, slopes under 0.18% count as flat, and the initial burst out of the gate is unaffected.
+- Highlander, Mountaintop, and I Haven't Lost Yet! unconditionally grant the same uphill reduction throughout a race: uphill speed loss is halved and extra uphill stamina drain is reduced by 25% (does not stack).
+- Added a **slope meter** during races, placed above the stamina bar on the left (moved to the right of the skill panel on shorter screens; hidden on flat courses). It shows the slope underfoot, uphill and downhill markers, and the terrain from 35 m behind to about 130 m ahead.
+- Added the **Race Rail** block (shaped vertical recipe: White Dye + any wooden fence + Green Dye, yields 1), replacing the birch fences on racecourses. Redesigned the backstretch viewing deck (57 seats) and redrew the big screen course map. After updating, all racecourses automatically rebuild once before their next race (older oval courses require an operator to run `/umapyoi racetrack rebuild`).
+
+**New race, Drawbacks, and new skill**
+- Added the EX race **Pattolig Cup** (Nakayama, Dirt 2900 m, late December of Classic / Senior years, 9-runner limit, Stamina and Wisdom stat modifiers, GI +4 AI strength, not a Major Match). Exchange for its Race Ticket at a Race Selection Lectern using a Twinkle Series Debut Race Ticket + Diamond.
+- Added the **Drawback** skill type and purple rarity, assigned only to all runners in specific races. Drawbacks cannot be activated, learned, inherited, bought, or found in chests, and are not written to the Umamusume Soul. All runners in the Pattolig Cup carry two Drawbacks: **Malacclimatization** (full speed -1.0 blocks/s) and **Decompensation** (stamina drain ×1.5, at least 1% of max stamina per 100 m, including cruising).
+- Added the Normal passive skill **Impulse** (0 AP, Wisdom SS+ required, non-inheritable, available from Trainers and chests; Trainer-sold Skill Books increase to 28). In survival, it combines the effects of Highlander, Turf Runner, Dirt Runner, Snow Runner, and Mining Skills. In Turf races, when the Umamusume Soul's innate strategy is Late or End, it grants full speed +0.05 blocks/s throughout the race and an extra +0.2 blocks/s when saving up releases, with +10% stamina drain before the final leg.
+
+**Race meetings, URA, and computer rivals**
+- Race meeting entries now bind to the Umamusume Soul currently equipped. You can still train or learn skills before entries close, but not wearing the entered soul at close counts as withdrawn. If a runner's skills or aptitudes change, odds are recalculated at close.
+- The URA Finale is now held only at five racecourses: Tokyo, Nakayama, Kyoto, Hanshin, and Hakodate. Each venue's eligible surfaces and distances follow its actual official starts.
+- Computer rivals' pacing, odds simulations, and strength adjustments now account for full-race passive skills, slopes, and stamina drain multipliers. Medium and long races prioritize picking rivals suited to the distance.
+
+**Skill Book and Support Card tooltips**
+- Skill Books now distinguish skill type by cover color (orange for Buff, blue for Recovery, red for Debuff, green for Passive) and rarity by bookmark color (white for Normal, gold for Upper, pink for Evolved, rainbow for Unique / Special). Tooltips use a card layout, showing learning requirements and survival effects by default and race effects while holding `Shift`.
+- Support Card tooltips now use a card layout and show rarity, type, durability, stat bonuses, skills, other effects, and Supporters directly without holding `Shift`; when there are more than 3 Supporters, hold `Ctrl` to show the full list. Fixed a crash when viewing the tooltip of a Support Card containing entries from an uninstalled addon.
+- Because of new item data and race data, the server and all players must use 0.2.2 in multiplayer.
+
+### Wiki Updates
+
+- [Live Race Guide](Race-Guide): Removed the flat-track note, added the Slopes section (with the per-1% slope effect table, rules, slope meter, and pacing tips), added the slope roles of Power, Guts, and Wisdom to the five-stat table, and updated the URA Finale venues.
+- [Skills and Evolution](Skills-and-Evolution): Increased rarities to 5 tiers (adding Drawback), added Skill Book cover, bookmark, and tooltip details, updated the race uphill effects of Highlander, Mountaintop, and I Haven't Lost Yet!, added Impulse to the passive table (9 passives total), added the Drawback skills table, and updated Trainer-sold Skill Books to 28.
+- [Racing System Overview](Racing-Overview): Updated the official race count to 322, updated the URA Finale venues, added the Pattolig Cup (EX) section, and updated the EX row in the Race Selection Lectern table.
+- [Race Meetings, Race Phone, and Betting](Race-Meeting-and-Betting): Updated the URA Finale venues, added the rule that entries bind to the equipped Umamusume Soul and not wearing it at close counts as withdrawn, and noted that odds recalculate if skills or aptitudes change.
+- [Getting Started and Basic Controls](Getting-Started): Updated the multiplayer version requirement to 0.2.2, updated the hover tooltip tip (Support Card direct display and `Ctrl`, Skill Book `Shift`), and added the left slope meter to the HUD list.
+- [Becoming an Umamusume: Soul, Stats, and Status](Umamusume-Basics): Added the uphill and downhill roles of Power, Guts, and Wisdom to the Live Race Effect column of the five-stat table.
+- [World Exploration, Decorations, and Misc](World-and-Misc): Added Race Rail and its recipe under "Gate, Gate Door, and Race Rail", and updated the Trainer Skill Book pool to 28.
+- [Race and Racecourse Data](Race-List): Updated the total to 322 races, added the Pattolig Cup and per-venue slope notes, and corrected the venues of 4 races (Tokyo Sports Hai Junior Stakes, Enif Stakes, Andromeda Stakes, Platanus Sho) and per-venue race counts.
+- [Home](/en/) and footer: Updated the version to 0.2.2 beta and updated race and skill counts.
+
 ## 2026-12-17 PST (0.2.1 beta)
 
 ### Mod Updates

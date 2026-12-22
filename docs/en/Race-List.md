@@ -1,15 +1,15 @@
 # Racecourse Data
 
-This page lists all **321 enterable official races** in the game (plus 1 freely customizable EX Custom Race Ticket template), **23 racecourses** (9 of them overseas), **14 races with stat modifiers**, **13 high-difficulty special races**, and **9 race tags**. For racing rules and gameplay, see [Racing System Overview](Racing-Overview) and [Live Race Guide](Race-Guide).
+This page lists all **322 enterable official races** in the game (plus 1 freely customizable EX Custom Race Ticket template), **23 racecourses** (9 of them overseas), **15 races with stat modifiers**, **13 high-difficulty special races**, and **9 race tags**. For racing rules and gameplay, see [Racing System Overview](Racing-Overview) and [Live Race Guide](Race-Guide).
 
-- **By tier**: GI **42** · GII **42** · GIII **77** · Open **119** · Pre-OP **26** · Debut **1** · EX official races **14** (URA 1 + Twelve Zodiac Cups 12 + Jericho Cup 1)
-- **By surface**: Turf **226** · Dirt **93** · Adaptive **2**
+- **By tier**: GI **42** · GII **42** · GIII **77** · Open **119** · Pre-OP **26** · Debut **1** · EX official races **15** (URA 1 + Twelve Zodiac Cups 12 + Jericho Cup 1 + Pattolig Cup 1)
+- **By surface**: Turf **225** · Dirt **95** · Adaptive **2**
 
 ---
 
 ## Stat Modifiers
 
-The following 14 races have the stat modifier mechanic: the 8 Eight Great Races and 6 overseas races. They don't always modify 2 stats: the Belmont Stakes and Kentucky Derby modify 1, the Prix de l'Arc de Triomphe 3.
+The following 15 races have the stat modifier mechanic: the 8 Eight Great Races, 6 overseas races, and the Pattolig Cup. They don't always modify 2 stats: the Belmont Stakes and Kentucky Derby modify 1, the Prix de l'Arc de Triomphe 3.
 In quick races, the corresponding stat score gets **+5%**; in live races, the modifier temporarily raises the corresponding stats of all runners in the race by **+2 levels** (**+1 level** if already at `UG-` or higher).
 
 | Race Name | Racecourse | Surface & Distance | Schedule | Bonus Stats | Other Tags |
@@ -28,6 +28,7 @@ In quick races, the corresponding stat score gets **+5%**; in live races, the mo
 | **Prix du Cadran** | ParisLongchamp (France) | Turf · 4000 m (Long) | Senior Early October | **Speed, Stamina** | — |
 | **Melbourne Cup** | Flemington (Australia) | Turf · 3200 m (Long) | Classic / Senior Early November | **Speed, Wisdom** | — |
 | **Jericho Cup** | Warrnambool (Australia) | Turf · 4600 m (Long) | Classic / Senior Early December | **Speed, Stamina** | — |
+| **Pattolig Cup** | Nakayama | Dirt · 2900 m (Long) | Classic / Senior Late December | **Stamina, Wisdom** | — |
 
 ---
 
@@ -36,7 +37,7 @@ In quick races, the corresponding stat score gets **+5%**; in live races, the mo
 These 13 EX races can only be held as **live race meetings**, and the **host must personally win** for the race to count as cleared and unlock advancements.
 
 ### URA Finale
-Senior Late December · Adaptive racecourse, surface, and distance (a racecourse picked at random among those that suit your Umamusume's best surface and distance) · Open to trained or retired Umamusume (must use "Hold & run").
+Senior Late December · Adaptive racecourse, surface, and distance (whichever of Tokyo, Nakayama, Kyoto, Hanshin, and Hakodate suits your Umamusume's best surface and distance) · Open to trained or retired Umamusume (must use "Hold & run").
 - Opponent strength: 12-runner field, all guaranteed at least **S** rank, slightly above the host by 1 level, and all in **Great** mood.
 
 ### Twelve Zodiac Cups (12 Races)
@@ -58,11 +59,16 @@ In addition to GI-tier base rewards, when the host personally wins there is an *
 | **Scorpio Cup** | Early November | Tokyo | Turf | 2000 m (Medium) |
 | **Sagittarius Cup** | Early December | Nakayama | Turf | 2500 m (Long) |
 
+### Pattolig Cup
+EX · Nakayama dirt 2900 m (about two laps) · Classic / Senior Late December · 9 runners (since 0.2.2 beta).
+- Not one of the high-difficulty races above: it has no entry condition of its own. Computer opponents are 4 levels stronger than in a GI.
+- Every runner, players included, carries two [drawback skills](Skills-and-Evolution) for this race only: **Malacclimatization** and **Decompensation**. Saving stamina matters more than usual.
+
 ---
 
 ## All 23 Racecourses and the Default Venue
 
-Starting in 0.2.0, all **14 Japanese racecourses** (10 JRA, 4 NAR) each have their own course: lap length, home straight, the start of every distance, bends and chutes (pockets) differ from venue to venue (starting in 0.2.1, every race at these 14 venues has an official start there). 310 of the 322 races are held at their own venue; the 10 overseas races are held at the default venue **Nullum** for now, and the URA Finale is held at a racecourse picked at random among those that suit your Umamusume's best surface and distance.
+Starting in 0.2.0, all **14 Japanese racecourses** (10 JRA, 4 NAR) each have their own course: lap length, home straight, the start of every distance, bends and chutes (pockets) differ from venue to venue (starting in 0.2.1, every race at these 14 venues has an official start there). 310 of the 322 races are held at their own venue; the 10 overseas races are held at the default venue **Nullum** for now, and the URA Finale is held at whichever of Tokyo, Nakayama, Kyoto, Hanshin, and Hakodate suits your Umamusume's best surface and distance.
 
 - **Automatic venue switching**: Before a race opens, its venue is built automatically. The first build takes a while; after that, only what changes is laid again.
 - **Inner / outer courses**: Kyoto, Nakayama, Hanshin, Niigata, Oi, and Funabashi have two courses of one surface. Races use the course they use in reality; where both courses have that distance and the race does not specify one, a course is picked at random.
@@ -71,23 +77,25 @@ Starting in 0.2.0, all **14 Japanese racecourses** (10 JRA, 4 NAR) each have the
 
 **Japanese Racecourses (14 Venues) and Default Venue**
 
-| Venue | Direction | Courses | Official Races | Notes |
-| :--- | :---: | :--- | :---: | :--- |
-| Tokyo | Left-handed | turf, dirt | 59 | — |
-| Nakayama | Right-handed | turf outer / inner, dirt | 53 | Arima Kinen and 3200 m switch mid-race |
-| Kyoto | Right-handed | turf outer / inner, dirt | 59 | the first venue with inner and outer courses |
-| Hanshin | Right-handed | turf outer / inner, dirt | 47 | Takarazuka Kinen and 3200 m switch mid-race |
-| Chukyo | Left-handed | turf, dirt | 17 | — |
-| Niigata | Left-handed | turf outer / inner, dirt + straight | 15 | straight 1000 m |
-| Sapporo | Right-handed | turf, dirt | 11 | — |
-| Hakodate | Right-handed | turf, dirt | 6 | — |
-| Fukushima | Right-handed | turf, dirt | 10 | — |
-| Kokura | Right-handed | turf, dirt | 9 | — |
-| Oi (Ohi) | Right-handed | dirt outer / inner | 10 | the left-handed course (1650 m) is not included yet |
-| Funabashi | Left-handed | dirt outer / inner | 5 | the inner course is a separate loop inside the outer one |
-| Kawasaki | Left-handed | dirt | 5 | — |
-| Morioka | Left-handed | dirt outside, turf inside | 3 | — |
-| Nullum (default) | Right-handed | turf | — | the old stadium; races without a venue (overseas races) are held here |
+The steepest slopes are those on the ways official races run (since 0.2.2 beta). For what slopes do, see the [Live Race Guide](Race-Guide).
+
+| Venue | Direction | Courses | Official Races | Steepest slopes (up / down) | Notes |
+| :--- | :---: | :--- | :---: | :---: | :--- |
+| Tokyo | Left-handed | turf, dirt | 60 | +1.5% / −1.1% | — |
+| Nakayama | Right-handed | turf outer / inner, dirt | 53 | +2.0% / −1.0% | Arima Kinen and 3200 m switch mid-race |
+| Kyoto | Right-handed | turf outer / inner, dirt | 58 | +1.3% / −1.6% | the first venue with inner and outer courses |
+| Hanshin | Right-handed | turf outer / inner, dirt | 48 | +1.5% / −0.7% | Takarazuka Kinen and 3200 m switch mid-race |
+| Chukyo | Left-handed | turf, dirt | 17 | +1.9% / −0.8% | — |
+| Niigata | Left-handed | turf outer / inner, dirt + straight | 15 | +0.6% / −0.4% | straight 1000 m |
+| Sapporo | Right-handed | turf, dirt | 11 | +0.2% / −0.3% | — |
+| Hakodate | Right-handed | turf, dirt | 6 | +0.6% / −0.9% | — |
+| Fukushima | Right-handed | turf, dirt | 10 | +1.1% / −0.7% | — |
+| Kokura | Right-handed | turf, dirt | 9 | +0.9% / −1.1% | — |
+| Oi (Ohi) | Right-handed | dirt outer / inner | 10 | level | the left-handed course (1650 m) is not included yet |
+| Funabashi | Left-handed | dirt outer / inner | 5 | level | the inner course is a separate loop inside the outer one |
+| Kawasaki | Left-handed | dirt | 5 | level | — |
+| Morioka | Left-handed | dirt outside, turf inside | 3 | +1.1% / −1.5% | — |
+| Nullum (default) | Right-handed | turf | — | level | the old stadium; races without a venue (overseas races) are held here |
 
 **Overseas racecourses (9, since 0.1.4)**
 
@@ -259,7 +267,7 @@ Winning all races in a set lights up that tag in the Umamusume Soul's race histo
 | Saudi Arabia Royal Cup | Tokyo | Turf | 1600 m (Mile) | Junior Early October | — |
 | Artemis Stakes | Tokyo | Turf | 1600 m (Mile) | Junior Late October | — |
 | Fantasy Stakes | Kyoto | Turf | 1400 m (Sprint) | Junior Early November | — |
-| Tokyo Sports Hai Junior Stakes | Kyoto | Turf | 1800 m (Mile) | Junior Late November | — |
+| Tokyo Sports Hai Junior Stakes | Tokyo | Turf | 1800 m (Mile) | Junior Late November | — |
 | Kyoto Junior Stakes | Kyoto | Turf | 2000 m (Medium) | Junior Late November | — |
 | Keisei Hai | Nakayama | Turf | 2000 m (Medium) | Classic Early January | — |
 | Fairy Stakes | Nakayama | Turf | 1600 m (Mile) | Classic Early January | — |
@@ -393,7 +401,7 @@ Winning all races in a set lights up that tag in the Umamusume Soul's race histo
 | Kokura Nikkei Open | Kokura | Turf | 1800 m (Mile) | Classic / Senior Late August |
 | Toki Stakes | Niigata | Turf | 1400 m (Sprint) | Classic / Senior Late August |
 | Tancho Stakes | Sapporo | Turf | 2600 m (Long) | Classic / Senior Early September |
-| Enif Stakes | Nakayama | Turf | 1400 m (Sprint) | Classic / Senior Early September |
+| Enif Stakes | Hanshin | Dirt | 1400 m (Sprint) | Classic / Senior Early September |
 | Radio Nippon Sho | Nakayama | Dirt | 1800 m (Mile) | Classic / Senior Early September |
 | Port Island Stakes | Hanshin | Turf | 1600 m (Mile) | Classic / Senior Late September |
 | Nagatsuki Stakes | Nakayama | Dirt | 1200 m (Sprint) | Classic / Senior Late September |
@@ -407,7 +415,7 @@ Winning all races in a set lights up that tag in the Umamusume Soul's race histo
 | Muromachi Stakes | Kyoto | Dirt | 1200 m (Sprint) | Classic / Senior Late October |
 | Brazil Cup | Tokyo | Dirt | 2100 m (Medium) | Classic / Senior Late October |
 | Oro Cup | Tokyo | Turf | 1400 m (Sprint) | Classic / Senior Early November |
-| Andromeda Stakes | Tokyo | Turf | 2000 m (Medium) | Classic / Senior Late November |
+| Andromeda Stakes | Kyoto | Turf | 2000 m (Medium) | Classic / Senior Late November |
 | Fukushima Minyu Cup | Fukushima | Dirt | 1700 m (Mile) | Classic / Senior Late November |
 | Autumn Leaf Stakes | Kyoto | Dirt | 1200 m (Sprint) | Classic / Senior Late November |
 | Shimotsuki Stakes | Tokyo | Dirt | 1400 m (Sprint) | Classic / Senior Late November |
@@ -466,7 +474,7 @@ Winning all races in a set lights up that tag in the Umamusume Soul's race histo
 | :--- | :---: | :---: | :--- | :--- |
 | Aster Sho | Nakayama | Turf | 1600 m (Mile) | Junior Early September |
 | Saffron Sho | Nakayama | Turf | 1600 m (Mile) | Junior Late September |
-| Platanus Sho | Kyoto | Dirt | 1600 m (Mile) | Junior Early October |
+| Platanus Sho | Tokyo | Dirt | 1600 m (Mile) | Junior Early October |
 | Shigiku Sho | Kyoto | Turf | 2000 m (Medium) | Junior Early October |
 | Rindo Sho | Kyoto | Turf | 1400 m (Sprint) | Junior Early October |
 | Nadeshiko Sho | Kyoto | Dirt | 1400 m (Sprint) | Junior Late October |

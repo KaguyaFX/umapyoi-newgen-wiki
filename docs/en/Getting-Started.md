@@ -15,7 +15,7 @@
 | **Create** | Version for 1.21.1 | Optional; enables mixing recipes for the 8 specialty foods and drinks |
 
 - Do not install the original Umapyoi at the same time.
-- On a server, the server and every player must all use 0.2.1 (the network protocol is still 1.1, but the new items and data require matching versions).
+- On a server, the server and every player must all use 0.2.2 (the new item data and race data require matching versions).
 - With Patchouli installed, you automatically receive a *Tracen Trainers' Manual* when entering a world for the first time. You can also craft one with **any book + Carat**.
 - If you install third-party Umamusume or Support Card addons on the server and want them included in the random gacha pool, add their mod IDs to `pool_namespaces` in the server config file `umapyoi-common.toml`.
 
@@ -42,7 +42,7 @@
 | `F10` | Drag to reposition the skill box and mood box on screen (press `R` to reset to default) |
 
 > [!TIP]
-> To view item details, hover over an **Umamusume Soul** or **Umamusume Spirit** and hold `Shift` to expand stats, traits, and factors; hover over a **Support Card** and press `Shift` or `Ctrl` to view detailed support effects.
+> To view item details, hover over an **Umamusume Soul** or **Umamusume Spirit** and hold `Shift` to expand stats, traits, and factors; hover over a **Skill Book** to see learning requirements and survival effects by default, and hold `Shift` for race effects; hover over a **Support Card** to see all stat bonuses, skills, and effects directly, and hold `Ctrl` for the full list when there are more than 3 Supporters.
 
 ---
 
@@ -62,6 +62,7 @@ When you open the Curios panel in your inventory, you will see:
 - **Top-left calendar (career only)**: Displays the current period and remaining turns (62 → 1). Shows a red `!` when there are unread career events, and a yellow pause icon when you enter the racecourse dimension (career turn countdown pauses).
 - **Top-left skill effect panel (live races only)**: Shows one row per active skill with its effect icons and remaining time bar, with the combined change to the speed bonus on top. See [Live Race Guide](Race-Guide) for details.
 - **Bottom-left vertical bar (live races only)**: The green/orange/red bar is your race stamina bar, and the white line is the low line marker; the thin gold bar immediately to its left is the strategy saving-up bar; your current ground speed is displayed in real time below.
+- **Left slope meter (live races on sloped courses only)**: Positioned above the stamina bar, showing the slope percentage underfoot, `▲` uphill / `▼` downhill / gray bar flat, and the terrain from 35 m behind to about 130 m ahead. Hidden on flat courses.
 
 ---
 
