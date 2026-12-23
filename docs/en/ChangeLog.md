@@ -18,6 +18,7 @@ To avoid confusion, future updates will also be archived here.
 
 ### Wiki Updates
 
+- [Course Preview](Course-Preview): New tool showing the start, route, corners, and slopes of any distance at the 14 Japanese venues; a race can also be picked by name.
 - [World Exploration, Decorations, and Misc](World-and-Misc): Added the recipes for the 6 special decorative costumes, and a warning that older Faded Umamusume Souls count as R rank.
 - [Getting Started and Basic Controls](Getting-Started), [Gacha, Pedestals, and the Three Goddesses Statue](Summoning-and-Goddesses): Updated the materials for the Three Goddesses Statue.
 

@@ -132,6 +132,10 @@ export default defineConfig({
             {
               "text": "继承模拟器",
               "link": "/Inheritance-Simulator"
+            },
+            {
+              "text": "赛道预览",
+              "link": "/Course-Preview"
             }
           ]
         },
@@ -246,6 +250,10 @@ export default defineConfig({
               {
                 "text": "Inheritance Simulator",
                 "link": "/en/Inheritance-Simulator"
+              },
+              {
+                "text": "Course Preview",
+                "link": "/en/Course-Preview"
               }
             ]
           },
