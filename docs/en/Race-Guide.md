@@ -111,7 +111,7 @@ Each Umamusume has a fixed primary strategy (cannot be switched for now), which 
 - **Late (Late Surger) / End (End Closer)**: Slower opening acceleration, but **highest base speed in the Middle leg and Final leg**
 
 ### Saving Up and Lead Stamina Savings
-In multi-runner races, your **live position** before entering the Final leg (2/3 of the race) grants two completely different advantages (efficiency depends on your aptitude for that running position):
+In multi-runner races, your **live position** before entering the Final leg (2/3 of the race) grants two completely different advantages (efficiency depends on your strategy aptitude for that position; hover over an Umamusume Soul and hold `Shift` to see all four. They are inborn and can't be raised by inheritance):
 
 - **Saving up (thin gold bar on the left)**: Running farther back in the pack before the Final leg continuously builds up savings—the farther back you are, the faster it fills.
   - **Lost touch**: If you fall more than **10 blocks** behind **the runner immediately ahead of you**, a "lost touch" notice appears and normal saving up pauses until you speed up and catch back up to the pack. Conversely, if Front Runners or Pace Chasers ahead deliberately pull away by more than 10 blocks—or if the pack stretches out too far—they can intentionally deny a trailing runner saving up by forcing them to lose touch.
@@ -123,7 +123,9 @@ Runners have no physical collision with each other, but a wedge-shaped blocking 
 
 ### Position Fights and Final Leg Duels
 - **Fighting for position (Front / Runaway only)**: Between 150 m from the start and the first 1/4 of the race, running tightly alongside fellow Front Runners triggers "Fighting for position" for several seconds—a small speed boost (+2% at MAX Guts), but **greatly increased stamina drain** (Front ×1.4, Runaway ×2.5); ease off in time so you do not collapse late.
-- **Duel (all strategies)**: On the **final straight**, if your stamina is ≥ 15% and you run neck and neck with an opponent in the top half of the field for **2 seconds**, "Duel" triggers—**no extra stamina cost**, boosting both top speed (+4% at MAX Guts) and acceleration (+30% at MAX Guts) until you cross the line, pull away from the rival, or drop below 5% stamina.
+- **Duel (all strategies)**: On the **final straight**, if your stamina is ≥ 15% and you run side by side with an opponent in the top half of the field (within **2 blocks** along the course and across it) for **1.5 seconds**, "Duel" triggers—**no extra stamina cost**, boosting both top speed (**+14%** at MAX Guts) and acceleration (+30% at MAX Guts) until you cross the line, nobody is within **2.5 blocks** of you either way, or you drop below 5% stamina.
+  - The bonus depends **only on Guts**. It is counted apart from speed skills, so both work at once. With all stats about equal it is worth roughly Target speed II: about level 1.5 at stat level 10, 1.8 at 18 (SS+), and 2.1 at 39 (MAX). With Guts far below Speed it is worth less than Target speed I.
+  - Get **beside** your opponent. Right behind them you are blocked and slowed, and too far to the side doesn't count either.
 
 ---
 

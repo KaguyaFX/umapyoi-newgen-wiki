@@ -26,6 +26,10 @@ To avoid confusion, future updates will also be archived here.
 - **Impulse**: Added **saved energy lasts ×1.1** for the full race when conditions are met.
 - Added the Drawback skill **Being the Favourite Is Amazing!** (3 Drawback skills total, assigned only by the Race Circuit random condition of the same name: the favourite when betting closes has full speed −0.2 blocks/s).
 
+**Duels**
+- Easier to start: run side by side with an opponent in the top half of the field on the final straight (within 2 blocks along the course and across it) for **1.5 seconds**. The two no longer have to be about as fast. Before, it took 2 seconds within 1 block and less than 0.2 blocks/s apart, which almost never happened. It ends when nobody is within 2.5 blocks either way.
+- Worth more: +4% → **+14%** top speed at MAX Guts; acceleration stays at +30%.
+
 **Computer rivals**
 - Every computer rival now carries 1 unique skill (half carry their strategy's unique skill—Skedaddle / Yoink / Zoomies / Kaboom—and the other half carry a universal unique skill—Nyoom / Meh / YEET / Bonk), and rivals only carry skills whose stat, strategy, distance, surface, and AP cap requirements they meet.
 
@@ -41,6 +45,11 @@ To avoid confusion, future updates will also be archived here.
 - Skill Book tooltips now display decimals for stamina percentages.
 - Fixed Blueshift showing `%s` in English and Korean tooltips.
 
+**Paddock, tooltip, and config**
+- The paddock is laid out anew: fixed flower beds and cherry petals, bench ends, quartz caps, and lamps at the way in. Racecourses that are already built (the old oval course too) are rebuilt once by themselves before their next race.
+- The Umamusume Soul tooltip (hold `Shift`) shows the four strategy aptitudes.
+- 177 numbers that decide strength, growth, and race results moved to a new file, `umapyoi-custom-setting.toml`. They are only read with `umapyoi_custom_setting` on (off by default); otherwise the mod's own numbers are used. Servers that changed these numbers have to turn it on and enter them again.
+
 **Multiplayer**
 - Network protocol updated from 1.1 to 1.2; the server and all players must use 0.2.3 (cannot connect with 0.2.2). Existing worlds open as they are.
 
@@ -48,12 +57,12 @@ To avoid confusion, future updates will also be archived here.
 
 - [Race Circuit](Race-Circuit): Added the complete reference page for the Race Circuit Machine, covering crafting, registration and flow, schedule settings, scoring, all 18 Extra Rules, random conditions, history, and advancements.
 - [Skills and Evolution](Skills-and-Evolution): Updated rainbow-frame and Drawback descriptions, added skill forgetting, added the Unique Skills and Computer Rivals' Unique Skills sections, added Nyoom and Being the Favourite Is Amazing! to the tables, updated Conqueror of Stars, Galaxy Destroyer, Blueshift, and Impulse data, and standardized saved energy wording.
-- [Live Race Guide](Race-Guide): Renamed the saving-up rate effect to Saving rate, renamed "Speed" to "Target speed" and added the "Saved energy lasts" row to the skill effect panel table, and added notes on saved energy lasts and unique skills being once per race.
+- [Live Race Guide](Race-Guide): Renamed the saving-up rate effect to Saving rate, renamed "Speed" to "Target speed" and added the "Saved energy lasts" row to the skill effect panel table, and added notes on saved energy lasts and unique skills being once per race. Updated how duels start and what they give, and where to see strategy aptitudes.
 - [Retirement, Graduation, and Factor Inheritance](Retirement-and-Inheritance): Updated green factor and white factor (including Basic Pace) generation and inheritance rules, and noted that retired souls cannot customize unique skills or forget skills.
 - [New Inheritance Guide](New-Inheritance-Guide): Updated both green factor explanations.
 - [Racing System Overview](Racing-Overview): Added a Race Circuit summary under "Special Race Formats and Endgame Challenges" with a link to the Race Circuit page.
 - [Race Meetings, Race Phone, and Betting](Race-Meeting-and-Betting): Noted that betting in Race Circuit races also refunds all stakes in full.
-- [Getting Started and Basic Controls](Getting-Started): Updated the multiplayer version requirement to 0.2.3 and added unique skill customization at the Skill Learning Table to Step 4 of the beginner walkthrough.
+- [Getting Started and Basic Controls](Getting-Started): Updated the multiplayer version requirement to 0.2.3 and added unique skill customization at the Skill Learning Table to Step 4 of the beginner walkthrough. Added a note on `umapyoi_custom_setting`.
 - [World Exploration, Decorations, and Misc](World-and-Misc): Adjusted the opening line of Hidden Advancement Hints.
 - [Home](/en/) and footer: Updated the version to 0.2.3 beta and added Race Circuit to the navigation.
 - All pages: The stat "Wisdom" is now called Wit, as in the game.

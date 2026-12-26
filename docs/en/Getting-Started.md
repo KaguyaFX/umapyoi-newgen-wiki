@@ -18,6 +18,7 @@
 - On a server, the server and every player must all use 0.2.3 (network protocol 1.2; cannot connect with 0.2.2; existing worlds open as they are).
 - With Patchouli installed, you automatically receive a *Tracen Trainers' Manual* when entering a world for the first time. You can also craft one with **any book + Carat**.
 - If you install third-party Umamusume or Support Card addons on the server and want them included in the random gacha pool, add their mod IDs to `pool_namespaces` in the server config file `umapyoi-common.toml`.
+- Numbers that decide how strong anyone is, how they grow, and how races turn out are **the mod's own by default** and not read from the config, so that updated numbers reach everyone at once. If you really need your own, turn on `umapyoi_custom_setting` at the top of `umapyoi-common.toml` and edit `umapyoi-custom-setting.toml`. With it on, later updates to the numbers may not reach you, so please leave it off otherwise. Race times, field size, weather chances, draw rates, career length, and survival strength can still be changed directly in `umapyoi-common.toml`.
 
 ---
 
@@ -42,7 +43,7 @@
 | `F10` | Drag to reposition the skill box and mood box on screen (press `R` to reset to default) |
 
 > [!TIP]
-> To view item details, hover over an **Umamusume Soul** or **Umamusume Spirit** and hold `Shift` to expand stats, traits, and factors; hover over a **Skill Book** to see learning requirements and survival effects by default, and hold `Shift` for race effects; hover over a **Support Card** to see all stat bonuses, skills, and effects directly, and hold `Ctrl` for the full list when there are more than 3 Supporters.
+> To view item details, hover over an **Umamusume Soul** or **Umamusume Spirit** and hold `Shift` to expand stats, aptitudes (surface, distance, and strategy), traits, and factors; hover over a **Skill Book** to see learning requirements and survival effects by default, and hold `Shift` for race effects; hover over a **Support Card** to see all stat bonuses, skills, and effects directly, and hold `Ctrl` for the full list when there are more than 3 Supporters.
 
 ---
 

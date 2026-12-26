@@ -47,7 +47,7 @@ Levels rolled directly on retirement cap at **III**; **IV and V** can only be re
 | Factor Type | Selection Rule | Base Level | Higher-Level Threshold and Range |
 | :--- | :--- | :---: | :--- |
 | **Blue** | Drawn weighted by the five stats: higher stats are more likely (~20% for Speed if trained evenly; 60%–80% if trained only in Speed) | I–II | That stat at **B or better** → **I–III** |
-| **Red** | **80%** an aptitude (config `aptitude_factor_chance`), drawn from aptitudes at **A or better** (or her best ones if she has no A); **20%** Physique, Talent, Memory, or Action Pt (5% each) | I–II | Total rating at **UG- or better** → **I–III** |
+| **Red** | **80%** an aptitude, drawn from aptitudes at **A or better** (or her best ones if she has no A); **20%** Physique, Talent, Memory, or Action Pt (5% each) | I–II | Total rating at **UG- or better** → **I–III** |
 | **Green** | Produced only when the soul has an addon-provided built-in unique skill (custom unique skills and Basic Pace do not produce green factors) | I | Fixed at **I** |
 | **White** | Each stat experience, Effective Learning, Action Planning, and each learned inheritable skill (including Basic Pace) rolls independently (custom unique skills, the 4 evolved skills, Iron Will, Japan's #1 Umamusume, and other non-inheritable skills do not produce skill factors) | 0–III (0 = none) | Max **III** on retirement |
 

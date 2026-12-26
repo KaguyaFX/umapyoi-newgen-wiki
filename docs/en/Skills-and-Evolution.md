@@ -73,7 +73,7 @@ Every newly activated Umamusume Soul comes with the unique skill **Nyoom** (take
 
 ### Race and Restriction Rules
 - A unique skill can be activated **only once per race** (in the survival world it can be used repeatedly whenever AP is sufficient).
-- If the Umamusume Soul's AP cap is lower than its unique skill's AP cost, it can still activate once the **AP bar is completely full**, spending all AP (applies only to unique skills).
+- If the Umamusume Soul's AP cap is lower than its unique skill's AP cost, it can still activate once the **AP bar is completely full**, spending all AP. This applies only to the Umamusume's own unique skill (Nyoom, a customized one, or one built in by an addon), not to Japan's #1 Umamusume or the 4 Zodiac Cup skills.
 - Custom unique skills **cannot be forgotten**, have no Skill Book, are not learned from Support Cards or careers, and **cannot be inherited**—they do not produce a green factor on retirement.
 
 ---
