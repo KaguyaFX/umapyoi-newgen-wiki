@@ -14,21 +14,21 @@ In quick races, the corresponding stat score gets **+5%**; in live races, the mo
 
 | Race Name | Racecourse | Surface & Distance | Schedule | Bonus Stats | Other Tags |
 | :--- | :---: | :--- | :--- | :--- | :--- |
-| **Oka Sho** | Hanshin | Turf · 1600 m (Mile) | Classic Early April | **Speed, Wisdom** | Triple Tiara |
+| **Oka Sho** | Hanshin | Turf · 1600 m (Mile) | Classic Early April | **Speed, Wit** | Triple Tiara |
 | **Satsuki Sho** | Nakayama | Turf · 2000 m (Medium) | Classic Early April | **Power, Guts** | Triple Crown |
 | **Tenno Sho Spring** | Kyoto | Turf · 3200 m (Long) | Senior Late April | **Stamina, Power** | Senior Spring Triple Crown |
 | **Tokyo Yushun (Japanese Derby)** | Tokyo | Turf · 2400 m (Medium) | Classic Late May | **Speed, Stamina** | Triple Crown |
-| **Oaks** | Tokyo | Turf · 2400 m (Medium) | Classic Late May | **Guts, Wisdom** | Triple Tiara |
+| **Oaks** | Tokyo | Turf · 2400 m (Medium) | Classic Late May | **Guts, Wit** | Triple Tiara |
 | **Tenno Sho Autumn** | Tokyo | Turf · 2000 m (Medium) | Classic / Senior Late October | **Stamina, Power** | Senior Autumn Triple Crown |
-| **Kikuka Sho** | Kyoto | Turf · 3000 m (Long) | Classic Late October | **Stamina, Wisdom** | Triple Crown |
+| **Kikuka Sho** | Kyoto | Turf · 3000 m (Long) | Classic Late October | **Stamina, Wit** | Triple Crown |
 | **Arima Kinen** | Nakayama | Turf · 2500 m (Long) | Classic / Senior Late December | **Speed, Stamina** | Spring-Autumn Grand Prix, Senior Autumn Triple Crown |
 | **Kentucky Derby** | Churchill Downs (USA) | Dirt · 2000 m (Medium) | Classic Early May | **Power** | — |
 | **Belmont Stakes** | Belmont Park (USA) | Dirt · 2400 m (Medium) | Classic Early June | **Power** | — |
-| **Prix de l'Arc de Triomphe** | ParisLongchamp (France) | Turf · 2400 m (Medium) | Classic / Senior Early October | **Speed, Power, Wisdom** | — |
+| **Prix de l'Arc de Triomphe** | ParisLongchamp (France) | Turf · 2400 m (Medium) | Classic / Senior Early October | **Speed, Power, Wit** | — |
 | **Prix du Cadran** | ParisLongchamp (France) | Turf · 4000 m (Long) | Senior Early October | **Speed, Stamina** | — |
-| **Melbourne Cup** | Flemington (Australia) | Turf · 3200 m (Long) | Classic / Senior Early November | **Speed, Wisdom** | — |
+| **Melbourne Cup** | Flemington (Australia) | Turf · 3200 m (Long) | Classic / Senior Early November | **Speed, Wit** | — |
 | **Jericho Cup** | Warrnambool (Australia) | Turf · 4600 m (Long) | Classic / Senior Early December | **Speed, Stamina** | — |
-| **Pattolig Cup** | Nakayama | Dirt · 2900 m (Long) | Classic / Senior Late December | **Stamina, Wisdom** | — |
+| **Pattolig Cup** | Nakayama | Dirt · 2900 m (Long) | Classic / Senior Late December | **Stamina, Wit** | — |
 
 ---
 
@@ -124,10 +124,10 @@ For now, the overseas races are held at the default venue **Nullum**, keeping th
 | Belmont Stakes | GI | Belmont Park (USA) | Dirt | 2400 m (Medium) | Classic Early June | Stat bonus: Power |
 | Prix de Diane | GI | Chantilly (France) | Turf | 2100 m (Medium) | Classic Late June | — |
 | Prix Jacques Le Marois | GI | Deauville (France) | Turf | 1600 m (Mile) | Classic / Senior Late August | A straight course in reality; left-handed for now |
-| Prix de l'Arc de Triomphe | GI | ParisLongchamp (France) | Turf | 2400 m (Medium) | Classic / Senior Early October | Stat bonus: Speed, Power, Wisdom |
+| Prix de l'Arc de Triomphe | GI | ParisLongchamp (France) | Turf | 2400 m (Medium) | Classic / Senior Early October | Stat bonus: Speed, Power, Wit |
 | Prix du Cadran | GI | ParisLongchamp (France) | Turf | 4000 m (Long) | Senior Early October | Stat bonus: Speed, Stamina |
 | Cox Plate | GI | Moonee Valley (Australia) | Turf | 2040 m (Medium) | Classic / Senior Late October | — |
-| Melbourne Cup | GI | Flemington (Australia) | Turf | 3200 m (Long) | Classic / Senior Early November | 18 runners; Stat bonus: Speed, Wisdom |
+| Melbourne Cup | GI | Flemington (Australia) | Turf | 3200 m (Long) | Classic / Senior Early November | 18 runners; Stat bonus: Speed, Wit |
 | Jericho Cup | EX | Warrnambool (Australia) | Turf | 4600 m (Long) | Classic / Senior Early December | Turns both ways in reality; left-handed for now; an ordinary race, not a high-difficulty one; Stat bonus: Speed, Stamina |
 
 ---
@@ -160,12 +160,12 @@ Winning all races in a set lights up that tag in the Umamusume Soul's race histo
 | Hanshin Juvenile Fillies | Hanshin | Turf | 1600 m (Mile) | Junior Early December | — |
 | Zen Nippon Junior Yushun | Kawasaki | Dirt | 1600 m (Mile) | Junior Late December | — |
 | Hope Stakes | Nakayama | Turf | 2000 m (Medium) | Junior Late December | — |
-| Oka Sho | Hanshin | Turf | 1600 m (Mile) | Classic Early April | Stat bonus: Speed, Wisdom; Strong rivals +1; Eight Great Races, Triple Tiara |
+| Oka Sho | Hanshin | Turf | 1600 m (Mile) | Classic Early April | Stat bonus: Speed, Wit; Strong rivals +1; Eight Great Races, Triple Tiara |
 | Satsuki Sho | Nakayama | Turf | 2000 m (Medium) | Classic Early April | Stat bonus: Power, Guts; Strong rivals +1; Triple Crown, Eight Great Races |
 | NHK Mile Cup | Tokyo | Turf | 1600 m (Mile) | Classic Early May | — |
 | Kentucky Derby | Churchill Downs | Dirt | 2000 m (Medium) | Classic Early May | Overseas (USA); Stat bonus: Power |
 | Tokyo Yushun (Japanese Derby) | Tokyo | Turf | 2400 m (Medium) | Classic Late May | Stat bonus: Speed, Stamina; Strong rivals +2; Triple Crown, Eight Great Races |
-| Oaks | Tokyo | Turf | 2400 m (Medium) | Classic Late May | Stat bonus: Guts, Wisdom; Strong rivals +1; Eight Great Races, Triple Tiara |
+| Oaks | Tokyo | Turf | 2400 m (Medium) | Classic Late May | Stat bonus: Guts, Wit; Strong rivals +1; Eight Great Races, Triple Tiara |
 | Belmont Stakes | Belmont Park | Dirt | 2400 m (Medium) | Classic Early June | Overseas (USA); Stat bonus: Power |
 | Yasuda Kinen | Tokyo | Turf | 1600 m (Mile) | Classic / Senior Early June | Strong rivals +1; Spring-Autumn Mile |
 | Takarazuka Kinen | Hanshin | Turf | 2200 m (Medium) | Classic / Senior Late June | Strong rivals +1; Senior Spring Triple Crown, Spring-Autumn Grand Prix |
@@ -174,16 +174,16 @@ Winning all races in a set lights up that tag in the Umamusume Soul's race histo
 | Prix Jacques Le Marois | Deauville | Turf | 1600 m (Mile) | Classic / Senior Late August | Overseas (France); A straight course in reality; left-handed for now |
 | Sprinters Stakes | Nakayama | Turf | 1200 m (Sprint) | Classic / Senior Late September | Strong rivals +1; Spring-Autumn Sprint |
 | Mile Championship Nanbu Hai | Morioka | Dirt | 1600 m (Mile) | Classic / Senior Early October | — |
-| Prix de l'Arc de Triomphe | ParisLongchamp | Turf | 2400 m (Medium) | Classic / Senior Early October | Overseas (France); Stat bonus: Speed, Power, Wisdom |
+| Prix de l'Arc de Triomphe | ParisLongchamp | Turf | 2400 m (Medium) | Classic / Senior Early October | Overseas (France); Stat bonus: Speed, Power, Wit |
 | Tenno Sho Autumn | Tokyo | Turf | 2000 m (Medium) | Classic / Senior Late October | Stat bonus: Stamina, Power; Strong rivals +2; Eight Great Races, Senior Autumn Triple Crown |
 | Shuka Sho | Kyoto | Turf | 2000 m (Medium) | Classic Late October | Strong rivals +1; Triple Tiara |
-| Kikuka Sho | Kyoto | Turf | 3000 m (Long) | Classic Late October | Stat bonus: Stamina, Wisdom; Strong rivals +1; Triple Crown, Eight Great Races |
+| Kikuka Sho | Kyoto | Turf | 3000 m (Long) | Classic Late October | Stat bonus: Stamina, Wit; Strong rivals +1; Triple Crown, Eight Great Races |
 | Cox Plate | Moonee Valley | Turf | 2040 m (Medium) | Classic / Senior Late October | Overseas (Australia) |
 | JBC Ladies' Classic | Ohi | Dirt | 1800 m (Mile) | Classic / Senior Early November | — |
 | JBC Sprint | Ohi | Dirt | 1200 m (Sprint) | Classic / Senior Early November | — |
 | JBC Classic | Ohi | Dirt | 2000 m (Medium) | Classic / Senior Early November | — |
 | Queen Elizabeth II Cup | Kyoto | Turf | 2200 m (Medium) | Classic / Senior Early November | — |
-| Melbourne Cup | Flemington | Turf | 3200 m (Long) | Classic / Senior Early November | Overseas (Australia); 18 runners; Stat bonus: Speed, Wisdom |
+| Melbourne Cup | Flemington | Turf | 3200 m (Long) | Classic / Senior Early November | Overseas (Australia); 18 runners; Stat bonus: Speed, Wit |
 | Mile Championship | Kyoto | Turf | 1600 m (Mile) | Classic / Senior Late November | Strong rivals +1; Spring-Autumn Mile |
 | Japan Cup | Tokyo | Turf | 2400 m (Medium) | Classic / Senior Late November | Strong rivals +2; Senior Autumn Triple Crown |
 | Champions Cup | Chukyo | Dirt | 1800 m (Mile) | Classic / Senior Early December | Strong rivals +1; Spring-Autumn Dirt |

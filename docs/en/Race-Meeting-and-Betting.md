@@ -70,4 +70,4 @@ While at the racecourse, click any runner in the Race Phone's "Tickets" tab to p
   - The runner withdraws or fails to show up before the gates open;
   - The race meeting is canceled, voided, nobody finishes, or the server restarts unexpectedly.
 - **When bets are not refunded**: **Once the gates have officially opened**, if a runner gives up or disconnects midway, **bets are not refunded**; if a spectator leaves the racecourse early after betting, the race still finishes and settles payouts to their account normally.
-- Betting in EX Custom Races calculates odds and displays winning stamps normally, but **everyone's stake is refunded upon settlement**, with no real profit or loss and no advancements granted.
+- Betting in EX Custom Races calculates odds and displays winning stamps normally, but **everyone's stake is refunded upon settlement**, with no real profit or loss and no advancements granted; the same applies to [Race Circuit](Race-Circuit) races.

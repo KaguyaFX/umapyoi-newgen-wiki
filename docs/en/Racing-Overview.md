@@ -58,9 +58,14 @@ These two high-difficulty live race types **cannot** be skipped with quick races
   - **Exclusive Skill Books**: When the host personally wins a Twelve Zodiac Cup, there is an **8%** chance to receive 1 rare Skill Book by mail (60% chance for one of the 4 Zodiac Cup-exclusive race skills, 40% chance for one of 8 upper skills).
 
 ### Pattolig Cup (EX)
-- **Race details**: EX tier, Nakayama Dirt 2900 m (about two laps), late December of Classic / Senior years, 9-runner limit, Stamina and Wisdom stat modifiers, and AI opponent strength at GI baseline +4.
+- **Race details**: EX tier, Nakayama Dirt 2900 m (about two laps), late December of Classic / Senior years, 9-runner limit, Stamina and Wit stat modifiers, and AI opponent strength at GI baseline +4.
 - **Eligibility and ticket**: Not a Major Match, with no extra entry prerequisites (follows normal debut and calendar rules). Its Race Ticket can be exchanged at a Race Selection Lectern using a **Twinkle Series Debut Race Ticket + Diamond**.
 - **Drawbacks for all runners**: Every runner in this race (both players and computer rivals) carries two [Drawback skills](Skills-and-Evolution): **Malacclimatization** (full speed -1.0 blocks/s) and **Decompensation** (stamina drain ×1.5, plus at least 1% of max stamina drained per 100 m, including while cruising). Both Drawbacks apply only for this race and are not written to the Umamusume Soul.
+
+### Race Circuit
+- **Solo five-race run**: Equip an Umamusume Soul, enter with 1 Race Ticket of any kind, and run 5 live races in a row against computer rivals only; the scores are added up. No Debut race is required, retired souls can enter, and the calendar does not restrict it.
+- **Custom rules and scoring**: Choose surface, distance, rival level (1–39), schedule mode (Shown / Hidden), and 18 Extra Rules; each race also adds random conditions. Multipliers multiply together to calculate your score, and your last 10 circuits and all-time high score are kept.
+- **Unofficial races**: Grants no rewards and does not count toward records or prerequisite wins; other players can spectate and bet (stakes are refunded in full). See [Race Circuit](Race-Circuit) for full rules, multipliers, and advancements.
 
 ### 3. EX Custom Race Tickets
 Switch to the second tab ("Custom race") on a **Race Selection Lectern** and insert 1 **Twinkle Series Debut Race Ticket** to freely customize 1 EX Custom Race Ticket:

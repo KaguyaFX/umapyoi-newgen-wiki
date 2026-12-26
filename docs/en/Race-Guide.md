@@ -12,7 +12,7 @@ Live races use an independent racing physics and pacing system where every runne
 | **Stamina** | Determines your **total stamina bar capacity** (too little stamina causes early slowdown or exhaustion) |
 | **Power** | Determines **acceleration** and **gate break burst** (scaled by surface aptitude), and reduces speed and acceleration loss going uphill |
 | **Guts** | Lowers the stamina low line, raises floor speed when out of stamina, boosts speed gains from **position fights** and **Final leg duels**, and reduces extra stamina drain while sprinting uphill |
-| **Wisdom** | Determines **action points (AP) recovery speed** for skills during a race, and improves speed gain and stamina savings going downhill |
+| **Wit** | Determines **action points (AP) recovery speed** for skills during a race, and improves speed gain and stamina savings going downhill |
 
 - In live races, **both unretired and retired Umamusume run at full strength** (unlike the 25% cap in the survival world).
 - Mood has a much milder impact in races than in survival (Great +4%, Good +2%, Bad -2%, Awful -4%).
@@ -47,8 +47,8 @@ Slope effects on speed and stamina scale proportionally with the slope percentag
 | Uphill: full speed and cruising speed reduced | Power | 3.0% | 0.8% |
 | Uphill: acceleration reduced | Power | 25% | 8% |
 | Uphill: extra sprinting stamina drain | Guts | 60% | 30% |
-| Downhill: full speed and cruising speed increased | Wisdom | 0.2% | 0.5% |
-| Downhill: sprinting stamina drain reduced | Wisdom | 5% | 20% |
+| Downhill: full speed and cruising speed increased | Wit | 0.2% | 0.5% |
+| Downhill: sprinting stamina drain reduced | Wit | 5% | 20% |
 
 - Cruising uphill still uses no stamina. Going downhill does not affect acceleration, and the initial burst out of the gate is unaffected by slopes.
 - Highlander, Mountaintop, and I Haven't Lost Yet! apply unconditionally for the entire race: uphill speed loss is halved, and extra uphill stamina drain is reduced by 25% (holding more than one does not stack).
@@ -115,7 +115,7 @@ In multi-runner races, your **live position** before entering the Final leg (2/3
 
 - **Saving up (thin gold bar on the left)**: Running farther back in the pack before the Final leg continuously builds up savings—the farther back you are, the faster it fills.
   - **Lost touch**: If you fall more than **10 blocks** behind **the runner immediately ahead of you**, a "lost touch" notice appears and normal saving up pauses until you speed up and catch back up to the pack. Conversely, if Front Runners or Pace Chasers ahead deliberately pull away by more than 10 blocks—or if the pack stretches out too far—they can intentionally deny a trailing runner saving up by forcing them to lose touch.
-  - **Final leg release**: Once you enter the Final leg without being Exhausted, sprinting past normal full speed automatically spends what you saved—**+14% extra speed with no extra stamina drain for that bonus speed** (a full bar provides roughly 24 blocks of extra overtaking distance).
+  - **Final leg release**: Once you enter the Final leg without being Exhausted, sprinting past normal full speed automatically spends what you saved—**+14% extra speed with no extra stamina drain for that bonus speed** (a full bar provides roughly 24 blocks of extra overtaking distance). Some skills have "Saved energy lasts": at the same speed, the same saved energy covers a longer distance.
 - **Lead stamina savings**: Running at the very front before the Final leg (full effect in 1st place, half effect from 2nd place onward in the front group; **excludes Runaway**) directly cuts sprint stamina drain by up to **8%**.
 
 ### Blocking and Passing Lanes
@@ -131,6 +131,7 @@ Runners have no physical collision with each other, but a wedge-shaped blocking 
 
 - Upon entering the racecourse, skills automatically switch to their **race-specific effects** (no longer granting vanilla potion effects); press `[` to activate and `↑` / `↓` to switch.
 - A grayed-out skill slot means the current phase, position, or condition is not met (cannot be used); when lit up and your AP bar reaches the white line, you can activate it, and the skill box displays a flame effect while active.
+- An Umamusume's own unique skill (Nyoom, or a customized one) can be used only once per race.
 - For the exact trigger conditions and effects of every skill in races, see [Skills and Evolution](Skills-and-Evolution).
 
 ### Skill Effect Panel
@@ -144,12 +145,12 @@ This image was quickly generated using AI, and I apologize if it looks a little 
 - **Rival hindrances**: A rival's hindering skill shows her gate number in a red badge at the right of its row.
 - **Stacking and inactive rules**:
   - Among speed effects and among slowness effects, only the **highest active level** counts; a lower level does nothing until the higher one ends.
-  - Acceleration, saving up, and stamina use effects **multiply**.
+  - Acceleration, saving rate, and stamina use effects **multiply**.
   - An effect that does nothing for now is greyed out and struck through with a white slash. If every effect of a skill is inactive, the skill's icon greys out as well.
 
 | Effect | Icon | Value Shown |
 | :--- | :--- | :--- |
-| Speed | Double chevron up | Level `I` – `V` |
+| Target speed | Double chevron up | Level `I` – `V` |
 | Slowness | Red double chevron down | Level |
 | Acceleration | Double chevron right | `×factor` |
 | Top speed + | Arrow up under a bar | `+ blocks/s` |
@@ -157,7 +158,8 @@ This image was quickly generated using AI, and I apologize if it looks a little 
 | No stamina used | Battery with a pause sign | — |
 | Stamina back | Battery with a plus | `+%` |
 | Ends when stamina runs out | Small sideways battery after the time bar | — |
-| Saving up for the last leg | Arrow into a tray | `×factor` |
+| Saving rate | Arrow into a tray | `×factor` |
 | Lost touch (nothing saved up) | Cross over the tray | — |
 | Release + | Arrow out of the tray | `+ blocks/s` |
+| Saved energy lasts | Arrow out of the tray (same as Release +) | `×factor` |
 | Keep bonus | Lock (keeps the full speed bonus even below half stamina) | — |

@@ -127,7 +127,7 @@ Both special weapons require **equipping an Umamusume Soul** to use properly—h
 - **Create**: Automatically unlocks Mechanical Mixer basin recipes for all **8 specialty foods and drinks** (none require heat—just mix water/milk/honey fluid with the matching solid ingredients).
 
 ### Hidden Advancement Hints
-The mod currently has 5 hidden advancements; below are hints for 4 of them:
+Below are hints for 4 hidden advancements:
 - **So... Tired...**: If this happens, you're pretty much guaranteed to lose, right!?
 - **Sorry, Wrong Race!**: Win without even bothering to run.
 - **So I Can Get a Ride?**: :) Obtainable with a very simple "bug."

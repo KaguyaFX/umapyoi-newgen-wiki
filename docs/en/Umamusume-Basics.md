@@ -33,7 +33,7 @@ Each of the five stats ranges from `G-` (0) to `MAX` (39). The initial cap is us
 | **Stamina** | Increases **max health** (up to about +16.6 health) and greatly reduces hunger drain | Determines the total capacity of the race stamina bar |
 | **Power** | Increases **attack damage** (up to about +166%) | Determines acceleration and burst out of the gate, and reduces speed and acceleration loss going uphill |
 | **Guts** | Increases **armor** and **armor toughness** (up to about +4.1 armor and +3.3 toughness) | Lowers the low line, raises floor speed when out of stamina, strengthens position fights and final leg duels, and reduces extra stamina drain while sprinting uphill |
-| **Wisdom** | Determines the **max action points (AP)** cap and skill evolution threshold | Increases AP recovery speed during races, and improves speed gain and stamina savings going downhill |
+| **Wit** | Determines the **max action points (AP)** cap and skill evolution threshold | Increases AP recovery speed during races, and improves speed gain and stamina savings going downhill |
 
 > [!NOTE]
 >
@@ -45,7 +45,7 @@ Each of the five stats ranges from `G-` (0) to `MAX` (39). The initial cap is us
 - **Physique**: Defaults to 2 for newly activated souls (existing souls keep their previous value; up to 5 via factor inheritance). Auto-training consumes 1 point per training session; at the start of a career, Physique is factored in once to determine the guaranteed minimum and Support Card durability.
 - **Talent (Learning Uses)**: Defaults to 6. Consumes 1 point when right-clicking directly to read training Notepads/Writings/Scrolls.
 - **Memory (Skill Slots)**: Defaults to 5 slots (the unique skill takes 1 slot), determining how many skills can be learned at most.
-- **Action Points (AP)**: The resource spent to cast active skills. Normally regenerates automatically at **20 points/sec**; higher Wisdom increases the cap.
+- **Action Points (AP)**: The resource spent to cast active skills. Normally regenerates automatically at **20 points/sec**; higher Wit increases the cap.
 
 ---
 

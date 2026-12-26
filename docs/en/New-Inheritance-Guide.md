@@ -51,13 +51,13 @@ Legacy parents no longer need impressive all-around stats—they only need to re
 
 At the same time, each Umamusume's retirement result is fixed when she is created. Taking her in and out of the lectern or enchanting will not change the Spirit she leaves behind; if the result is not what you want, you will have to raise another one.
 
-Which factors a Spirit receives on retirement now depends directly on that Umamusume's own stats and aptitudes. Each Spirit can hold at most one blue, one red, and one green factor, and factors rolled directly from retirement cap at level III.
+Which factors a Spirit receives on retirement now depends directly on that Umamusume's own stats and aptitudes. Each Spirit always receives one blue factor and one red factor, with at most one green factor, and factors rolled directly from retirement cap at level III.
 
 Blue factors are drawn weighted by the share of each of the five stats: an evenly trained Umamusume has only about a 20% chance to roll Speed, while one trained exclusively in Speed has a **60% to 80%** chance to leave a Speed factor. When the chosen stat is at **B or better**, it can roll levels I to III; below B, it only rolls I to II.
 
 Red factors have an 80% chance to roll a surface or distance aptitude, drawn from the Umamusume's aptitudes at **A or better** (or from her highest aptitudes if she has no A), so only genuine dirt runners will leave a Dirt factor. Red factor level depends on total rating: at **UG- or better**, it rolls levels I to III; otherwise it stops at I to II.
 
-As for the green factor representing the unique skill, although it can pass the unique skill to the child when a free skill slot is available (grandparent green factors are not counted), due to ongoing design adjustments and known issues it has no practical use for now; proper mechanics for it will be added in a future version.
+As for the green factor representing a unique skill, it is produced on retirement only by Umamusume from addons that come with their own built-in unique skill; green factors already present on Spirits from older versions are still kept. When the child has a free skill slot, the green factor passes that skill down to the next generation (grandparent green factors are not counted). Custom unique skills are not inherited, and Basic Pace rolls as a white factor just like other skills.
 
 When planning a breeding goal, the most reliable approach is to lock in **one core main stat** (Speed is recommended for beginners) and **one target aptitude**, leaving the other stats aside for now.
 

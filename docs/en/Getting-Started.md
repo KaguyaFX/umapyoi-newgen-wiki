@@ -15,7 +15,7 @@
 | **Create** | Version for 1.21.1 | Optional; enables mixing recipes for the 8 specialty foods and drinks |
 
 - Do not install the original Umapyoi at the same time.
-- On a server, the server and every player must all use 0.2.2 (the new item data and race data require matching versions).
+- On a server, the server and every player must all use 0.2.3 (network protocol 1.2; cannot connect with 0.2.2; existing worlds open as they are).
 - With Patchouli installed, you automatically receive a *Tracen Trainers' Manual* when entering a world for the first time. You can also craft one with **any book + Carat**.
 - If you install third-party Umamusume or Support Card addons on the server and want them included in the random gacha pool, add their mod IDs to `pool_namespaces` in the server config file `umapyoi-common.toml`.
 
@@ -26,7 +26,7 @@
 1. **Craft a Pedestal for Gacha**: Craft a Carat with a **carrot + diamond or emerald**, then craft a Silver Umamusume Pedestal with stone, iron ingots, and a Carat, and put in Carats or Umamusume Tickets to draw Faded Umamusume Souls. Right-click an empty pedestal with a vanilla **book** to convert it into a Support Album Pedestal for drawing Support Cards (the book is not consumed). See [Gacha, Pedestals, and the Three Goddesses Statue](Summoning-and-Goddesses) for details.
 2. **Activate at the Three Goddesses Statue**: Craft a Three Goddesses Statue (2 blocks tall) with Carats and stone, then place a Faded Umamusume Soul inside and wait 10 seconds to activate it into an Umamusume Soul.
 3. **Choose a Training Route**: A newly activated soul **cannot be equipped yet**; you must first put it into a Training Terminal (auto-training) or a Self-Training Terminal (career) to decide its route. See [Two Training Routes](Training-and-Career) for details.
-4. **Equip the Soul, Learn Skills, and Race**: Once a route is chosen, you can equip the Umamusume Soul. Use Skill Books at a Skill Learning Table to learn skills, craft a Debut Race Ticket with a **Blank Ticket + emerald**, and build a Race Registration Terminal to enter races. See [Racing System Overview](Racing-Overview) for details.
+4. **Equip the Soul, Learn Skills, and Race**: Once a route is chosen, you can equip the Umamusume Soul. Use a Skill Learning Table to learn skills with Skill Books or customize a unique skill, craft a Debut Race Ticket with a **Blank Ticket + emerald**, and build a Race Registration Terminal to enter races. See [Racing System Overview](Racing-Overview) for details.
 5. **Retire for Graduation (Full Awakening)**: After training ends, register retirement at a Retire Register Lectern. The Umamusume Soul is not consumed, its stat bonuses in the survival world unlock from **25% to 100%**, and you receive an Umamusume Spirit to pass down to the next generation. See [Retirement, Graduation, and Factor Inheritance](Retirement-and-Inheritance) for details.
 
 ---

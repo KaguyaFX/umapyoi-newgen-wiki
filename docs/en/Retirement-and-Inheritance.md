@@ -4,7 +4,7 @@ After training finishes, place the Umamusume Soul into a **Retire Register Lecte
 
 The Umamusume Soul is not consumed upon retirement. It stays in its original slot and can still be equipped, entered in races, and used for skills. Its five-stat effectiveness in the survival world rises from **25% during training to 100%**, and the item gains an enchantment glint and displays a gold Total Ranking at the top. At the same time, it generates an **Umamusume Spirit** item recording this run's factors and parents for passing down to the next generation.
 
-A retired soul **cannot** enter a training terminal or Skill Learning Table to learn or evolve skills again; all existing traits, personalities, food preferences, skills, and race history are kept intact.
+A retired soul **cannot** enter a training terminal, and cannot use a Skill Learning Table to learn, evolve, or forget skills or customize a unique skill (these must be done before retiring); all existing traits, personalities, food preferences, skills, and race history are kept intact.
 
 > [!NOTE]
 > - **When you can retire**: On the **auto-training** route, you can retire anytime after completing at least 1 round; on the **career** route, you must wait until all 62 turns of the career are complete before retiring.
@@ -24,8 +24,8 @@ Factors are divided by colour into four types: **Blue (five stats), Red (aptitud
 | **Red (Extra Stat)** | Talent | III | Level I `+1`; Level II `+2` (1 in 3 chance of `+1`); Level III `+3` training book uses | Half level rounded down (`+1` at II and III) |
 | **Red (Extra Stat)** | Memory | III | Level I `+1`; Level II `+2` (1 in 3 chance of `+1`); Level III `+3` skill slots | Half level rounded down (`+1` at II and III) |
 | **Red (Extra Stat)** | Action Pt | III | Level I `+100`; Level II `+200` (1 in 3 chance of `+100`); Level III `+300` extra AP cap | Half level rounded down (`+100` at II and III) |
-| **Green** | Unique Skill (Slot 1 skill) | I | Teaches the skill if a free skill slot is available | Does nothing |
-| **White** | Skill Factor (inheritable non-Slot-1 skills) | V | Chance to teach the skill (**100%** at Level IV or higher; needs an empty slot) | Does nothing |
+| **Green** | Unique Skill (only addon-provided built-in unique skills, or green factors kept on older Spirits) | I | Teaches the skill if a free skill slot is available | Does nothing |
+| **White** | Skill Factor (inheritable skills, including Basic Pace) | V | Chance to teach the skill (**100%** at Level IV or higher; needs an empty slot) | Does nothing |
 | **White** | Speed / Stamina / Power / Guts / Wit Experiences | V | **Cap only**: each level has a 50% chance of `+1` (average `+2.5` at Level V); no longer raises starting value | Does nothing |
 | **White** | Effective Learning | V | Chance to add up to `+L` training book uses (guaranteed `+5` at Level V) | Does nothing |
 | **White** | Action Planning | V | Chance to add up to `+(L × 100)` extra AP cap (guaranteed `+500` at Level V) | Does nothing |
@@ -40,7 +40,7 @@ Levels of the same aptitude factor add up across both generations—**parents co
 
 ## Retirement Factors and Levels
 
-Every Umamusume Spirit produced on retirement contains **1 blue factor + 1 red factor + 1 green factor (her unique skill, Level I)**, plus white factors rolled by chance, and records her **two parents** (name, blue factor, and red factor).
+Every Umamusume Spirit produced on retirement contains **1 blue factor + 1 red factor** (only a soul with an addon-provided built-in unique skill also produces **1 green factor (Level I)**; otherwise it normally has no green factor), plus white factors rolled by chance, and records its **two parents** (name, blue factor, and red factor).
 
 Levels rolled directly on retirement cap at **III**; **IV and V** can only be reached by merging at the Factor Research Table (Physique, Talent, Memory and Action Points stop at III).
 
@@ -48,8 +48,8 @@ Levels rolled directly on retirement cap at **III**; **IV and V** can only be re
 | :--- | :--- | :---: | :--- |
 | **Blue** | Drawn weighted by the five stats: higher stats are more likely (~20% for Speed if trained evenly; 60%–80% if trained only in Speed) | I–II | That stat at **B or better** → **I–III** |
 | **Red** | **80%** an aptitude (config `aptitude_factor_chance`), drawn from aptitudes at **A or better** (or her best ones if she has no A); **20%** Physique, Talent, Memory, or Action Pt (5% each) | I–II | Total rating at **UG- or better** → **I–III** |
-| **Green** | Always her Slot 1 unique skill | I | Fixed at **I** |
-| **White** | Each stat experience, Effective Learning, Action Planning, and each learned inheritable skill rolls independently (non-inheritable skills such as the 4 evolved skills, Iron Will, and Japan's #1 Umamusume do not produce skill factors) | 0–III (0 = none) | Max **III** on retirement |
+| **Green** | Produced only when the soul has an addon-provided built-in unique skill (custom unique skills and Basic Pace do not produce green factors) | I | Fixed at **I** |
+| **White** | Each stat experience, Effective Learning, Action Planning, and each learned inheritable skill (including Basic Pace) rolls independently (custom unique skills, the 4 evolved skills, Iron Will, Japan's #1 Umamusume, and other non-inheritable skills do not produce skill factors) | 0–III (0 = none) | Max **III** on retirement |
 
 > [!NOTE]
 > Each Umamusume's retirement result is fixed to its own number assigned when the soul is created at the Three Goddesses Statue (older souls receive one the first time they are placed on a Retire Register Lectern). Taking her in and out or enchanting **no longer changes** the result; raising her stats or learning skills before registering can still change it, since factors follow her stats and skills.

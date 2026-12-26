@@ -3,6 +3,61 @@
 
 To avoid confusion, future updates will also be archived here.
 
+## 2026-12-26 PST (0.2.3 beta)
+
+### Mod Updates
+
+**Race Circuit**
+- Added the **Race Circuit Machine** block (shaped recipe: top row Iron Ingot + Race Ticket + Iron Ingot, middle center Lectern, bottom row Iron Ingot + Gold Nugget + Iron Ingot; mined with an axe): equip an Umamusume Soul and enter with any 1 Race Ticket to run 5 consecutive live races against computer rivals only for a combined score. No Debut race is required, retired souls can enter, and the calendar does not restrict it.
+- Supports choosing surface (Turf / Dirt / both ×1.1), distance (1–4 categories or 1000–4000 m custom range), rival level (1–39, default S+, multiplier `level² ÷ 160`), schedule mode (Shown / Hidden ×1.1), and 18 combinable Extra Rules. The 5 races are drawn from regular Pre-OP to GI races (Race 5 is always a GI if any is in the pool), with rivals distributed randomly at `−N / +0 / +0 / +N` for Races 1–4 and fixed at `+N` for Race 5, and an 80% / 30% chance per race to add 1–2 random conditions.
+- Circuit races do not count as official races (no rewards, records, or prerequisite wins). Between races you can train, learn skills, or retire the soul (must use the same soul; changes do not apply when True to the End is active), and disconnected races can be re-entered. Other players can spectate and bet (stakes are refunded in full). Keeps the last 10 circuits and your all-time high score, and adds Race Circuit advancements.
+
+**Unique skills and forgetting skills**
+- Newly activated Umamusume Souls now start with the unique skill **Nyoom** (replacing Basic Pace; 400 AP, no Wit requirement, rainbow frame, once per race).
+- Added a "Unique Skill" tab to the **Skill Learning Table**, letting an unretired Umamusume Soul customize a unique skill once for free (cannot be changed after clicking Set twice): choose a name (up to 12 characters), trigger timing, up to 2 limits (2–5 available points, AP = `100 + 100 × points spent`), race effects (Target speed / Release / Restore stamina / Slow rivals), and 1 of 12 Level I survival effects. Older souls with Basic Pace can convert it directly; addon souls with built-in unique skills display "Built in" and cannot be changed.
+- Unique skills can activate only once per race; if a soul's AP cap is lower than its unique skill's AP cost, filling the AP bar completely still lets it activate by spending all AP (unique skills only). Custom unique skills cannot be forgotten, have no Skill Book, do not come from Support Cards or careers, and are not inherited.
+- Added skill forgetting to the **Skill Learning Table**: place an unretired Umamusume Soul inside, select a skill on the right, and click "Forget" twice to free a slot for free (materials are not refunded). The soul's unique skill, rainbow-frame Unique / Special skills, and the last remaining skill cannot be forgotten.
+
+**Skill changes**
+- Added the **Saved energy lasts** race effect (at the same speed, the same saved energy lasts N times the distance; full saved energy gives about 24 extra blocks). The old saving-up rate effect is now consistently called **Saving rate**, and "Speed" on the skill effect panel is now **Target speed**.
+- **Conqueror of Stars**: AP cost 1600 → **750**; in Medium/Long races, now immediately restores **10%** saved energy, and for 15 s grants release +0.35 blocks/s and saved energy lasts **×1.3** (no longer boosts saving rate); restoring 15% stamina below 50% stamina is unchanged.
+- **Galaxy Destroyer**: AP cost 1400 → **700**; effects unchanged.
+- **Blueshift**: Added **saved energy lasts ×1.2** during its 120 s duration.
+- **Impulse**: Added **saved energy lasts ×1.1** for the full race when conditions are met.
+- Added the Drawback skill **Being the Favourite Is Amazing!** (3 Drawback skills total, assigned only by the Race Circuit random condition of the same name: the favourite when betting closes has full speed −0.2 blocks/s).
+
+**Computer rivals**
+- Every computer rival now carries 1 unique skill (half carry their strategy's unique skill—Skedaddle / Yoink / Zoomies / Kaboom—and the other half carry a universal unique skill—Nyoom / Meh / YEET / Bonk), and rivals only carry skills whose stat, strategy, distance, surface, and AP cap requirements they meet.
+
+**Inheritance**
+- Retiring no longer turns the Slot 1 skill into a green factor: only souls with an addon-provided built-in unique skill produce a green factor (green factors already on older Spirits are kept). Spirits always contain 1 blue factor and 1 red factor.
+- Basic Pace now rolls as a white factor (Level I–III) like other inheritable skills.
+
+**Fixes**
+- Fixed Race Tickets being refunded when requesting a race meeting if the racecourse happened to already be ready.
+- Fixed trailing runners moving up in rank early after another runner crossed the finish line, which affected rank-based skills and saving up.
+- Fixed breaking the upper half of an Umamusume Statue or a Race Selection Lectern not dropping the item; the Race Selection Lectern is now mined with an axe.
+- Fixed Rapid and Divine Speed descriptions mistakenly stating Resistance instead of Saturation.
+- Skill Book tooltips now display decimals for stamina percentages.
+- Fixed Blueshift showing `%s` in English and Korean tooltips.
+
+**Multiplayer**
+- Network protocol updated from 1.1 to 1.2; the server and all players must use 0.2.3 (cannot connect with 0.2.2). Existing worlds open as they are.
+
+### Wiki Updates
+
+- [Race Circuit](Race-Circuit): Added the complete reference page for the Race Circuit Machine, covering crafting, registration and flow, schedule settings, scoring, all 18 Extra Rules, random conditions, history, and advancements.
+- [Skills and Evolution](Skills-and-Evolution): Updated rainbow-frame and Drawback descriptions, added skill forgetting, added the Unique Skills and Computer Rivals' Unique Skills sections, added Nyoom and Being the Favourite Is Amazing! to the tables, updated Conqueror of Stars, Galaxy Destroyer, Blueshift, and Impulse data, and standardized saved energy wording.
+- [Live Race Guide](Race-Guide): Renamed the saving-up rate effect to Saving rate, renamed "Speed" to "Target speed" and added the "Saved energy lasts" row to the skill effect panel table, and added notes on saved energy lasts and unique skills being once per race.
+- [Retirement, Graduation, and Factor Inheritance](Retirement-and-Inheritance): Updated green factor and white factor (including Basic Pace) generation and inheritance rules, and noted that retired souls cannot customize unique skills or forget skills.
+- [New Inheritance Guide](New-Inheritance-Guide): Updated both green factor explanations.
+- [Racing System Overview](Racing-Overview): Added a Race Circuit summary under "Special Race Formats and Endgame Challenges" with a link to the Race Circuit page.
+- [Race Meetings, Race Phone, and Betting](Race-Meeting-and-Betting): Noted that betting in Race Circuit races also refunds all stakes in full.
+- [Getting Started and Basic Controls](Getting-Started): Updated the multiplayer version requirement to 0.2.3 and added unique skill customization at the Skill Learning Table to Step 4 of the beginner walkthrough.
+- [World Exploration, Decorations, and Misc](World-and-Misc): Adjusted the opening line of Hidden Advancement Hints.
+- [Home](/en/) and footer: Updated the version to 0.2.3 beta and added Race Circuit to the navigation.
+- All pages: The stat "Wisdom" is now called Wit, as in the game.
+
 ## 2026-12-22 PST (0.2.2 beta)
 
 ### Mod Updates

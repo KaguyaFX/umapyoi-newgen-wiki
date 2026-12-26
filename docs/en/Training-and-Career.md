@@ -41,7 +41,7 @@ The Self-Training Terminal is shapelessly crafted from a **Training Terminal + L
 ### 1. Starting Setup
 1. Place up to 6 Support Cards or training books on the left (leaving slots empty is also allowed).
 2. On the "Traits" tab, view the negative personality, Uma traits, and liked/disliked foods granted by the Three Goddesses, and **choose 1 non-conflicting positive personality** (required; see [Traits, Personalities, and Career Events](Traits-and-Events) for details).
-3. On the "Skill" tab, you may pick **0–1 basic skill** for free (options: Homestretch Haste, Deep Breaths, Hydrate, Turf Runner, Highlander, Mining Skills), ignoring Wisdom requirements and skill slot limits.
+3. On the "Skill" tab, you may pick **0–1 basic skill** for free (options: Homestretch Haste, Deep Breaths, Hydrate, Turf Runner, Highlander, Mining Skills), ignoring Wit requirements and skill slot limits.
 4. Click "Start": the system deducts Support Card durability all at once based on your current Physique (cards that do not break remain in the slots for you to take back and reuse), immediately grants Memory / action points (AP) bonuses, and converts Support Card levels into **training point rate bonuses** for the matching stats (**+5%** per level; applies only to Support Cards, not training books).
 
 ### 2. How Daily Actions Grant Training Points
@@ -53,7 +53,7 @@ Simply playing normally while wearing an Umamusume Soul builds up training point
 | **Stamina** | Eating food / natural health regeneration (excluding Regeneration potions) | 35 × hunger restored · 50 / health point |
 | **Power** | Mining blocks / dealing melee damage | 3 × block hardness · 7 / damage dealt |
 | **Guts** | Taking damage / blocking with a shield / having negative status effects | 20 / damage taken · 13 / damage blocked · 7 / s of negative effect |
-| **Wisdom** | Picking up XP orbs / spending levels on enchanting or anvils / taking potions from a Brewing Stand | 8 / XP · 100 / level · 200 / potion |
+| **Wit** | Picking up XP orbs / spending levels on enchanting or anvils / taking potions from a Brewing Stand | 8 / XP · 100 / level · 200 / potion |
 
 > [!TIP]
 > - The career timer and events pause automatically whenever you **unequip the soul**, **log out**, or **enter the racecourse dimension**.
@@ -69,7 +69,7 @@ The career completes automatically after all 62 turns finish. The system then aw
 ## Support Card and Training Book Rules
 
 ### Support Cards (43 Total)
-- Divided into 7 types—Speed, Stamina, Power, Guts, Wisdom, Friend, and Team—across three rarity tiers: R / SR / SSR. In the same terminal, you cannot insert two identical Support Cards, cards with overlapping supporters, or a Support Card that includes the Umamusume being trained.
+- Divided into 7 types—Speed, Stamina, Power, Guts, Wit, Friend, and Team—across three rarity tiers: R / SR / SSR. In the same terminal, you cannot insert two identical Support Cards, cards with overlapping supporters, or a Support Card that includes the Umamusume being trained.
 
 Support Cards break and disappear when their durability runs out, and can be repaired directly in an anvil using any **Cleats** (Silver / Golden / Rainbow).
 
