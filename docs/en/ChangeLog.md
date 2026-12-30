@@ -3,6 +3,12 @@
 
 To avoid confusion, future updates will also be archived here.
 
+## 2026-12-29 PST
+
+### Wiki Updates
+
+- [Course Preview](Course-Preview): Added ParisLongchamp in France (you'll find out why later :D)
+
 ## 2026-12-26 PST (0.2.3 beta)
 
 ### Mod Updates

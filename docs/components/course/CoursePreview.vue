@@ -10,16 +10,19 @@ const locale = computed(() => lang.value.startsWith('en') ? 'en' : 'zh')
 const t = computed(() => locale.value === 'en' ? en : zh)
 const { min, max, step, venues } = data
 const surfaces = ['turf', 'dirt', 'synthetic']
-const loops = ['auto', 'inner', 'outer']
+const loops = ['auto', 'inner', 'middle', 'outer']
 const defaults = { venue: 'nakayama', surface: 'turf', loop: 'auto', m: 2500 }
 const choice = ref(defaults)
 const query = ref(''), selected = ref(0), cursor = ref(null)
 const byId = id => venues.find(v => v.id === id)
 const venue = computed(() => byId(choice.value.venue))
 const courses = computed(() => venue.value.choices[choice.value.surface])
+// Longchamp has three courses of one surface, the others two at most.
+const loopName = key => (courses.value.middle && t.value.three[key]) || t.value[key]
 const distance = computed(() => choice.value.m)
 const official = computed(() => venue.value.official[choice.value.surface]?.[choice.value.loop] ?? [])
-const ways = computed(() => pick(venue.value, choice.value.surface, choice.value.loop, distance.value))
+const ways = computed(() => pick(venue.value, choice.value.surface, choice.value.loop, distance.value)
+  .sort((a, b) => loops.indexOf(a.loop) - loops.indexOf(b.loop)))
 const way = computed(() => ways.value[selected.value])
 const track = computed(() => race(venue.value, way.value, distance.value, data))
 const races = computed(() => data.races.map(r => ({
@@ -86,14 +89,14 @@ const slopeText = s => s ? (s.avg > 0 ? t.value.uphill : t.value.downhill) + ' '
 const overlaps = (parts, s) => parts.filter(p => p.to > s.from && p.from < s.to)
 const facts = computed(() => {
   const r = track.value, l = t.value
-  return [l.lap + ' ' + way.value.lap + ' m', r.passes && l.passes(r.passes), l.corners + ' ' + r.corners,
+  return [r.finalStraight < r.metres && l.lap + ' ' + way.value.lap + ' m', r.passes && l.passes(r.passes), l.corners + ' ' + r.corners,
     l.final_straight + ' ' + fmt(r.finalStraight) + ' m', r.heights && l.highest + ' ' + heightText(r.highest),
     r.heights && l.lowest + ' ' + heightText(r.lowest), official.value.includes(r.metres) ? l.yes : l.no].filter(Boolean)
 })
 
-// A chute is only laid out for a race that starts on it.
+// A chute is only laid out for a race that starts on it, a hidden loop for one that runs on it.
 const lines = computed(() => venue.value.lines.map(l => ({ ...l, used: way.value.lines.includes(l.id) }))
-  .filter(l => l.closed || l.used).sort((a, b) => a.used - b.used))
+  .filter(l => l.closed && !l.hidden || l.used).sort((a, b) => a.used - b.used))
 
 const map = computed(() => {
   const w = width.value
@@ -234,8 +237,8 @@ function keydown(event) {
       <div v-for="field in (courses.inner ? ['surface', 'loop'] : ['surface'])" :key="field">
         {{ field === 'surface' ? t.surface : t.course }}
         <div class="group" role="group" :aria-label="field === 'surface' ? t.surface : t.course">
-          <button v-for="key in (field === 'surface' ? surfaces : loops)" :key="key"
-            :aria-pressed="choice[field] === key" @click="change({ [field]: key })">{{ t[key] }}</button>
+          <button v-for="key in (field === 'surface' ? surfaces : loops.filter(l => courses[l]))" :key="key"
+            :aria-pressed="choice[field] === key" @click="change({ [field]: key })">{{ field === 'surface' ? t[key] : loopName(key) }}</button>
         </div>
       </div>
     </div>
@@ -254,7 +257,7 @@ function keydown(event) {
       {{ t.both }}
       <div class="group">
         <button v-for="(option, i) in ways" :key="option.id" :aria-pressed="selected === i"
-          @click="selected = i; cursor = null">{{ t[option.loop] }}</button>
+          @click="selected = i; cursor = null">{{ loopName(option.loop) }}</button>
       </div>
     </div>
 
