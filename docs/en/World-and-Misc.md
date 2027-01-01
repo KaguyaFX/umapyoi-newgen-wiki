@@ -1,6 +1,6 @@
 # World Exploration, Decorations, and Misc
 
-This page covers villager trades, world chest loot, costumes and decorative blocks, special weapons, mod integrations, and fun hidden advancements.
+This page covers villager trades, world chest loot, costumes and decorative blocks (including Flagpoles), special weapons, mod integrations, and fun hidden advancements.
 
 ---
 
@@ -21,7 +21,7 @@ Placing a **Training Terminal** in a village lets an unemployed villager take up
 | **Level 4** | — | Random mid-tier training book (Writings), random Skill Book |
 | **Level 5** | Rainbow Umamusume Crystal / Rainbow Cleats → 5 | Rainbow Umamusume Ticket, Rainbow Support Card Ticket, random high-tier training book (Scroll), random Skill Book |
 
-A Trainer's **Hero of the Village** gift gives 1 random `Pre-OP`–`OP` Race Ticket. The random Skill Book pool covers 28 regular skills (including Japan's #1 Umamusume, excluding the 4 evolved skills and 4 Zodiac Cup skills).
+A Trainer's **Hero of the Village** gift gives 1 random `Pre-OP`–`OP` Race Ticket. The random Skill Book pool covers 40 regular skills (including Japan's #1 Umamusume, excluding the 4 evolved skills and 5 Zodiac Cup skills).
 
 ### New Trades for Vanilla Villagers and Wandering Traders
 - **Farmer**: Sells Plain Cupcake at Level 2 and Sweet Cupcake at Level 4.
@@ -76,6 +76,12 @@ Can be worn in the "Umamusume Apparel" slot after equipping an Umamusume Soul; p
 - **Gate** (2× Green Concrete + 1× Yellow Concrete + 4× Iron Bars): 3-block-tall race starting gate decoration.
 - **Gate Door** (2× Iron Bars in a horizontal row): Although it looks 1 block tall, its actual collision box is **1.5 blocks tall** (blocking players from stepping over it); it cannot be opened or closed manually by right-clicking and is **controlled entirely by redstone signals**, making it great for building your own redstone racecourse.
 - **Race Rail** (shaped vertical recipe: White Dye on top, any wooden fence in the middle, Green Dye on the bottom; yields 1): White rails with green posts that connect only to other Race Rails, not to walls or other fences; same height as a fence and cannot be jumped over.
+
+### Flagpole
+- **Crafting (shaped, yields 4)**: Top row `Iron Ingot + White Wool`, middle row `Iron Ingot`, bottom row `Smooth Stone Slab`.
+- **Height and flag size**: Right-click a placed Flagpole while holding a Flagpole to raise it by 1 block. The flag grows with height across 5 sizes, reaching its largest size at 12 blocks or higher.
+- **Changing the flag**: Sneak and right-click with an empty hand to cycle through white, Japan, France, the United States, and Australia. Breaking it always resets it to a white flag.
+- During races, the host country's flag flies beside the racecourse big screen.
 
 ---
 

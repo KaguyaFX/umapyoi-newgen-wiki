@@ -1,6 +1,6 @@
 # Umapyoi: NewGen Wiki
 
-**Umapyoi: NewGen** is an unofficial remake and continuation fork of the Minecraft *Umamusume: Pretty Derby*-themed mod **Umapyoi** :D (Current version: **0.2.3 beta** · Minecraft 1.21.1 / NeoForge)
+**Umapyoi: NewGen** is an unofficial remake and continuation fork of the Minecraft *Umamusume: Pretty Derby*-themed mod **Umapyoi** :D (Current version: **0.2.4 beta** · Minecraft 1.21.1 / NeoForge)
 
 > [!NOTE]
 > This mod is a personally maintained unofficial continuation that shares the same mod ID as the original Umapyoi. **Do not install both at the same time.** If you encounter any issues, please report them directly to [umapyoi_kaguyaBuild](https://github.com/KaguyaFX/umapyoi_kaguyaBuild/issues) rather than to the original authors.
@@ -41,7 +41,7 @@ I admit contacting me is a bit of a hassle.
 ### Training, Skills, and Inheritance
 - [Two Training Routes: Auto-Training and Career](Training-and-Career) — Comparison of both training methods, training workflow, daily growth sources, and career completion rewards
 - [Traits, Personalities, and Career Events](Traits-and-Events) — 7 Uma traits, 17 personalities and mutually exclusive combinations, and a guide to handling career events
-- [Skills and Evolution](Skills-and-Evolution) — Learning and forgetting skills, custom unique skills, Strange Carat evolution paths, and a **quick-reference data table for all 36 skills**
+- [Skills and Evolution](Skills-and-Evolution) — Learning and forgetting skills, custom unique skills, Strange Carat evolution paths, and a **quick-reference data table for all 50 skills**
 - [Retirement, Graduation, and Factor Inheritance](Retirement-and-Inheritance) — Retirement rules, factor effects quick-reference table (including aptitudes), three-generation inheritance, Factor Study Book, Decomposition Table, and Research Table
 
 ### Racing System and Race Data

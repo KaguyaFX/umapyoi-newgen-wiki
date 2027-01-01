@@ -3,6 +3,69 @@
 
 To avoid confusion, future updates will also be archived here.
 
+## 2027-01-01 PST (0.2.4 beta)
+
+### Mod Updates
+
+**Overseas racecourses**
+- Added two dedicated overseas racecourses: **ParisLongchamp** in France and **Santa Anita** in the United States (both with slopes and a country-styled big screen). The Prix de l'Arc de Triomphe and Prix du Cadran are held at ParisLongchamp, Downhill Turf is held at Santa Anita, and the other 7 overseas races remain at Nullum.
+- ParisLongchamp has a Large, Middle, and Small course (selectable or random in custom races, shown with a small icon on the Race Ticket) and a 1000 m straight course, with some distances ending at the second finish. Added the **False straight** section (counts as a straight, not as the Final straight).
+- Santa Anita is left-handed, with the dirt course outside and the turf course inside. Downhill Turf (changed to 1310 m) starts on a hillside with an 11.5 m drop, switching to a gentler 1308 m route in thunderstorms (custom races are unaffected). The Kentucky Derby is now 2012 m, and the Belmont Stakes is now 2414 m.
+- Custom races add an official-start toggle button at ParisLongchamp, Santa Anita, Fukushima (Dirt), and Kawasaki, with each slider step matching one official start (such as 1850 m at ParisLongchamp, 1150 m at Fukushima, and 900 m at Kawasaki).
+
+**Harder overseas races**
+- In the four French GI races (Prix de l'Arc de Triomphe, Prix du Cadran, Prix de Diane, Prix Jacques Le Marois), every runner carries **Decompensation** and the new Drawback skill **Where Am I!?** (surface and distance aptitudes drop 2 grades each, G at lowest). Computer rivals are raised to UG in the Prix de l'Arc de Triomphe and Prix du Cadran, and to SS+ in the Prix de Diane and Prix Jacques Le Marois (previously S).
+- In the three US races (Downhill Turf, Kentucky Derby, Belmont Stakes), every runner carries **Malacclimatization**.
+- The Race Circuit can now draw the Prix de l'Arc de Triomphe, Prix du Cadran, and Downhill Turf; their built-in Drawbacks still apply, and rival levels follow the circuit's settings.
+
+**New skills**
+- Added 12 regular skills (Trainer-sold Skill Books increase to 40, also found in chests): speed skills Corner Adept / Professor of Curvature, Early Lead / Taking the Lead, Prepared to Pass / Speed Star, Position Pilfer / Fast & Furious, and Early Start / Daring Strike; debuff skills Stamina Eater / Stamina Siphon.
+- Added the Zodiac Cup-exclusive recovery skill **Name of Sin** (Special, 2300 AP, Wit at S to learn, usable by Late / End with Stamina and Wit at UG or better, also usable in the survival world). In Twelve Zodiac Cup victory Skill Book drops, Special skills increase to 5 at 12% each (previously 4 at 15% each).
+- Added the Drawback skill **Where Am I!?** (4 Drawback skills total).
+
+**Skill changes**
+- Rapid and Divine Speed are now usable only outside the Opening leg. Homestretch Haste and In Body and Mind are now usable only on the Final straight of the Final leg and step up to II / III with Power at A or better. All I Have and Prepared to Die now grant Target speed III / IV for 8 s. Determination's stamina drain drops to ×1.35. One Chance and From the Brink are now usable in the Final leg at any distance, restoring 5% / 10% stamina and granting full speed +0.2 / +0.4 blocks/s. Hydrate and Big Eater now restore 9% / 15% stamina.
+- Serene (350 AP) and Iron Will (650 AP) are now active skills pressed with the key in races: for Late / End in the Middle leg, they restore 3% / 6% stamina and 6% / 12% saved energy, with a 20 s cooldown.
+- Tether, Dominator, and Requiem are now usable only outside the Opening leg, and the radius of Tether and Dominator shrinks to 2 blocks. Dominator now slows by II for 6 s with acceleration ×0.5. Requiem now takes 5% stamina with acceleration ×0.5. Redshift drops to 1050 AP and is usable outside the Opening leg. Impulse now gives saved energy lasts ×2.0 and release +0.4 blocks/s.
+- Acceleration stacking now takes only the highest raising effect and the lowest lowering effect and multiplies the two (previously all multiplied together).
+
+**Levels**
+- Added the L tier after USS+ (level 38): LG- (level 39) to LSS+ (level 58), raising MAX to level 59. This applies to training book cap breakthroughs, custom races, the Race Circuit, and the Twelve Zodiac Cups; existing level 39 Umamusume Souls display as LG-.
+- In the Race Circuit at rival level 39 or higher, the step N becomes 5 (capped at MAX), and MAX (level 59) has a ×21.76 multiplier.
+- Mood and growth rate bonuses can now push the race effects of Guts, Power, and Wit past the old cap.
+
+**Computer rivals**
+- Computer rivals now plan AP for the Final leg and spend the remainder in the Middle leg, compare the value of speed skills, move up earlier as Late / End when far behind, make fewer or more mistakes based on Wit, and may carry Straightaway Adept, Beeline Burst, Highlander, Mountaintop, and Impulse.
+- Rivals draw more ordinary skills at higher levels (3–4 for UG- to USS+, 4–5 for LG- to LSS+, and 5–6 at MAX). From LG on, an upper skill has a chance to upgrade to its evolved version (+2.5% per level, 50% at MAX, up to 2 per rival). Computer rivals never draw Name of Sin.
+
+**Racecourses**
+- Starting chutes outside the main loop are now permanently laid at all 16 implemented racecourses. Infields have been redesigned (service roads, tool sheds, lamp towers, striped lawns, and groups of trees; Kyoto's infield is a pond).
+- Big screens use country-specific styles (French and American styles), and the host country's flag flies beside the big screen. Stall numbers appear above the starting gates, with a golden arrow over the player's stall.
+
+**Flagpole**
+- Added the **Flagpole** decorative block (shaped recipe: top row Iron Ingot + White Wool, middle row Iron Ingot, bottom row Smooth Stone Slab; yields 4). Right-click with a Flagpole to raise it 1 block at a time across 5 flag sizes (largest at 12 blocks or higher); sneak and right-click with an empty hand to cycle through white, Japan, France, the United States, and Australia (breaking it resets it to white).
+
+**Fixes**
+- Fixed 19 multi-lap routes falsely triggering swerving and slowing down when passing the starting chute junction on the second lap, and fixed 17 of those distances showing an extra finish line on the Race Phone map.
+- Fixed Niigata 3000 / 3200 m, inner 2000 / 2200 / 2400 m, and Hanshin Dirt 2000 m undercounting distance when cutting inside before joining the main loop.
+- Fixed getting stopped by small ground steps when climbing a slope at an angle, not triggering gasping when exhausted by another runner's skill, and missing rail segments on some chutes on the Race Phone map.
+- Unified hindering skill messages to "Runners affected: N". Centered the five levels on the Retire Register page. Removed the `race_meters_per_block` config option (fixed at 1 block = 3.2 m).
+- Updated the multiplayer network protocol from 1.2 to 1.3; the server and all players must use 0.2.4 (cannot connect with 0.2.3). Existing worlds open as they are, and already-built racecourses rebuild once automatically before their next race.
+
+### Wiki Updates
+
+- [Skills and Evolution](Skills-and-Evolution): Updated Trainer-sold Skill Books (40), Zodiac Cup Special skills (5), and Drawback skills (4); added 13 skills and Where Am I!?; updated existing skill values and the Serene / Iron Will note; added the "Computer Rivals' Ordinary Skills" section.
+- [Becoming an Umamusume: Soul, Stats, and Status](Umamusume-Basics): Updated the five-stat level cap to MAX (59) and added L-tier (LG- to LSS+) details.
+- [Race Circuit](Race-Circuit): Updated the rival level cap to 59 (adding LG- and MAX multipliers), updated the step for level 39 or higher and the count of Turf races at 2500 m or longer (13), added draw rules for ParisLongchamp and Santa Anita races, and updated the Zodiac Cup skill count under Unique Lock.
+- [Live Race Guide](Race-Guide): Added ParisLongchamp and Santa Anita course, False straight, and slope details; updated level 39 labels to LG- (level 39) and added the MAX (level 59) low line; updated acceleration stacking rules and starting gate stall numbers and golden arrow.
+- [Race and Racecourse Data](Race-List): Updated the implemented racecourse table (added ParisLongchamp and Santa Anita, 16 venues total, 313 races at their own venue and 7 overseas races at Nullum), corrected distances for the Kentucky Derby, Belmont Stakes, and Downhill Turf, and added Drawbacks and rival levels for the four French GI races and three US races.
+- [Racing System Overview](Racing-Overview): Updated the Zodiac Cup-exclusive skill count (5) and both level caps (1–59), added the "Drawbacks in Overseas Races" section, and added ParisLongchamp course selection and the official-start toggle button under custom races.
+- [Two Training Routes](Training-and-Career): Updated both training book stat cap breakthrough limits to 59.
+- [Getting Started and Basic Controls](Getting-Started): Updated the multiplayer version requirement to 0.2.4 (network protocol 1.3; cannot connect with 0.2.3).
+- [World Exploration, Decorations, and Misc](World-and-Misc): Added the "Flagpole" section and updated Trainer-sold regular Skill Books (40) and Zodiac Cup skills (5).
+- [Course Preview](Course-Preview): Updated the intro sentence to note coverage of the 14 Japanese venues, ParisLongchamp in France, and Santa Anita in the United States, with the other overseas races held at Nullum.
+- [Home](/en/): Updated the supported version to 0.2.4 beta.
+
 ## 2026-12-29 PST
 
 ### Wiki Updates

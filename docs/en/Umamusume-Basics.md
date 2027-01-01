@@ -23,16 +23,16 @@ An Umamusume Soul goes through different stages during training, which directly 
 
 ## Effects of the Five Stats and Extra Stats
 
-Each of the five stats ranges from `G-` (0) to `MAX` (39). The initial cap is usually `SS+` (18), and can be raised up to `MAX` (39) through dual-parent blue factor inheritance, notepads, or events. Past `SS+`, stat gains scale slightly more slowly.
+Each of the five stats ranges from `G-` (0) to `MAX` (59), with `LG-` (39) to `LSS+` (58) forming the L tier. The initial cap is usually `SS+` (18), and can be raised up to `MAX` (59) through dual-parent blue factor inheritance, notepads, or events. Past `SS+`, stat gains scale slightly more slowly.
 
 ### Effects of the Five Stats in Survival and Races
 
 | Stat | Survival World Effect | Live Race Effect |
 | :--- | :--- | :--- |
-| **Speed** | Increases **sprint speed** and **swim speed** (at default max level, about +70% sprinting and +99% swimming) | Determines the top sprint speed cap |
-| **Stamina** | Increases **max health** (up to about +16.6 health) and greatly reduces hunger drain | Determines the total capacity of the race stamina bar |
-| **Power** | Increases **attack damage** (up to about +166%) | Determines acceleration and burst out of the gate, and reduces speed and acceleration loss going uphill |
-| **Guts** | Increases **armor** and **armor toughness** (up to about +4.1 armor and +3.3 toughness) | Lowers the low line, raises floor speed when out of stamina, strengthens position fights and final leg duels, and reduces extra stamina drain while sprinting uphill |
+| **Speed** | Increases **sprint speed** and **swim speed** (at `LG-` (level 39), about +70% sprinting and +99% swimming) | Determines the top sprint speed cap |
+| **Stamina** | Increases **max health** (about +16.6 health at level 39, about +19.1 at level 59) and greatly reduces hunger drain | Determines the total capacity of the race stamina bar |
+| **Power** | Increases **attack damage** (about +166% at level 39, about +191% at level 59) | Determines acceleration and burst out of the gate, and reduces speed and acceleration loss going uphill |
+| **Guts** | Increases **armor** and **armor toughness** (about +4.1 armor and +3.3 toughness at level 39, about +4.8 and +3.8 at level 59) | Lowers the low line, raises floor speed when out of stamina, strengthens position fights and final leg duels, and reduces extra stamina drain while sprinting uphill |
 | **Wit** | Determines the **max action points (AP)** cap and skill evolution threshold | Increases AP recovery speed during races, and improves speed gain and stamina savings going downhill |
 
 > [!NOTE]

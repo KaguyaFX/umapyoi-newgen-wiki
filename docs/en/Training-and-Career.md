@@ -12,7 +12,7 @@ An Umamusume Soul newly activated at the [Three Goddesses Statue](Summoning-and-
 | **Best For** | Players who want fast, idle training and want to skip personality and event management | Players who want to train alongside an Umamusume while exploring and push for higher stat caps and evolved skills |
 | **Time Required** | **13 seconds** per round, completing round by round based on Physique | **45 minutes** by default (62 turns total; timer runs only while equipped and outside the racecourse) |
 | **Personalities and Events** | **Clears** personality traits, no career events (keeps Uma traits and food preferences) | Keeps the negative personality, **requires choosing 1 positive personality**, and enables career events and the calendar |
-| **Stat Cap Breakthrough with Training Books** | No | **Yes** (low-tier 30% +1 / mid-tier guaranteed +1 / high-tier guaranteed +2, up to 39) |
+| **Stat Cap Breakthrough with Training Books** | No | **Yes** (low-tier 30% +1 / mid-tier guaranteed +1 / high-tier guaranteed +2, up to 59) |
 | **Death Penalty** | None | Loses 10% of the five stats and drops mood to Awful (can be mitigated with the Sorrow blessing) |
 | **When to Retire** | Any time after completing at least 1 round | Must finish all 62 turns and complete the career before retiring |
 | **Career-Completion Exclusive Rewards** | None | Grants a **figurine** + **1 Strange Carat** (the only regular source of evolved skills) |
@@ -57,7 +57,7 @@ Simply playing normally while wearing an Umamusume Soul builds up training point
 
 > [!TIP]
 > - The career timer and events pause automatically whenever you **unequip the soul**, **log out**, or **enter the racecourse dimension**.
-> - During a career, **right-clicking directly to use a training book** (consuming a learning use) first attempts to raise that stat's cap in addition to raising the stat: low-tier Notepads **30% +1**, mid-tier Writings **guaranteed +1**, and high-tier Scrolls **guaranteed +2** (can break through up to 39).
+> - During a career, **right-clicking directly to use a training book** (consuming a learning use) first attempts to raise that stat's cap in addition to raising the stat: low-tier Notepads **30% +1**, mid-tier Writings **guaranteed +1**, and high-tier Scrolls **guaranteed +2** (can break through up to 59).
 
 ### 3. Death Penalty and Career Completion Rewards
 - **Death During a Career**: Dying while wearing a soul in a career reduces the five stats by **10%** (minimum 1) and drops mood straight to Awful. Holding the [Sorrow blessing](Blessings) mitigates this penalty (Level I prevents stat loss, Level II prevents stat and mood loss, and Level III prevents death altogether).

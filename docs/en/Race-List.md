@@ -22,8 +22,8 @@ In quick races, the corresponding stat score gets **+5%**; in live races, the mo
 | **Tenno Sho Autumn** | Tokyo | Turf · 2000 m (Medium) | Classic / Senior Late October | **Stamina, Power** | Senior Autumn Triple Crown |
 | **Kikuka Sho** | Kyoto | Turf · 3000 m (Long) | Classic Late October | **Stamina, Wit** | Triple Crown |
 | **Arima Kinen** | Nakayama | Turf · 2500 m (Long) | Classic / Senior Late December | **Speed, Stamina** | Spring-Autumn Grand Prix, Senior Autumn Triple Crown |
-| **Kentucky Derby** | Churchill Downs (USA) | Dirt · 2000 m (Medium) | Classic Early May | **Power** | — |
-| **Belmont Stakes** | Belmont Park (USA) | Dirt · 2400 m (Medium) | Classic Early June | **Power** | — |
+| **Kentucky Derby** | Churchill Downs (USA) | Dirt · 2012 m (Medium) | Classic Early May | **Power** | — |
+| **Belmont Stakes** | Belmont Park (USA) | Dirt · 2414 m (Medium) | Classic Early June | **Power** | — |
 | **Prix de l'Arc de Triomphe** | ParisLongchamp (France) | Turf · 2400 m (Medium) | Classic / Senior Early October | **Speed, Power, Wit** | — |
 | **Prix du Cadran** | ParisLongchamp (France) | Turf · 4000 m (Long) | Senior Early October | **Speed, Stamina** | — |
 | **Melbourne Cup** | Flemington (Australia) | Turf · 3200 m (Long) | Classic / Senior Early November | **Speed, Wit** | — |
@@ -68,14 +68,14 @@ EX · Nakayama dirt 2900 m (about two laps) · Classic / Senior Late December ·
 
 ## All 23 Racecourses and the Default Venue
 
-Starting in 0.2.0, all **14 Japanese racecourses** (10 JRA, 4 NAR) each have their own course: lap length, home straight, the start of every distance, bends and chutes (pockets) differ from venue to venue (starting in 0.2.1, every race at these 14 venues has an official start there). 310 of the 322 races are held at their own venue; the 10 overseas races are held at the default venue **Nullum** for now, and the URA Finale is held at whichever of Tokyo, Nakayama, Kyoto, Hanshin, and Hakodate suits your Umamusume's best surface and distance.
+All **14 Japanese racecourses** (10 JRA, 4 NAR), plus **ParisLongchamp** in France and **Santa Anita** in the United States, for 16 racecourses in total, each have their own course: lap length, home straight, the start of every distance, bends and chutes (pockets) differ from venue to venue (every race at the 14 Japanese venues and these two overseas venues has an official start there). 313 of the 322 races are held at their own venue; the remaining 7 overseas races are held at the default venue **Nullum** for now, and the URA Finale is held at whichever of Tokyo, Nakayama, Kyoto, Hanshin, and Hakodate suits your Umamusume's best surface and distance.
 
 - **Automatic venue switching**: Before a race opens, its venue is built automatically. The first build takes a while; after that, only what changes is laid again.
 - **Inner / outer courses**: Kyoto, Nakayama, Hanshin, Niigata, Oi, and Funabashi have two courses of one surface. Races use the course they use in reality; where both courses have that distance and the race does not specify one, a course is picked at random.
 - **Courses that switch mid-race**: The Arima Kinen, Takarazuka Kinen, and 3200 m races at Nakayama and Hanshin start on the outer course and finish on the inner one. The race starts laid out as the outer course and switches to the inner one once the last runner passes the junction (or the leader reaches a deadline). A player still behind the junction when the switch happens is disqualified, sent to the stand, and given the spectator kit.
 - **Niigata straight 1000 m**: A course with no turns at all, used by the Ibis Summer Dash, Lumiere Autumn Dash, and Idaten Stakes.
 
-**Japanese Racecourses (14 Venues) and Default Venue**
+**Implemented Racecourses (16 Venues) and Default Venue**
 
 The steepest slopes are those on the ways official races run (since 0.2.2 beta). For what slopes do, see the [Live Race Guide](Race-Guide).
 
@@ -95,6 +95,8 @@ The steepest slopes are those on the ways official races run (since 0.2.2 beta).
 | Funabashi | Left-handed | dirt outer / inner | 5 | level | the inner course is a separate loop inside the outer one |
 | Kawasaki | Left-handed | dirt | 5 | level | — |
 | Morioka | Left-handed | dirt outside, turf inside | 3 | +1.1% / −1.5% | — |
+| ParisLongchamp | Right-handed | turf Large / Middle / Small course + straight | 2 | +2.4% / −2.7% | straight 1000 m; some distances end at the second finish |
+| Santa Anita | Left-handed | turf, dirt, hillside turf | 1 | level / −2.2% | Downhill Turf starts on the hillside |
 | Nullum (default) | Right-handed | turf | — | level | the old stadium; races without a venue (overseas races) are held here |
 
 **Overseas racecourses (9, since 0.1.4)**
@@ -115,17 +117,17 @@ The steepest slopes are those on the ways official races run (since 0.2.2 beta).
 
 ## Overseas Races (10, since 0.1.4)
 
-For now, the overseas races are held at the default venue **Nullum**, keeping their own racecourse names, surfaces, and distances. Their dedicated venues and special course shapes (turning both ways, downhill, straight) are not implemented yet.
+The two ParisLongchamp races (Prix de l'Arc de Triomphe, Prix du Cadran) and Santa Anita's Downhill Turf are held at their own racecourses; the remaining 7 overseas races are held at the default venue **Nullum** for now, keeping their own racecourse names, surfaces, and distances (Deauville is still left-handed).
 
 | Race | Tier | Racecourse | Surface | Distance | Schedule | Notes |
 | :--- | :---: | :---: | :---: | :--- | :--- | :--- |
-| Downhill Turf | GIII | Santa Anita (USA) | Turf | 1300 m (Sprint) | Classic / Senior Early April | A downhill turf course turning both ways in reality; left-handed for now |
-| Kentucky Derby | GI | Churchill Downs (USA) | Dirt | 2000 m (Medium) | Classic Early May | Stat bonus: Power |
-| Belmont Stakes | GI | Belmont Park (USA) | Dirt | 2400 m (Medium) | Classic Early June | Stat bonus: Power |
-| Prix de Diane | GI | Chantilly (France) | Turf | 2100 m (Medium) | Classic Late June | — |
-| Prix Jacques Le Marois | GI | Deauville (France) | Turf | 1600 m (Mile) | Classic / Senior Late August | A straight course in reality; left-handed for now |
-| Prix de l'Arc de Triomphe | GI | ParisLongchamp (France) | Turf | 2400 m (Medium) | Classic / Senior Early October | Stat bonus: Speed, Power, Wit |
-| Prix du Cadran | GI | ParisLongchamp (France) | Turf | 4000 m (Long) | Senior Early October | Stat bonus: Speed, Stamina |
+| Downhill Turf | GIII | Santa Anita (USA) | Turf | 1310 m (Sprint) | Classic / Senior Early April | Starts on the hillside, left-handed; 1308 m in thunderstorms; all runners carry Malacclimatization |
+| Kentucky Derby | GI | Churchill Downs (USA) | Dirt | 2012 m (Medium) | Classic Early May | Stat bonus: Power; all runners carry Malacclimatization |
+| Belmont Stakes | GI | Belmont Park (USA) | Dirt | 2414 m (Medium) | Classic Early June | Stat bonus: Power; all runners carry Malacclimatization |
+| Prix de Diane | GI | Chantilly (France) | Turf | 2100 m (Medium) | Classic Late June | All runners carry Decompensation and Where Am I!?; computer rivals SS+ |
+| Prix Jacques Le Marois | GI | Deauville (France) | Turf | 1600 m (Mile) | Classic / Senior Late August | A straight course in reality; left-handed for now; all runners carry Decompensation and Where Am I!?; computer rivals SS+ |
+| Prix de l'Arc de Triomphe | GI | ParisLongchamp (France) | Turf | 2400 m (Medium) | Classic / Senior Early October | Stat bonus: Speed, Power, Wit; all runners carry Decompensation and Where Am I!?; computer rivals UG |
+| Prix du Cadran | GI | ParisLongchamp (France) | Turf | 4000 m (Long) | Senior Early October | Stat bonus: Speed, Stamina; all runners carry Decompensation and Where Am I!?; computer rivals UG |
 | Cox Plate | GI | Moonee Valley (Australia) | Turf | 2040 m (Medium) | Classic / Senior Late October | — |
 | Melbourne Cup | GI | Flemington (Australia) | Turf | 3200 m (Long) | Classic / Senior Early November | 18 runners; Stat bonus: Speed, Wit |
 | Jericho Cup | EX | Warrnambool (Australia) | Turf | 4600 m (Long) | Classic / Senior Early December | Turns both ways in reality; left-handed for now; an ordinary race, not a high-difficulty one; Stat bonus: Speed, Stamina |
@@ -163,18 +165,18 @@ Winning all races in a set lights up that tag in the Umamusume Soul's race histo
 | Oka Sho | Hanshin | Turf | 1600 m (Mile) | Classic Early April | Stat bonus: Speed, Wit; Strong rivals +1; Eight Great Races, Triple Tiara |
 | Satsuki Sho | Nakayama | Turf | 2000 m (Medium) | Classic Early April | Stat bonus: Power, Guts; Strong rivals +1; Triple Crown, Eight Great Races |
 | NHK Mile Cup | Tokyo | Turf | 1600 m (Mile) | Classic Early May | — |
-| Kentucky Derby | Churchill Downs | Dirt | 2000 m (Medium) | Classic Early May | Overseas (USA); Stat bonus: Power |
+| Kentucky Derby | Churchill Downs | Dirt | 2012 m (Medium) | Classic Early May | Overseas (USA); Stat bonus: Power; all runners carry Malacclimatization |
 | Tokyo Yushun (Japanese Derby) | Tokyo | Turf | 2400 m (Medium) | Classic Late May | Stat bonus: Speed, Stamina; Strong rivals +2; Triple Crown, Eight Great Races |
 | Oaks | Tokyo | Turf | 2400 m (Medium) | Classic Late May | Stat bonus: Guts, Wit; Strong rivals +1; Eight Great Races, Triple Tiara |
-| Belmont Stakes | Belmont Park | Dirt | 2400 m (Medium) | Classic Early June | Overseas (USA); Stat bonus: Power |
+| Belmont Stakes | Belmont Park | Dirt | 2414 m (Medium) | Classic Early June | Overseas (USA); Stat bonus: Power; all runners carry Malacclimatization |
 | Yasuda Kinen | Tokyo | Turf | 1600 m (Mile) | Classic / Senior Early June | Strong rivals +1; Spring-Autumn Mile |
 | Takarazuka Kinen | Hanshin | Turf | 2200 m (Medium) | Classic / Senior Late June | Strong rivals +1; Senior Spring Triple Crown, Spring-Autumn Grand Prix |
-| Prix de Diane | Chantilly | Turf | 2100 m (Medium) | Classic Late June | Overseas (France) |
+| Prix de Diane | Chantilly | Turf | 2100 m (Medium) | Classic Late June | Overseas (France); all runners carry Decompensation and Where Am I!?; computer rivals SS+ |
 | Japan Dirt Derby | Ohi | Dirt | 2000 m (Medium) | Classic Early July | — |
-| Prix Jacques Le Marois | Deauville | Turf | 1600 m (Mile) | Classic / Senior Late August | Overseas (France); A straight course in reality; left-handed for now |
+| Prix Jacques Le Marois | Deauville | Turf | 1600 m (Mile) | Classic / Senior Late August | Overseas (France); A straight course in reality; left-handed for now; all runners carry Decompensation and Where Am I!?; computer rivals SS+ |
 | Sprinters Stakes | Nakayama | Turf | 1200 m (Sprint) | Classic / Senior Late September | Strong rivals +1; Spring-Autumn Sprint |
 | Mile Championship Nanbu Hai | Morioka | Dirt | 1600 m (Mile) | Classic / Senior Early October | — |
-| Prix de l'Arc de Triomphe | ParisLongchamp | Turf | 2400 m (Medium) | Classic / Senior Early October | Overseas (France); Stat bonus: Speed, Power, Wit |
+| Prix de l'Arc de Triomphe | ParisLongchamp | Turf | 2400 m (Medium) | Classic / Senior Early October | Overseas (France); Stat bonus: Speed, Power, Wit; all runners carry Decompensation and Where Am I!?; computer rivals UG |
 | Tenno Sho Autumn | Tokyo | Turf | 2000 m (Medium) | Classic / Senior Late October | Stat bonus: Stamina, Power; Strong rivals +2; Eight Great Races, Senior Autumn Triple Crown |
 | Shuka Sho | Kyoto | Turf | 2000 m (Medium) | Classic Late October | Strong rivals +1; Triple Tiara |
 | Kikuka Sho | Kyoto | Turf | 3000 m (Long) | Classic Late October | Stat bonus: Stamina, Wit; Strong rivals +1; Triple Crown, Eight Great Races |
@@ -197,7 +199,7 @@ Winning all races in a set lights up that tag in the Umamusume Soul's race histo
 | Kashiwa Kinen | Funabashi | Dirt | 1600 m (Mile) | Senior Early May | — |
 | Victoria Mile | Tokyo | Turf | 1600 m (Mile) | Senior Early May | — |
 | Teio Sho | Ohi | Dirt | 2000 m (Medium) | Senior Late June | — |
-| Prix du Cadran | ParisLongchamp | Turf | 4000 m (Long) | Senior Early October | Overseas (France); Stat bonus: Speed, Stamina |
+| Prix du Cadran | ParisLongchamp | Turf | 4000 m (Long) | Senior Early October | Overseas (France); Stat bonus: Speed, Stamina; all runners carry Decompensation and Where Am I!?; computer rivals UG |
 
 ### Debut Race (1)
 
@@ -280,7 +282,7 @@ Winning all races in a set lights up that tag in the Umamusume Soul's race histo
 | Flower Cup | Nakayama | Turf | 1800 m (Mile) | Classic Late March | — |
 | Marine Cup | Funabashi | Dirt | 1600 m (Mile) | Classic / Senior Early April | — |
 | Arlington Cup | Hanshin | Turf | 1600 m (Mile) | Classic Early April | — |
-| Downhill Turf | Santa Anita | Turf | 1300 m (Sprint) | Classic / Senior Early April | Overseas (USA); A downhill turf course turning both ways in reality; left-handed for now |
+| Downhill Turf | Santa Anita | Turf | 1310 m (Sprint) | Classic / Senior Early April | Overseas (USA); starts on the hillside, left-handed; 1308 m in thunderstorms; all runners carry Malacclimatization |
 | Unicorn Stakes | Tokyo | Dirt | 1600 m (Mile) | Classic Early May | — |
 | Aoi Stakes | Kyoto | Turf | 1200 m (Sprint) | Classic Late May | — |
 | Mermaid Stakes | Hanshin | Turf | 2000 m (Medium) | Classic / Senior Early June | — |

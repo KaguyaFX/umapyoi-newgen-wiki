@@ -28,14 +28,14 @@ Run 5 live races in a row with the same Umamusume Soul, against computer rivals 
 | :--- | :--- | :--- |
 | **Surface** | Turf / Dirt / Both | Single ×1.00; both ×1.10 |
 | **Distance** | Any 1–4 categories (Sprint / Mile / Medium / Long), or Custom range (1000–4000 m) | 1 category ×1.00; 2 ×1.10; 3 ×1.25; 4 ×1.45; Custom range ×1.00 |
-| **Rivals** | 1–39 (default S+) | `level² ÷ 160` (C+ Lv. 10 ×0.63, S+ Lv. 16 ×1.60, SS+ Lv. 18 ×2.03, UG Lv. 20 ×2.50, UC+ Lv. 30 ×5.63, MAX Lv. 39 ×9.51) |
+| **Rivals** | 1–59 (default S+) | `level² ÷ 160` (C+ Lv. 10 ×0.63, S+ Lv. 16 ×1.60, SS+ Lv. 18 ×2.03, UG Lv. 20 ×2.50, UC+ Lv. 30 ×5.63, LG- Lv. 39 ×9.51, MAX Lv. 59 ×21.76) |
 | **Schedule** | Shown (all 5 races visible before starting) / Hidden (each race revealed only when entered) | Shown ×1.00; Hidden ×1.10 |
 | **Extra Rules** | 18 rules in any combination (see below) | Multipliers of all selected rules multiplied together |
 
 `Total multiplier = Surface × Distance × Rivals × Schedule × all selected Extra Rules`
 
-- **Race draw**: The 5 races are drawn from regular Pre-OP to GI races matching the chosen settings; Twelve Zodiac Cups, the URA Finale, EX races, and Custom Races are excluded. If any GI race is in the candidate pool, Race 5 is always a GI. A circuit cannot start if fewer than 5 eligible races exist (there are 12 Turf races at 2500 m or longer, and no Dirt races at 2500 m or longer).
-- **Per-race rival strength**: Let the step be `N` (`N = 1` for chosen levels 1–13, `N = 2` for 14–23, and `N = 3` for 24 or higher). Races 1–4 use rival levels of `−N`, `+0`, `+0`, and `+N` relative to the chosen level (in random order), and Race 5 is always `+N`. Race 5 always has the strongest rivals in the circuit.
+- **Race draw**: The 5 races are drawn from regular Pre-OP to GI races matching the chosen settings; Twelve Zodiac Cups, the URA Finale, EX races, and Custom Races are excluded. Races at ParisLongchamp (Prix de l'Arc de Triomphe, Prix du Cadran) and Santa Anita (Downhill Turf) can also be drawn; their built-in Drawback skills still apply, and rival levels follow the circuit's settings. If any GI race is in the candidate pool, Race 5 is always a GI. A circuit cannot start if fewer than 5 eligible races exist (there are 13 Turf races at 2500 m or longer, and no Dirt races at 2500 m or longer).
+- **Per-race rival strength**: Let the step be `N` (`N = 1` for chosen levels 1–13, `N = 2` for 14–23, `N = 3` for 24–38, and `N = 5` for 39 or higher). Races 1–4 use rival levels of `−N`, `+0`, `+0`, and `+N` relative to the chosen level (in random order), and Race 5 is always `+N` (capped at MAX). Race 5 always has the strongest rivals in the circuit.
 - **Random condition rolls**: Each race has an 80% chance to gain 1 random condition, and on top of that a 30% chance to gain a 2nd one.
 
 ---
@@ -79,7 +79,7 @@ Selected by the player at entry; apply to all 5 races:
 
 Only one of the three mood rules (High Spirits, I Never Said I'd Come!?, Collapse) can be selected at a time, and only one of the three Sudden Death rules can be selected at a time. When True to the End is active, a copy of the soul taken at entry runs the races while your own soul is stored and returned afterward; training or learning skills between races has no effect on this circuit.
 
-Unique Lock disables all rainbow-frame skills, including Japan's #1 Umamusume and the 4 Zodiac Cup skills.
+Unique Lock disables all rainbow-frame skills, including Japan's #1 Umamusume and the 5 Zodiac Cup skills.
 
 ---
 

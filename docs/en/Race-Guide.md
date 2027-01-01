@@ -32,17 +32,20 @@ Before the race starts, check the race conditions in the terminal preview, on th
   - In rain and thunderstorms, be sure to save extra stamina early for the Final leg.
 
 ### Racecourses, Inner/Outer Courses, and Mid-Race Switches
-- Each of the 14 Japanese racecourses has its own course: bends, chutes (pockets), starts and the final straight differ from venue to venue. Overseas races are held at the default venue Nullum for now; the URA Finale is held only at five venues (Tokyo, Nakayama, Kyoto, Hanshin, and Hakodate), picking a suitable one at random for your Umamusume's best surface and distance. See [Race and Racecourse Data](Race-List) for the full venue table.
+- Each of the 14 Japanese racecourses, plus ParisLongchamp in France and Santa Anita in the United States, has its own course: bends, chutes (pockets), starts and the final straight differ from venue to venue. The other overseas races are held at the default venue Nullum for now; the URA Finale is held only at five venues (Tokyo, Nakayama, Kyoto, Hanshin, and Hakodate), picking a suitable one at random for your Umamusume's best surface and distance. See [Race and Racecourse Data](Race-List) for the full venue table.
 - **Inner / outer courses**: Kyoto, Nakayama, Hanshin, Niigata, Oi, and Funabashi have two courses of one surface. Official races use the course they use in reality; where both courses have that distance and the race does not specify one, a course is picked at random.
 - **Mid-race course switches**: The Arima Kinen, Takarazuka Kinen, and 3200 m races at Nakayama and Hanshin start on the outer course and finish on the inner one. The track starts laid out as the outer course and switches to the inner one once the last runner passes the junction (or the leader reaches a deadline). **A player still behind the junction when the course switches is disqualified**, sent to the stand, and given the spectator kit.
 - **Niigata straight 1000 m**: A straight course with no turns, used by the Ibis Summer Dash and two other races (the phone shows a 1000 m straight length). On the straight course, duels can trigger soon after the gates open.
+- **ParisLongchamp**: Has a Large, Middle, and Small course, plus a 1000 m straight course. ParisLongchamp's False straight counts as a straight, but not as the Final straight.
 
 ### Slopes
-Of the 14 Japanese racecourses, 11 have uphill and downhill slopes; Oi, Funabashi, Kawasaki, and the default venue Nullum (where overseas races are also held) are flat. The steepest uphills are Nakayama 2.0%, Chukyo 1.9%, Hanshin 1.5%, Tokyo 1.5%, and Kyoto 1.3%. See [Race and Racecourse Data](Race-List) for each venue's numbers.
+Of the 14 Japanese racecourses, 11 have uphill and downhill slopes, and ParisLongchamp and Santa Anita have slopes too; Oi, Funabashi, Kawasaki, and the default venue Nullum (where the other overseas races are held) are flat. The steepest uphills are ParisLongchamp 2.4%, Nakayama 2.0%, Chukyo 1.9%, Hanshin 1.5%, Tokyo 1.5%, and Kyoto 1.3%. See [Race and Racecourse Data](Race-List) for each venue's numbers.
 
-Slope effects on speed and stamina scale proportionally with the slope percentage, and slopes under 0.18% count as flat. Effects per 1% slope (from lowest to highest in the matching stat):
+On the ParisLongchamp Large course, the climb starts on the backstretch and reaches a 10 m peak in the bend (2.4% at its steepest), then runs downhill to the False straight, with a flat Final straight. Santa Anita's Downhill Turf starts on a hillside and runs downhill (2.2% at its steepest) for a total drop of 11.5 m; Santa Anita's main loop is flat.
 
-| Effect | Stat | Lowest Stat | Highest Stat |
+Slope effects on speed and stamina scale proportionally with the slope percentage, and slopes under 0.18% count as flat. Effects per 1% slope (from lowest to LG- (level 39) in the matching stat):
+
+| Effect | Stat | Lowest Stat | LG- (Level 39) |
 | :--- | :---: | :---: | :---: |
 | Uphill: full speed and cruising speed reduced | Power | 3.0% | 0.8% |
 | Uphill: acceleration reduced | Power | 25% | 8% |
@@ -59,7 +62,7 @@ Slope effects on speed and stamina scale proportionally with the slope percentag
 
 ## The Starting Gate
 
-Once in the stalls, there is **no countdown**. After the message "All in the stalls" appears, the gates swing open suddenly at a **random moment within 2–5 seconds**.
+Once in the stalls, there is **no countdown**. After the message "All in the stalls" appears, the gates swing open suddenly at a **random moment within 2–5 seconds**. Stall numbers appear above the starting gates, with a golden arrow over your own stall.
 
 The indicator board overhead starts with **3 green lights**, meaning you are allowed at most 2 accidental movement key presses (`W/A/S/D/Space`).
 
@@ -96,7 +99,7 @@ Every race is divided into four phases by distance covered, and **the value of s
 | **Last spurt** | Final 1/6 | Same high burst and heavy stamina drain as Final leg |
 
 ### Low Line and Exhaustion
-Look at the green stamina bar on the left side of the screen: there is a **white horizontal line (the low line)**, located around **35%** by default (higher Guts lowers it, down to about **27%** at MAX Guts).
+Look at the green stamina bar on the left side of the screen: there is a **white horizontal line (the low line)**, located around **35%** by default (higher Guts lowers it, down to about **27%** at LG- (level 39) Guts and about **26%** at MAX (level 59) Guts).
 Dropping below the white line turns the stamina bar orange/red and causes your speed bonus to fall in steps—the lower your stamina, the slower you go (higher Guts keeps more floor speed).
 Once stamina hits empty, you become "Exhausted"—cruising and sprint speed plummet, acceleration is halved, jumping is disabled, skill AP stops recovering, and it only clears once stamina recovers to 10% (standing still takes over 20 seconds, or use a recovery skill).
 
@@ -122,9 +125,9 @@ In multi-runner races, your **live position** before entering the Final leg (2/3
 Runners have no physical collision with each other, but a wedge-shaped blocking zone extends about **3 blocks** behind each Umamusume—running straight behind the runner ahead forces your speed down, so you must steer diagonally around them early. Hug the inside rail on turns to shorten your distance and save stamina, then swing outside entering the final corner to find an open lane based on where the pack is.
 
 ### Position Fights and Final Leg Duels
-- **Fighting for position (Front / Runaway only)**: Between 150 m from the start and the first 1/4 of the race, running tightly alongside fellow Front Runners triggers "Fighting for position" for several seconds—a small speed boost (+2% at MAX Guts), but **greatly increased stamina drain** (Front ×1.4, Runaway ×2.5); ease off in time so you do not collapse late.
-- **Duel (all strategies)**: On the **final straight**, if your stamina is ≥ 15% and you run side by side with an opponent in the top half of the field (within **2 blocks** along the course and across it) for **1.5 seconds**, "Duel" triggers—**no extra stamina cost**, boosting both top speed (**+14%** at MAX Guts) and acceleration (+30% at MAX Guts) until you cross the line, nobody is within **2.5 blocks** of you either way, or you drop below 5% stamina.
-  - The bonus depends **only on Guts**. It is counted apart from speed skills, so both work at once. With all stats about equal it is worth roughly Target speed II: about level 1.5 at stat level 10, 1.8 at 18 (SS+), and 2.1 at 39 (MAX). With Guts far below Speed it is worth less than Target speed I.
+- **Fighting for position (Front / Runaway only)**: Between 150 m from the start and the first 1/4 of the race, running tightly alongside fellow Front Runners triggers "Fighting for position" for several seconds—a small speed boost (+2% at level 39 Guts), but **greatly increased stamina drain** (Front ×1.4, Runaway ×2.5); ease off in time so you do not collapse late.
+- **Duel (all strategies)**: On the **final straight**, if your stamina is ≥ 15% and you run side by side with an opponent in the top half of the field (within **2 blocks** along the course and across it) for **1.5 seconds**, "Duel" triggers—**no extra stamina cost**, boosting both top speed (**+14%** at level 39 Guts, about +16% at level 59) and acceleration (+30% at level 39, about +35% at level 59) until you cross the line, nobody is within **2.5 blocks** of you either way, or you drop below 5% stamina.
+  - The bonus depends **only on Guts**. It is counted apart from speed skills, so both work at once. With all stats about equal it is worth roughly Target speed II: about level 1.5 at stat level 10, 1.8 at 18 (SS+), and 2.1 at LG- (level 39). With Guts far below Speed it is worth less than Target speed I.
   - Get **beside** your opponent. Right behind them you are blocked and slowed, and too far to the side doesn't count either.
 
 ---
@@ -147,12 +150,12 @@ This image was quickly generated using AI, and I apologize if it looks a little 
 - **Rival hindrances**: A rival's hindering skill shows her gate number in a red badge at the right of its row.
 - **Stacking and inactive rules**:
   - Among speed effects and among slowness effects, only the **highest active level** counts; a lower level does nothing until the higher one ends.
-  - Acceleration, saving rate, and stamina use effects **multiply**.
+  - For acceleration effects, only the highest raising effect and the lowest lowering effect apply, and those two multiply; saving rate and stamina use effects **multiply**.
   - An effect that does nothing for now is greyed out and struck through with a white slash. If every effect of a skill is inactive, the skill's icon greys out as well.
 
 | Effect | Icon | Value Shown |
 | :--- | :--- | :--- |
-| Target speed | Double chevron up | Level `I` – `V` |
+| Target speed | Double chevron up | Level `I` – `V` (`X` for Name of Sin) |
 | Slowness | Red double chevron down | Level |
 | Acceleration | Double chevron right | `×factor` |
 | Top speed + | Arrow up under a bar | `+ blocks/s` |

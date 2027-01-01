@@ -15,7 +15,7 @@
 | **Create** | Version for 1.21.1 | Optional; enables mixing recipes for the 8 specialty foods and drinks |
 
 - Do not install the original Umapyoi at the same time.
-- On a server, the server and every player must all use 0.2.3 (network protocol 1.2; cannot connect with 0.2.2; existing worlds open as they are).
+- On a server, the server and every player must all use 0.2.4 (network protocol 1.3; cannot connect with 0.2.3; existing worlds open as they are).
 - With Patchouli installed, you automatically receive a *Tracen Trainers' Manual* when entering a world for the first time. You can also craft one with **any book + Carat**.
 - If you install third-party Umamusume or Support Card addons on the server and want them included in the random gacha pool, add their mod IDs to `pool_namespaces` in the server config file `umapyoi-common.toml`.
 - Numbers that decide how strong anyone is, how they grow, and how races turn out are **the mod's own by default** and not read from the config, so that updated numbers reach everyone at once. If you really need your own, turn on `umapyoi_custom_setting` at the top of `umapyoi-common.toml` and edit `umapyoi-custom-setting.toml`. With it on, later updates to the numbers may not reach you, so please leave it off otherwise. Race times, field size, weather chances, draw rates, career length, and survival strength can still be changed directly in `umapyoi-common.toml`.

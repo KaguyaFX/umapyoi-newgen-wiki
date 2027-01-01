@@ -9,6 +9,6 @@ import CoursePreview from '../components/course/CoursePreview.vue'
 
 # Course Preview
 
-See where a race starts, its route, corners, and slopes. Covers the 14 Japanese venues and ParisLongchamp in France; in the current version, overseas races are still held at Nullum.
+See where a race starts, its route, corners, and slopes. Covers the 14 Japanese venues, ParisLongchamp in France, and Santa Anita in the United States; the other overseas races are held at the default venue Nullum.
 
 <CoursePreview />
